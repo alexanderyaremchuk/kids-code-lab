@@ -1,0 +1,53 @@
+/* Layout: a trail map. Home is a winding path through a year outdoors, with seven stops and an eighth for the child's own find;
+   each stop opens one reading column with a small lab in it. Daylight paper by default, a forest at dusk in dark mode. */
+:root{
+  color-scheme:light;
+  --bg:#EEF5E6; --bg-2:#E1ECD6; --card:#FFFFFF; --card-2:#F1F7EA; --line:#A6C298; --line-soft:#CFE0C4;
+  --fg:#17301F; --fg-soft:#3D5946; --fg-faint:#54705E;
+  --ink:#17301F; --gold:#FFC83D; --gold-text:#7A5200;
+  --good:#136C44; --good-bg:#DCF2E2; --try:#974800; --try-bg:#FFEBCF; --info-bg:#E2EEF8;
+  --edge:#17301F; --press:#17301F; --haze:rgba(255,255,255,.7); --shade:rgba(23,48,31,.18);
+  /* one colour per stop: bees, ants, crickets, trees, birds, tracks, snow, and the child's own */
+  --h1:#FFC83D; --h2:#FF8D6E; --h3:#B8A6FF; --h4:#E8A867; --h5:#FF9EBB; --h6:#6FD8C7; --h7:#8DC9FF; --h8:#9CDD70;
+  /* scenery */
+  --sky:#CFE8FB; --grass:#B5DE98; --sand:#EAD8A6; --sun:#FFC400; --water:#5B93E8; --wood:#B98954; --wood-2:#EBCB98; --wood-ink:#5A3A1C;
+  --stone:#AEB7AE; --paper:#FBF4E0; --night:#17301F; --fir:#2F7A4B; --comb:#FFF0C2; --wax:#E0B448;
+  --snow:#F1F8FF; --snow-2:#DCEAF7; --snow-ink:#2B3B55; --dusk:#1C2552; --dusk-2:#2A3670; --dusk-ink:#EDF1FF; --flake:#F3F9FF;
+  --z1:#CDE9B4; --z2:#F3E3A0; --z3:#EFC79A; --z4:#DCEBFA;
+  --q:var(--gold); --q-mix:42%; --h-mix:0%; --mark:100%;
+  --topo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cg fill='none' stroke='%2317301F' stroke-opacity='.07' stroke-width='1.5'%3E%3Cellipse cx='130' cy='150' rx='40' ry='27' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='130' cy='150' rx='76' ry='52' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='130' cy='150' rx='112' ry='80' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='356' cy='356' rx='33' ry='23' transform='rotate(25 356 356)'/%3E%3Cellipse cx='356' cy='356' rx='66' ry='47' transform='rotate(25 356 356)'/%3E%3Cellipse cx='356' cy='356' rx='100' ry='73' transform='rotate(25 356 356)'/%3E%3Cpath d='M0 300C120 262 200 338 320 300S440 252 480 300'/%3E%3Cpath d='M0 40C100 70 190 10 300 44S420 80 480 40'/%3E%3C/g%3E%3C/svg%3E");
+  --display:"Baloo 2",ui-rounded,"Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;
+  --body:"Andika",Verdana,"Segoe UI",system-ui,sans-serif;
+  --mono:var(--body);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --bg:#0E1B14; --bg-2:#13251B; --card:#183022; --card-2:#20402D; --line:#3E7350; --line-soft:#2A5138;
+  --fg:#ECF6E8; --fg-soft:#BBD3BF; --fg-faint:#8DAF94;
+  --ink:#0E1B14; --gold:#FFD166; --gold-text:#FFDD8F;
+  --good:#7BE8AB; --good-bg:#123F2E; --try:#FFBE7A; --try-bg:#40290F; --info-bg:#1A3145;
+  --edge:transparent; --press:#050C08; --haze:rgba(120,200,150,.1); --shade:rgba(0,0,0,.45);
+  --h1:#FFCF5C; --h2:#FF967A; --h3:#C5B4FF; --h4:#F0B578; --h5:#FFAAC4; --h6:#80E3D4; --h7:#9BD1FF; --h8:#AFE886;
+  --sky:#1D3A52; --grass:#2E6A3F; --sand:#8E7A4E; --sun:#FFD84A; --water:#3A7BE0; --wood:#A77B4B; --wood-2:#D2AC78; --wood-ink:#3F2812;
+  --stone:#7E8C80; --paper:#F3EAD3; --night:#050C08; --fir:#1F5A36; --comb:#3A3214; --wax:#7A6522;
+  --snow:#C9DAEA; --snow-2:#B3C8DC; --snow-ink:#1D2A40; --dusk:#0B1230; --dusk-2:#18214C; --dusk-ink:#EDF1FF; --flake:#F3F9FF;
+  --z1:#234F30; --z2:#4F4A22; --z3:#57391F; --z4:#2A4258;
+  --q-mix:62%; --h-mix:62%; --mark:0%;
+  --topo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cg fill='none' stroke='%23ECF6E8' stroke-opacity='.055' stroke-width='1.5'%3E%3Cellipse cx='130' cy='150' rx='40' ry='27' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='130' cy='150' rx='76' ry='52' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='130' cy='150' rx='112' ry='80' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='356' cy='356' rx='33' ry='23' transform='rotate(25 356 356)'/%3E%3Cellipse cx='356' cy='356' rx='66' ry='47' transform='rotate(25 356 356)'/%3E%3Cellipse cx='356' cy='356' rx='100' ry='73' transform='rotate(25 356 356)'/%3E%3Cpath d='M0 300C120 262 200 338 320 300S440 252 480 300'/%3E%3Cpath d='M0 40C100 70 190 10 300 44S420 80 480 40'/%3E%3C/g%3E%3C/svg%3E");
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0E1B14; --bg-2:#13251B; --card:#183022; --card-2:#20402D; --line:#3E7350; --line-soft:#2A5138;
+  --fg:#ECF6E8; --fg-soft:#BBD3BF; --fg-faint:#8DAF94;
+  --ink:#0E1B14; --gold:#FFD166; --gold-text:#FFDD8F;
+  --good:#7BE8AB; --good-bg:#123F2E; --try:#FFBE7A; --try-bg:#40290F; --info-bg:#1A3145;
+  --edge:transparent; --press:#050C08; --haze:rgba(120,200,150,.1); --shade:rgba(0,0,0,.45);
+  --h1:#FFCF5C; --h2:#FF967A; --h3:#C5B4FF; --h4:#F0B578; --h5:#FFAAC4; --h6:#80E3D4; --h7:#9BD1FF; --h8:#AFE886;
+  --sky:#1D3A52; --grass:#2E6A3F; --sand:#8E7A4E; --sun:#FFD84A; --water:#3A7BE0; --wood:#A77B4B; --wood-2:#D2AC78; --wood-ink:#3F2812;
+  --stone:#7E8C80; --paper:#F3EAD3; --night:#050C08; --fir:#1F5A36; --comb:#3A3214; --wax:#7A6522;
+  --snow:#C9DAEA; --snow-2:#B3C8DC; --snow-ink:#1D2A40; --dusk:#0B1230; --dusk-2:#18214C; --dusk-ink:#EDF1FF; --flake:#F3F9FF;
+  --z1:#234F30; --z2:#4F4A22; --z3:#57391F; --z4:#2A4258;
+  --q-mix:62%; --h-mix:62%; --mark:0%;
+  --topo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cg fill='none' stroke='%23ECF6E8' stroke-opacity='.055' stroke-width='1.5'%3E%3Cellipse cx='130' cy='150' rx='40' ry='27' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='130' cy='150' rx='76' ry='52' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='130' cy='150' rx='112' ry='80' transform='rotate(-20 130 150)'/%3E%3Cellipse cx='356' cy='356' rx='33' ry='23' transform='rotate(25 356 356)'/%3E%3Cellipse cx='356' cy='356' rx='66' ry='47' transform='rotate(25 356 356)'/%3E%3Cellipse cx='356' cy='356' rx='100' ry='73' transform='rotate(25 356 356)'/%3E%3Cpath d='M0 300C120 262 200 338 320 300S440 252 480 300'/%3E%3Cpath d='M0 40C100 70 190 10 300 44S420 80 480 40'/%3E%3C/g%3E%3C/svg%3E");
+}
+:root[data-theme="light"]{color-scheme:light}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="Lille Lab — a playful place to explore maths, science and logic. In Danish and English.">
+  <title>Lille Lab · Små skridt, store opdagelser</title>
+  <link rel="icon" href="assets/fox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lessons.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Gå til indhold / Skip to content</a>
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="Lille Lab"><img src="assets/fox.svg" alt="" width="42" height="42"><span>lille<span class="brand-light">lab</span><small id="brand-tag">PLADS TIL AT UNDRE SIG</small></span></a>
+    <div class="nav-label" data-text="worlds"></div>
+    <nav id="subjects" aria-label="Fag / Subjects"></nav>
+    <div class="sidebar-note"><span class="little-star">✳</span><p data-text="sidebarNote"></p></div>
+    <button class="parent-link" id="parent-open"><span aria-hidden="true">☷</span><span data-text="forParents"></span></button>
+    <span class="local-label" data-text="localOnly"></span>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="breadcrumb" id="breadcrumb"></div>
+      <div class="top-actions"><span class="total-progress" id="total-progress"></span><div class="language" role="group" aria-label="Sprog / Language"><button data-lang="da" aria-pressed="true">DA</button><button data-lang="en" aria-pressed="false">EN</button></div></div>
+    </header>
+    <main id="main"></main>
+    <footer><span data-text="footer"></span><span>lille lab <span aria-hidden="true">✳</span></span></footer>
+  </div>
+  <dialog id="parent-dialog" aria-labelledby="parent-title">
+    <div class="dialog-heading"><h2 id="parent-title" data-text="forParents"></h2><button class="icon-button" id="parent-close" aria-label="Luk / Close">×</button></div>
+    <p data-text="parentIntro"></p><div class="parent-progress" id="parent-progress"></div>
+    <div class="parent-notes"><h3 data-text="goodStart"></h3><p data-text="parentGuidance"></p><h3 data-text="aboutProgress"></h3><p data-text="privacy"></p></div>
+    <button class="button subtle" id="reset-progress" data-text="resetProgress"></button>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

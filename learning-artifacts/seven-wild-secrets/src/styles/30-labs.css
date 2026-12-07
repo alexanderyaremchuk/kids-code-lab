@@ -1,0 +1,85 @@
+/* Scenery colours and the parts of the seven labs. Fixed colours here are small illustration details (a bird's breast, a petal)
+   that sit on scenery whose own colour is set for both themes. */
+.f-grass{fill:var(--grass)} .f-sky{fill:var(--sky)} .f-snow{fill:var(--snow)} .f-snow2{fill:var(--snow-2)} .f-print{fill:var(--snow-ink)} .s-print{stroke:var(--snow-ink)}
+.f-dusk{fill:var(--dusk)} .f-dusk2{fill:var(--dusk-2)} .f-flake{fill:var(--flake)} .s-flake{stroke:var(--flake)} .f-wood2{fill:var(--wood-2)} .s-woodink{stroke:var(--wood-ink)}
+.f-fir{fill:var(--fir)} .s-fir{stroke:var(--fir)} .f-comb{fill:var(--comb)} .s-wax{stroke:var(--wax)} .f-bee{fill:var(--h1)} .f-wing{fill:var(--card);fill-opacity:.85} .f-z1{fill:var(--z1)}
+svg text.tdusk{fill:var(--dusk-ink)} svg text.tsnow{fill:var(--snow-ink)} svg text.twood{fill:var(--wood-ink)}
+svg text.halo-g{paint-order:stroke;stroke:var(--grass);stroke-width:4px;stroke-linejoin:round}
+svg text.halo-s{paint-order:stroke;stroke:var(--snow);stroke-width:4px;stroke-linejoin:round}
+svg text.halo-z{paint-order:stroke;stroke:var(--z1);stroke-width:4px;stroke-linejoin:round}
+.fl0{fill:#FF7FA8} .fl1{fill:#FFFFFF} .fl2{fill:#A98BFF} .fl3{fill:#FF8D6E}
+
+/* bees */
+.duo-lab{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;align-items:flex-start}
+.duo-lab .comb{flex:0 1 200px;width:auto;margin:0}
+.duo-lab .beemap{flex:1 1 270px;width:auto;max-width:380px;margin:0}
+.spot .ring{fill:var(--card);fill-opacity:.6;stroke:var(--fg);stroke-width:1.5;stroke-opacity:.55}
+.spot.hit:hover .ring,.spot.hit:focus-visible .ring{stroke-opacity:1;stroke-width:3.5}
+.spot.won .ring{fill:var(--good-bg);fill-opacity:1;stroke:var(--good);stroke-opacity:1;stroke-width:3}
+.spot.aim .ring{fill-opacity:.95;stroke-opacity:1;stroke-width:2.5;stroke-dasharray:4 3}
+.spot:focus-visible{outline:none}
+.waggle{fill:none;stroke:var(--q-text,var(--q));stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.padrow{display:flex;flex-wrap:wrap;gap:.9rem 1.6rem;align-items:center}
+.pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(3,48px);gap:4px}
+.pad button{border-radius:12px;border:2px solid var(--line);background:var(--card-2);font:800 1.35rem/1 var(--display);padding:0}
+.pad button[aria-pressed="true"]{background:var(--q);color:var(--ink);border-color:var(--edge)}
+.pad svg{width:40px;height:40px;place-self:center}
+
+/* ants */
+.scent{fill:none;stroke:var(--q);stroke-width:11;stroke-linecap:round}
+.f-apple{fill:#E5533D} .f-leaf{fill:#5DBB63}
+.route{fill:none;stroke:var(--fg);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.route.r2{stroke-dasharray:9 7} .route.r3{stroke-dasharray:.1 8}
+
+/* crickets */
+.f-crk{fill:#D8BC8E} .s-crk{stroke:#D8BC8E} .f-crk2{fill:#F1E0C2}
+.tape{background:var(--card-2)}
+.tick{stroke:var(--fg);stroke-width:3.2;stroke-linecap:round}
+.chirp{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-linecap:round}
+
+/* trees */
+.ring-on{fill:none;stroke:var(--h7);opacity:.8}
+.ring-hit{fill:none;stroke:transparent;pointer-events:stroke;cursor:pointer}
+
+/* birds */
+.bird{cursor:pointer}
+.bird.counted{opacity:.45;cursor:default}
+.bird:focus-visible{outline:3px solid var(--snow-ink);outline-offset:2px}
+.bhead{display:grid;justify-items:center;font-size:.74rem;font-weight:700;line-height:1.2;color:var(--fg-soft)}
+.bhead svg{width:40px;height:30px;background:var(--snow);border-radius:9px}
+table.nb.looks td,table.nb.looks th{text-align:center;padding-inline:.25rem}
+table.nb.looks td{font-weight:700;font-size:1rem}
+table.nb.looks tr.cur td{background:var(--q-soft)}
+.chart4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;max-width:26rem;margin-inline:auto;width:100%}
+.bcol{display:grid;justify-items:center;gap:.25rem;align-content:end}
+.bcol > b{font:800 1.25rem/1 var(--display)}
+.bstack{display:grid;gap:3px;width:100%;max-width:3.4rem}
+.bstack i{display:block;height:1.15rem;border-radius:4px;border:1.5px dashed var(--line)}
+.bstack i.on{background:var(--q);border:1.5px solid var(--edge)}
+.pm{display:flex;gap:.25rem}
+.pm button{width:40px;height:40px;border-radius:10px;border:2px solid var(--line);background:var(--card-2);font:800 1.25rem/1 var(--display);padding:0}
+
+/* tracks */
+.duo-lab .trackbox{flex:0 1 210px;width:auto;margin:0}
+.keyq{flex:1 1 230px;display:grid;gap:.6rem;align-content:start;padding:.9rem 1rem;border-radius:16px;background:var(--card-2);border:1.5px solid var(--line-soft)}
+.keyq .qq{font-weight:700;font-size:1.04rem;line-height:1.4}
+.keypath{display:grid;gap:.2rem;font-size:.9rem;color:var(--fg-faint)}
+.keylist{display:grid;gap:.3rem;font-size:.95rem;padding:.7rem .9rem;border-radius:12px;background:var(--card-2)}
+.keylist b{color:var(--q-text)}
+.f-fox{fill:#B5532A}
+
+/* snow */
+.arm{fill:none;stroke:var(--flake);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.arm.me{stroke:var(--gold)}
+.plate{fill:none;stroke:var(--flake);stroke-width:4;stroke-linejoin:round}
+.site{fill:var(--dusk);stroke:var(--gold);stroke-width:2.5}
+.site.on{fill:var(--gold)}
+.site-hit{fill:transparent;cursor:pointer}
+.mgrid{display:grid;gap:4px;justify-content:center}
+.mgrid button,.mgrid span{width:40px;height:40px;border-radius:8px;border:2px solid var(--line);background:var(--card-2);padding:0}
+.mgrid span.on,.mgrid button[aria-pressed="true"]{background:var(--q);border-color:var(--edge)}
+.mgrid span{border-style:solid;opacity:.92}
+.mgrid button{border-style:dashed}
+.mgrid button[aria-pressed="true"]{border-style:solid}
+.mline{background:var(--gold-text);border-radius:3px}
+@media (max-width:360px){.mgrid button,.mgrid span{width:36px;height:36px}}

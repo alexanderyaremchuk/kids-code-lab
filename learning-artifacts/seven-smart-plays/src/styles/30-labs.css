@@ -1,0 +1,124 @@
+/* The gym and the parts of the seven labs. Scenery takes its colours from the gym tokens, which are set for both themes.
+   The scoreboard is the one fixed-colour part: a dark panel with light numbers in day and evening alike. */
+.f-wall{fill:var(--wall)} .f-floor{fill:var(--floor)} .f-rim{fill:var(--rim)} .f-panel{fill:var(--panel)}
+.floorline{stroke:var(--floor-ink);stroke-width:2}
+.f-ball{fill:var(--ball);stroke:var(--ball-ink);stroke-width:1.5}
+.seam{fill:none;stroke:var(--ball-ink);stroke-width:1.3;stroke-linecap:round}
+svg text.twall{fill:var(--wall-ink)} svg text.tlamp{fill:var(--lamp)} svg text.tgood{fill:var(--good)} svg text.ttry{fill:var(--try)}
+svg text.big{font-size:27px} svg text.zb{font-size:22px}
+svg text.halo-w{paint-order:stroke;stroke:var(--wall);stroke-width:4px;stroke-linejoin:round}
+.lab .ask-row label{font-weight:600;font-size:.98rem}
+
+/* 1 bounce: a yellow measuring pole with dark marks, so it reads the same in both themes */
+.pole{fill:var(--lamp);stroke:var(--panel);stroke-width:1.5}
+.ptick{stroke:var(--panel);stroke-width:1.5}
+.guide{stroke:var(--wall-ink);stroke-width:1.6;stroke-dasharray:2 5;stroke-linecap:round}
+.guide.faint{opacity:.42}
+.flight{fill:none;stroke:var(--wall-ink);stroke-width:1.5;stroke-dasharray:1 6;stroke-linecap:round;opacity:.5}
+.ghost{fill:var(--ball);fill-opacity:.2;stroke:var(--ball);stroke-width:1.6;stroke-dasharray:3 3}
+
+/* 2 score */
+.sboard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;padding:.55rem;border-radius:16px;background:var(--panel)}
+.sboard > div{display:grid;justify-items:center;align-content:start;gap:.15rem;padding:.45rem .5rem .55rem;border-radius:11px;border:1.5px solid rgba(255,255,255,.18)}
+.sboard small{font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#C9D5E3;text-align:center;line-height:1.3}
+.sboard .lamp{font:800 clamp(2.3rem,9vw,3.1rem)/1 var(--display);color:#FFD166;font-variant-numeric:tabular-nums}
+.sboard .lamp.hit{color:#7BE8AB}
+.tokens{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;min-height:3.4rem;padding:.45rem .65rem;border-radius:14px;background:var(--card-2);border:1.5px dashed var(--line)}
+.tok{display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;font:800 1.3rem/1 var(--display);color:var(--ink);border:2px solid var(--edge)}
+.plus{font:800 1.25rem/1 var(--display);color:var(--fg-soft)}
+.tok.v1,.shot.v1,.zv1{background:var(--h4);fill:var(--h4)} .tok.v2,.shot.v2,.zv2{background:var(--h2);fill:var(--h2)} .tok.v3,.shot.v3,.zv3{background:var(--h1);fill:var(--h1)}
+.shot{min-width:4.2rem;min-height:52px;border-radius:14px;border:2px solid var(--edge);font:800 1.4rem/1 var(--display);color:var(--ink);box-shadow:0 3px 0 var(--press);transition:transform .08s}
+.shot:hover{filter:brightness(1.06)}
+.shot:active{transform:translateY(2px);box-shadow:0 1px 0 var(--press)}
+.found-ways{display:grid;gap:.3rem}
+.waylist{list-style:decimal;padding-left:1.7rem;display:grid;gap:.1rem;font-weight:700;font-size:1.08rem;font-variant-numeric:tabular-nums}
+
+/* 3 heart */
+.pulse-steps{display:grid;gap:.6rem}
+.pcard{display:grid;gap:.55rem;padding:.8rem .95rem;border-radius:16px;background:var(--card-2);border:1.5px solid var(--line-soft)}
+.pcard.done{background:var(--good-bg);border-color:transparent}
+.pcard.done > h3{color:var(--good)}
+.pcard .readout{background:transparent;padding:0;min-height:0}
+.timer{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.clock{display:grid;place-items:center;width:3.3rem;height:3.3rem;border-radius:50%;background:var(--card);border:2px solid var(--line);font:800 1.55rem/1 var(--display);font-variant-numeric:tabular-nums}
+.tbar{flex:1 1 7rem;height:.85rem;border-radius:999px;background:var(--card);border:1.5px solid var(--line);overflow:hidden}
+.tbar > i{display:block;height:100%;width:0;background:var(--q)}
+.psum{display:grid;gap:.45rem}
+.psum .qq{font-weight:600;line-height:1.45}
+.hbars{display:grid;grid-template-columns:fit-content(42%) minmax(0,1fr) 2.6rem;align-items:center;gap:.45rem .6rem;font-size:.92rem;font-weight:600}
+.hbar{display:contents}
+.hbar i{display:block;height:1.35rem;border-radius:6px;background:var(--q);border:1.5px solid var(--edge);min-width:6px}
+.hbar b{font:800 1.15rem/1 var(--display);font-variant-numeric:tabular-nums}
+.hand{fill:var(--card);stroke:var(--wall-ink);stroke-width:4.4;stroke-linejoin:round}
+.handfill{fill:var(--card)}
+.crease{fill:none;stroke:var(--wall-ink);stroke-width:1.5;stroke-linecap:round;opacity:.3}
+.finger{fill:var(--card-2);stroke:var(--wall-ink);stroke-width:2.2}
+.nail{fill:var(--card);stroke:var(--wall-ink);stroke-width:1.2;opacity:.75}
+.pulsering{fill:none;stroke:var(--rim);stroke-width:2.5;stroke-dasharray:3 4}
+
+/* 4 arc */
+.sball{stroke-width:1.2}
+.post{fill:none;stroke:var(--steel);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.bboard{fill:var(--board);stroke:var(--steel);stroke-width:1.5}
+.net{fill:none;stroke:var(--wall-ink);stroke-width:1.3;stroke-linecap:round;opacity:.7}
+.rimline{stroke:var(--rim);stroke-width:4;stroke-linecap:round}
+.kid{fill:var(--wall-ink)}
+.kit{fill:var(--q);stroke:var(--wall-ink);stroke-width:1.5;stroke-linejoin:round}
+.limb{fill:none;stroke:var(--wall-ink);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.aimline{fill:none;stroke:var(--wall-ink);stroke-width:1.8;stroke-dasharray:2 6;stroke-linecap:round}
+.aimhead{fill:var(--wall-ink)}
+.fanline{fill:none;stroke:var(--ball);stroke-width:1.3;opacity:.6}
+.ringbar{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.zone-ok{fill:var(--good-bg);stroke:var(--good);stroke-width:2}
+.mark{stroke:var(--fg);stroke-width:2;stroke-linecap:round}
+.divide{stroke:var(--wall-2);stroke-width:2;stroke-dasharray:4 6}
+.hole{fill:var(--wall-2)}
+.ringline.thick{stroke-width:6}
+.dim{stroke:var(--wall-ink);stroke-width:1.5;stroke-linecap:round}
+.clash .f-ball{stroke:var(--try);stroke-width:3;stroke-dasharray:6 4}
+
+/* 5 first game */
+.railing{stroke:var(--floor-ink);stroke-width:2.5;stroke-linecap:round}
+.balc{fill:var(--wood);stroke:var(--floor-ink);stroke-width:1.5}
+.crowd{fill:var(--wall-2);stroke:var(--wall-ink);stroke-width:1.2;stroke-opacity:.45}
+.reach{fill:none;stroke:var(--wall-ink);stroke-width:4;stroke-linecap:round;opacity:.75}
+.wicker{fill:var(--wicker);stroke:var(--floor-ink);stroke-width:1.5;stroke-linejoin:round}
+.wickerline{fill:none;stroke:var(--floor-ink);stroke-width:1.2;opacity:.7}
+.oldball{fill:var(--wood-2);stroke:var(--floor-ink);stroke-width:1.3}
+.teamA{fill:var(--h4);stroke:var(--floor-ink);stroke-width:1.2;stroke-linejoin:round}
+.teamB{fill:var(--h3);stroke:var(--floor-ink);stroke-width:1.2;stroke-linejoin:round}
+.fixcard{display:grid;gap:.6rem;padding:.9rem 1rem;border-radius:16px;background:var(--card-2);border:1.5px solid var(--line-soft)}
+.fixcard .qq{font-weight:600;font-size:1.05rem;line-height:1.45}
+
+/* 6 star */
+.ringpic{max-width:340px}
+.ringguide{fill:none;stroke:var(--cline);stroke-width:2;stroke-dasharray:6 7;opacity:.85}
+.passline{stroke:var(--floor-ink);stroke-width:3;stroke-linecap:round;opacity:.72}
+.passline.last{stroke:var(--rim);stroke-width:4.5;opacity:1}
+.pdisc{fill:var(--card);stroke:var(--floor-ink);stroke-width:2}
+.pl.got .pdisc{fill:var(--q)}
+.pl.has .pdisc{stroke-width:4}
+.pl.out .pdisc{fill:var(--try-bg);stroke:var(--try);stroke-dasharray:4 3}
+svg text.pnum{fill:var(--fg)}
+.pl.got text.pnum{fill:var(--ink)}
+.pl.out text.pnum{fill:var(--try)}
+
+/* 7 champion */
+.bracket{max-width:560px}
+.bline{fill:none;stroke:var(--line);stroke-width:2;stroke-linejoin:round}
+.slotbox{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.slot.empty .slotbox{fill:transparent;stroke-dasharray:4 4}
+.slot.play{cursor:pointer}
+.slot.play .slotbox{stroke:var(--q-text,var(--q));stroke-width:3}
+.slot.play:hover .slotbox,.slot.play:focus-visible .slotbox{fill:var(--q-soft,var(--card-2))}
+.slot.lost{opacity:.5}
+.slot.cup .slotbox{stroke:var(--gold-text);stroke-width:2.5}
+.cross{fill:none;stroke:var(--try);stroke-width:2.6;stroke-linecap:round}
+.cupicon{--ic:var(--fg-faint);--ik:var(--card)}
+.slot.cup:not(.empty) .cupicon{--ic:var(--gold-text)}
+.team{stroke:var(--edge);stroke-width:1.5}
+.tA{fill:var(--h1)} .tB{fill:var(--h4)} .tC{fill:var(--h3)} .tD{fill:var(--h7)} .tE{fill:var(--h2)} .tF{fill:var(--h6)} .tG{fill:var(--h8)} .tH{fill:var(--h5)}
+
+/* figures in the reading text */
+.courtfig{background:var(--floor)}
+.zbadge{stroke:var(--floor-ink);stroke-width:2}

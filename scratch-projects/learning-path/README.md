@@ -6,6 +6,8 @@ read it, predict what a change will do, edit one thing, and test the result.
 
 ## Lessons
 
+For a simpler build-from-scratch activity, start with [Rainbow Pop](05-balloon-pop/README.md#rainbow-pop-build-it-yourself--2026-10-31): a six-block demo, artwork-only starter, and five short discovery prompts added on 2026-10-31. This is an alternative entry point, not evidence that any earlier lesson has been completed.
+
 1. [Catch the Star](01-catch-the-star/README.md) — keyboard events, movement,
    a forever loop, sensing, random positions, and a score variable.
 2. [Dodge the Meteor](02-dodge-the-meteor/README.md) — falling motion,

@@ -22,3 +22,9 @@ Reusable Scratch animations and learning games for the kids project.
 
 Add future Scratch files to this folder and list them above with a one-line
 description.
+
+## Additional beginner projects
+
+- [Bouncing Cat](beginner-lessons/bouncing-cat/README.md): a minimal move-and-bounce lesson.
+- [Tennis](tennis/README.md): editable ball and paddle examples, including reflected bounces.
+- [Rainbow Pop](learning-path/05-balloon-pop/README.md): a tiny click-to-score demo and blank practice starter.

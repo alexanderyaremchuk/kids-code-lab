@@ -1,0 +1,51 @@
+/* Layout: a coach's play diagram. Home is half a basketball court seen from above, with seven stops joined by passes and an
+   eighth under the basket for the child's own experiment; each stop opens one reading column with a small lab in it.
+   A school gym in daylight by default, an evening arena in dark mode. */
+:root{
+  color-scheme:light;
+  --bg:#E8EEF5; --bg-2:#DAE3EE; --card:#FFFFFF; --card-2:#F0F4F9; --line:#9DB0C7; --line-soft:#C9D5E3;
+  --fg:#14233B; --fg-soft:#394C68; --fg-faint:#536685;
+  --ink:#14233B; --gold:#FFA630; --gold-text:#8F4300;
+  --good:#136C44; --good-bg:#DCF2E2; --try:#974800; --try-bg:#FFEBCF; --info-bg:#DDE9FA;
+  --edge:#14233B; --press:#14233B; --haze:rgba(255,255,255,.75); --shade:rgba(20,35,59,.18);
+  /* one colour per stop: bounce, score, heart, arc, first game, passes, champion, and the child's own */
+  --h1:#FFA94D; --h2:#FFD43B; --h3:#FF8FA3; --h4:#74C0FC; --h5:#E3B778; --h6:#B9A2FF; --h7:#63E6BE; --h8:#B5E655;
+  /* the gym */
+  --floor:#EBC996; --floor-2:#D4AC72; --floor-ink:#3F2A12; --paint:#F2A25F; --cline:#FFFFFF;
+  --wall:#D3E2F2; --wall-2:#BCD0E6; --wall-ink:#14233B; --ball:#F08A2E; --ball-ink:#4A2508; --rim:#E8500F; --board:#FFFFFF; --steel:#7F8EA3;
+  --panel:#14233B; --lamp:#FFD166; --wood:#B98954; --wood-2:#E3C08E; --wood-ink:#4A2E12; --wicker:#D9A865;
+  --q:var(--gold); --q-mix:42%; --h-mix:0%; --mark:100%;
+  --marks:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cg fill='none' stroke='%2314233B' stroke-opacity='.055' stroke-width='2'%3E%3Ccircle cx='120' cy='120' r='72'/%3E%3Cpath d='M0 120H480M120 0V480M300 480V330A150 150 0 0 1 450 180H480M0 180H30M0 372H170A70 70 0 0 0 240 302V0'/%3E%3C/g%3E%3C/svg%3E");
+  --display:"Baloo 2",ui-rounded,"Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;
+  --body:"Andika",Verdana,"Segoe UI",system-ui,sans-serif;
+  --mono:var(--body);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --bg:#0C1422; --bg-2:#111C2F; --card:#17243B; --card-2:#1F3050; --line:#40608F; --line-soft:#2A3F63;
+  --fg:#EAF1FB; --fg-soft:#BAC9DF; --fg-faint:#8FA4C3;
+  --ink:#0C1422; --gold:#FFB04A; --gold-text:#FFC98A;
+  --good:#7BE8AB; --good-bg:#123F2E; --try:#FFBE7A; --try-bg:#40290F; --info-bg:#182C4C;
+  --edge:transparent; --press:#04080F; --haze:rgba(255,176,74,.07); --shade:rgba(0,0,0,.45);
+  --h1:#FFB866; --h2:#FFDD5C; --h3:#FF9DB0; --h4:#8CCBFF; --h5:#EAC48E; --h6:#C6B3FF; --h7:#7AEDCB; --h8:#C2EC6E;
+  --floor:#5E4426; --floor-2:#4A341B; --floor-ink:#FCEBD2; --paint:#8F4E1F; --cline:#F4E3C8;
+  --wall:#1B2B45; --wall-2:#263C5E; --wall-ink:#EAF1FB; --ball:#F08A2E; --ball-ink:#3A1C05; --rim:#FF6A2B; --board:#DCE6F2; --steel:#8496AE;
+  --panel:#060B14; --lamp:#FFD166; --wood:#A77B4B; --wood-2:#D2AC78; --wood-ink:#3A2410; --wicker:#C9995A;
+  --q-mix:62%; --h-mix:62%; --mark:0%;
+  --marks:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cg fill='none' stroke='%23EAF1FB' stroke-opacity='.045' stroke-width='2'%3E%3Ccircle cx='120' cy='120' r='72'/%3E%3Cpath d='M0 120H480M120 0V480M300 480V330A150 150 0 0 1 450 180H480M0 180H30M0 372H170A70 70 0 0 0 240 302V0'/%3E%3C/g%3E%3C/svg%3E");
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0C1422; --bg-2:#111C2F; --card:#17243B; --card-2:#1F3050; --line:#40608F; --line-soft:#2A3F63;
+  --fg:#EAF1FB; --fg-soft:#BAC9DF; --fg-faint:#8FA4C3;
+  --ink:#0C1422; --gold:#FFB04A; --gold-text:#FFC98A;
+  --good:#7BE8AB; --good-bg:#123F2E; --try:#FFBE7A; --try-bg:#40290F; --info-bg:#182C4C;
+  --edge:transparent; --press:#04080F; --haze:rgba(255,176,74,.07); --shade:rgba(0,0,0,.45);
+  --h1:#FFB866; --h2:#FFDD5C; --h3:#FF9DB0; --h4:#8CCBFF; --h5:#EAC48E; --h6:#C6B3FF; --h7:#7AEDCB; --h8:#C2EC6E;
+  --floor:#5E4426; --floor-2:#4A341B; --floor-ink:#FCEBD2; --paint:#8F4E1F; --cline:#F4E3C8;
+  --wall:#1B2B45; --wall-2:#263C5E; --wall-ink:#EAF1FB; --ball:#F08A2E; --ball-ink:#3A1C05; --rim:#FF6A2B; --board:#DCE6F2; --steel:#8496AE;
+  --panel:#060B14; --lamp:#FFD166; --wood:#A77B4B; --wood-2:#D2AC78; --wood-ink:#3A2410; --wicker:#C9995A;
+  --q-mix:62%; --h-mix:62%; --mark:0%;
+  --marks:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cg fill='none' stroke='%23EAF1FB' stroke-opacity='.045' stroke-width='2'%3E%3Ccircle cx='120' cy='120' r='72'/%3E%3Cpath d='M0 120H480M120 0V480M300 480V330A150 150 0 0 1 450 180H480M0 180H30M0 372H170A70 70 0 0 0 240 302V0'/%3E%3C/g%3E%3C/svg%3E");
+}
+:root[data-theme="light"]{color-scheme:light}

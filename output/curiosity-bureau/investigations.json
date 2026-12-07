@@ -1,0 +1,256 @@
+[
+  {
+    "id": "ink",
+    "subject": {"en": "Chemistry · observation", "da": "Kemi · iagttagelse", "es": "Química · observación"},
+    "title": {"en": "The colour hiding inside black", "da": "Farven, der gemmer sig i sort", "es": "El color escondido en el negro"},
+    "teaser": {"en": "Turn an ordinary pen mark into a trail of evidence.", "da": "Gør en almindelig tuschplet til et spor af beviser.", "es": "Convierte una mancha de rotulador en un rastro de pistas."},
+    "content": {
+      "en": {
+        "hook": "Two black pens leave almost identical marks. Could water reveal a difference your eyes missed? Your laboratory is a coffee filter.",
+        "question": "Will every black ink separate into the same colours? Make a prediction before the water touches the paper.",
+        "materials": "White coffee filters, two or three washable felt-tip pens, a pencil, ruler, scissors, clear cups, water and a tray. An adult can help with cutting. Use water only; do not taste the materials.",
+        "steps": [
+          "Cut one filter strip per pen, about 3 × 12 cm. Draw a pencil line 2 cm above each strip’s bottom. Put a small ink dot on that line; label the top in pencil.",
+          "Add about 0.5 cm of water to each cup. Hang a strip with its bottom touching the water and its ink dot above it. Fold the top over the rim to hold it. Keep the strips and water depths alike.",
+          "Watch for 5–10 minutes. Sketch what actually appears. Before water reaches the top, lift out the strip and mark the wet edge in pencil. Let it dry on the tray.",
+          "Compare the strips. Did colours separate, stay together, or barely move? Repeat an unclear result with a fresh strip. A surprising result is a reason to investigate, not to redraw your evidence."
+        ],
+        "create": "Make an ink detective card: attach two dried strips, draw their starting dots, and write or say one observation and one possible explanation. Then give a partner a mystery dot from one of those pens to investigate.",
+        "stretch": "Measure from the pencil line to a colour band and to the water’s final edge. Which travelled farther? Matching bands support a match between inks; they do not prove which person used a pen.",
+        "hints": ["Keep the original ink dot out of the water.", "Look for faint bands as well as bright ones.", "If nothing separates, check that the pen is washable and the water climbed the paper. Try another pen; separation is not guaranteed."],
+        "explanation": "Water travels through the paper and can carry dissolved dyes. Different dyes interact differently with the water and paper, so they may move different distances. This is paper chromatography. One visible band does not prove that the ink contains only one substance.",
+        "parentNote": "Allow a break while the water rises. Judge careful observation, not the number of colours produced. This is a real experiment: its result depends on the actual pens, paper and setup.",
+        "transfer": "How could you compare two mixtures that look the same without claiming more than your evidence shows?"
+      },
+      "da": {
+        "hook": "To sorte tuscher laver næsten ens pletter. Kan vand afsløre en forskel, som øjnene overså? Dit laboratorium er et kaffefilter.",
+        "question": "Vil alle sorte tuscher skille sig i de samme farver? Giv et bud, før vandet rører papiret.",
+        "materials": "Hvide kaffefiltre, to eller tre vaskbare tuscher, blyant, lineal, saks, gennemsigtige bægre, vand og en bakke. En voksen kan hjælpe med at klippe. Brug kun vand, og smag ikke på materialerne.",
+        "steps": [
+          "Klip en filterstrimmel til hver tusch, cirka 3 × 12 cm. Tegn en blyantsstreg 2 cm over bunden af hver strimmel. Sæt en lille tuschplet på stregen, og skriv tuschens navn øverst med blyant.",
+          "Hæld cirka 0,5 cm vand i hvert bæger. Hæng strimlen, så bunden rører vandet, men tuschpletten er over det. Fold toppen over kanten, så den bliver hængende. Brug ens strimler og samme vanddybde.",
+          "Kig i 5–10 minutter. Tegn det, du faktisk ser. Tag strimlen op, før vandet når toppen, og markér den våde kant med blyant. Lad den tørre på bakken.",
+          "Sammenlign strimlerne. Skiltes farverne, blev de sammen, eller flyttede de sig næsten ikke? Gentag et uklart forsøg med en ny strimmel. Et overraskende resultat er en grund til at undersøge mere, ikke til at ændre din tegning."
+        ],
+        "create": "Lav et kort til en farvedetektiv: sæt to tørre strimler på, tegn startpletterne, og skriv eller fortæl én iagttagelse og én mulig forklaring. Giv derefter en makker en hemmelig plet fra en af tuscherne, som skal undersøges.",
+        "stretch": "Mål fra blyantsstregen til et farvebånd og til vandets sidste kant. Hvad kom længst? Ens farvebånd støtter en idé om, at blækket passer sammen. De beviser ikke, hvem der brugte tuschen.",
+        "hints": ["Hold den oprindelige tuschplet over vandet.", "Se efter svage farvebånd såvel som tydelige.", "Hvis intet skiller sig, så tjek, om tuschen er vaskbar, og om vandet steg op i papiret. Prøv en anden tusch; farverne skiller sig ikke altid."],
+        "explanation": "Vand bevæger sig gennem papiret og kan tage opløste farvestoffer med. Farvestoffer reagerer forskelligt med vandet og papiret, så de kan bevæge sig forskellige afstande. Det kaldes papirkromatografi. Ét synligt bånd beviser ikke, at blækket kun indeholder ét stof.",
+        "parentNote": "Hold gerne en pause, mens vandet stiger. Læg vægt på omhyggelig iagttagelse frem for antallet af farver. Dette er et rigtigt forsøg: resultatet afhænger af de tuscher, det papir og den opstilling, I bruger.",
+        "transfer": "Hvordan kan du sammenligne to blandinger, der ser ens ud, uden at påstå mere, end dine fund viser?"
+      },
+      "es": {
+        "hook": "Dos rotuladores negros dejan manchas casi idénticas. ¿Podría el agua revelar una diferencia que tus ojos no vieron? Tu laboratorio es un filtro de café.",
+        "question": "¿Se separarán todas las tintas negras en los mismos colores? Haz una predicción antes de que el agua toque el papel.",
+        "materials": "Filtros de café blancos, dos o tres rotuladores lavables, lápiz, regla, tijeras, vasos transparentes, agua y una bandeja. Un adulto puede ayudar a recortar. Usa solo agua y no pruebes los materiales.",
+        "steps": [
+          "Recorta una tira de filtro por rotulador, de unos 3 × 12 cm. Traza con lápiz una línea a 2 cm del extremo inferior. Pon una pequeña mancha de tinta sobre esa línea y escribe arriba, a lápiz, qué rotulador usaste.",
+          "Pon unos 0,5 cm de agua en cada vaso. Cuelga una tira con su extremo inferior dentro del agua y la mancha por encima. Dobla la parte superior sobre el borde para sujetarla. Usa tiras iguales y la misma profundidad de agua.",
+          "Observa durante 5–10 minutos. Dibuja lo que aparezca de verdad. Antes de que el agua llegue arriba, saca la tira y marca con lápiz hasta dónde llegó. Déjala secar sobre la bandeja.",
+          "Compara las tiras. ¿Los colores se separaron, permanecieron juntos o apenas se movieron? Repite un resultado poco claro con otra tira. Un resultado sorprendente invita a investigar, no a cambiar el dibujo de tus observaciones."
+        ],
+        "create": "Haz una ficha de detective de tintas: pega dos tiras secas, dibuja las manchas iniciales y escribe o explica una observación y una posible explicación. Después, da a otra persona una mancha misteriosa de uno de esos rotuladores para que la investigue.",
+        "stretch": "Mide desde la línea de lápiz hasta una banda de color y hasta el límite del agua. ¿Cuál llegó más lejos? Unas bandas parecidas apoyan que dos tintas coincidan; no demuestran quién utilizó el rotulador.",
+        "hints": ["La mancha original debe quedar fuera del agua.", "Busca también bandas tenues, no solo colores intensos.", "Si nada se separa, comprueba que el rotulador sea lavable y que el agua haya subido por el papel. Prueba otro rotulador: la separación no está garantizada."],
+        "explanation": "El agua avanza por el papel y puede transportar los colorantes disueltos. Cada colorante interactúa de manera distinta con el agua y el papel, por lo que puede recorrer una distancia diferente. Esto se llama cromatografía en papel. Una sola banda visible no demuestra que la tinta contenga una única sustancia.",
+        "parentNote": "Se puede descansar mientras sube el agua. Valore la observación cuidadosa, no la cantidad de colores obtenidos. Es un experimento real: el resultado depende de los rotuladores, el papel y el montaje utilizados.",
+        "transfer": "¿Cómo compararías dos mezclas que parecen iguales sin afirmar más de lo que muestran las pruebas?"
+      }
+    },
+    "sources": [
+      {"title": "American Chemical Society · Chromatography: Color Clues", "url": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/chromatography.html", "note": {"en": "Background on separating dyes with water and paper; this strip investigation is our adaptation.", "da": "Baggrund om at adskille farvestoffer med vand og papir; forsøget med strimler er vores tilpasning.", "es": "Explica la separación de colorantes con agua y papel; la investigación con tiras es nuestra adaptación."}},
+      {"title": "National Inventors Hall of Fame · Marker Mystery", "url": "https://www.invent.org/blog/stem-activity/marker-mystery", "note": {"en": "Water-soluble marker strips and keeping the ink above the water.", "da": "Strimler med vandopløselig tusch og placering af pletten over vandet.", "es": "Tiras con tinta soluble en agua y colocación de la mancha por encima del agua."}}
+    ]
+  },
+  {
+    "id": "flight",
+    "subject": {"en": "Engineering · fair tests", "da": "Teknik · fair forsøg", "es": "Ingeniería · pruebas comparables"},
+    "title": {"en": "The slowest way down", "da": "Den langsomste vej ned", "es": "La bajada más lenta"},
+    "teaser": {"en": "Build a falling machine, then improve it with evidence.", "da": "Byg en faldemaskine, og forbedr den med forsøg.", "es": "Construye una máquina que cae y mejórala con pruebas."},
+    "content": {
+      "en": {
+        "hook": "Your rescue capsule has no motor. Its only trick is a spinning piece of paper. Can one small design change help it stay in the air?",
+        "question": "Which will land later: ordinary blades, or blades with their tips folded back? Explain your prediction before testing.",
+        "materials": "Two equal sheets of ordinary paper, ruler, pencil and scissors; an adult helps with cuts. Clear a floor space. Drop from shoulder height with feet on the floor, away from faces. No climbing or throwing.",
+        "steps": [
+          "Make two identical 6 × 16 cm rectangles. Measure 8 cm down from the top. Cut down the centre from the top to that mark, making two blades. At the 8 cm level, cut 2 cm inward from each side, leaving a 2 cm middle connection.",
+          "Below those side cuts, fold each outer 2 cm panel onto the middle panel. Fold the bottom 2 cm upward. Fold one top blade forward and the other backward at the 8 cm line. Open them to make a T-shaped rotor. Label the machines A and B.",
+          "Leave A unchanged. On B, fold the last 2 cm of BOTH blade tips back flat against their blades. This is the one design change being tested. Make a trial drop to check both can spin.",
+          "Release both together from the same shoulder height without pushing. Record A later, B later, or unclear. Repeat three times, swapping left and right positions. If release times differ, repeat that trial rather than counting it.",
+          "Compare all three trials. Do they agree? If the difference is too small to judge, say so. Make a proposed improvement and explain what you would keep the same in the next test."
+        ],
+        "create": "Make a three-panel engineering comic: my first idea; what happened; what I would change. Include an uncertain result if that is what you saw. Swap tester and observer roles.",
+        "stretch": "Reverse BOTH main blade folds on one machine. Predict whether the direction of spin changes. Test that question separately from the tip-fold comparison.",
+        "hints": ["Check that the two main blades bend in opposite directions.", "Compare one chosen design change while keeping paper, release height and release method alike.", "One lucky drop is weak evidence. Look across repeated trials and keep the unclear ones visible."],
+        "explanation": "Moving air pushes on the angled blades as the paper falls, making the rotor spin and affecting its descent. Folding the tips changes several physical features, including effective blade length and stiffness. The test compares two designs; it does not isolate length alone or guarantee that one always wins.",
+        "parentNote": "Building may need a separate short visit. Help with the precise cuts and release; let the children own the prediction and explanation. This falling paper rotor has no powered lift like a real helicopter.",
+        "transfer": "If you changed the paper, blades and drop height together, what could you honestly conclude about the cause of any difference?"
+      },
+      "da": {
+        "hook": "Din redningskapsel har ingen motor. Dens eneste trick er et stykke papir, der drejer rundt. Kan én lille ændring holde den længere i luften?",
+        "question": "Hvad lander sidst: almindelige rotorblade eller blade med spidserne foldet tilbage? Forklar dit bud før forsøget.",
+        "materials": "To ens ark almindeligt papir, lineal, blyant og saks; en voksen hjælper med at klippe. Ryd et område på gulvet. Slip fra skulderhøjde med fødderne på gulvet og væk fra ansigter. Undlad at klatre eller kaste.",
+        "steps": [
+          "Lav to ens rektangler på 6 × 16 cm. Mål 8 cm ned fra toppen. Klip ned gennem midten fra toppen til mærket, så der dannes to rotorblade. Ved 8 cm-mærket klipper du 2 cm ind fra hver side, så der er en 2 cm bred forbindelse i midten.",
+          "Under sideklippene folder du de to yderste felter på hver 2 cm ind over midterfeltet. Fold de nederste 2 cm op. Fold det ene rotorblad frem og det andet tilbage ved 8 cm-linjen. Åbn dem, så rotoren ligner et T. Kald maskinerne A og B.",
+          "Lad A være som den er. På B folder du de yderste 2 cm af BEGGE rotorblade tilbage, fladt mod bladene. Det er den ene ændring, du undersøger. Lav et prøveslip, så du ved, at begge kan dreje.",
+          "Slip begge samtidig fra samme skulderhøjde uden at skubbe. Notér: A lander sidst, B lander sidst eller uklart. Gentag tre gange, og byt deres placering til venstre og højre. Hvis de ikke slippes samtidig, gentager du forsøget uden at tælle det med.",
+          "Sammenlign alle tre forsøg. Viser de det samme? Sig det, hvis forskellen er for lille til at vurdere. Foreslå en forbedring, og forklar, hvad du vil holde ens i næste forsøg."
+        ],
+        "create": "Lav en ingeniørtegneserie med tre billeder: min første idé; det, der skete; det, jeg vil ændre. Tag et usikkert resultat med, hvis det var det, du så. Byt roller som forsøgsleder og observatør.",
+        "stretch": "Vend BEGGE rotorblades hovedfolder på én maskine. Giv et bud på, om den drejer den modsatte vej. Undersøg dette i et særskilt forsøg.",
+        "hints": ["Tjek, at de to rotorblade bøjer hver sin vej.", "Undersøg én valgt ændring, og brug samme papir, sliphøjde og måde at slippe på.", "Ét heldigt fald er et spinkelt bevis. Sammenlign flere forsøg, og skjul ikke de uklare resultater."],
+        "explanation": "Luft, der bevæger sig forbi de skrå blade, får rotoren til at dreje og påvirker faldet. Når spidserne foldes, ændres flere fysiske egenskaber, blandt andet bladenes effektive længde og stivhed. Forsøget sammenligner to konstruktioner; det isolerer ikke længden alene og garanterer ikke, at én altid vinder.",
+        "parentNote": "Byggeriet kan få sin egen korte session. Hjælp med præcise klip og med at slippe samtidig; lad børnene stå for bud og forklaringer. Papirrotoren falder og har ingen motordrevet opdrift som en rigtig helikopter.",
+        "transfer": "Hvis du ændrede papir, rotorblade og sliphøjde på én gang, hvad kunne du så ærligt sige om årsagen til en forskel?"
+      },
+      "es": {
+        "hook": "Tu cápsula de rescate no tiene motor. Su único truco es un trozo de papel que gira. ¿Puede un pequeño cambio mantenerla más tiempo en el aire?",
+        "question": "¿Qué aterrizará después: las palas normales o las palas con las puntas dobladas hacia atrás? Explica tu predicción antes de probarlo.",
+        "materials": "Dos hojas iguales de papel normal, regla, lápiz y tijeras; un adulto ayuda con los cortes. Despeja una zona del suelo. Suelta los modelos a la altura de los hombros, con los pies en el suelo y lejos de las caras. No te subas a muebles ni los lances.",
+        "steps": [
+          "Haz dos rectángulos iguales de 6 × 16 cm. Marca 8 cm desde el borde superior. Corta por el centro desde arriba hasta esa marca para formar dos palas. A la altura de la marca, corta 2 cm hacia dentro desde cada lado, dejando una unión central de 2 cm.",
+          "Por debajo de esos cortes laterales, dobla cada panel exterior de 2 cm sobre el panel central. Dobla hacia arriba los 2 cm inferiores. Dobla una pala hacia delante y la otra hacia atrás por la línea de 8 cm. Ábrelas para formar un rotor en T. Llama A y B a los modelos.",
+          "Deja A como está. En B, dobla los últimos 2 cm de AMBAS palas hacia atrás, planos contra las palas. Este es el único cambio de diseño que compararás. Haz una caída de prueba para comprobar que ambos pueden girar.",
+          "Suéltalos a la vez desde la misma altura de los hombros, sin empujar. Anota: A aterriza después, B aterriza después o no está claro. Repite tres veces, intercambiando sus posiciones izquierda y derecha. Si no los sueltas a la vez, repite esa prueba sin contarla.",
+          "Compara las tres pruebas. ¿Coinciden? Si la diferencia es demasiado pequeña para distinguirla, dilo. Propón una mejora y explica qué mantendrías igual en la siguiente prueba."
+        ],
+        "create": "Dibuja un cómic de ingeniería de tres viñetas: mi primera idea; lo que ocurrió; lo que cambiaría. Incluye un resultado dudoso si eso fue lo que viste. Intercambiad los papeles de quien prueba y quien observa.",
+        "stretch": "Invierte los pliegues principales de AMBAS palas de un modelo. Predice si cambiará el sentido de giro. Investiga esa pregunta por separado de la comparación de las puntas.",
+        "hints": ["Comprueba que las dos palas se doblan en sentidos opuestos.", "Compara un cambio elegido y mantén iguales el papel, la altura y la forma de soltar los modelos.", "Una caída afortunada es una prueba débil. Compara varios intentos y conserva los resultados dudosos."],
+        "explanation": "Al caer el papel, el aire empuja las palas inclinadas, hace girar el rotor e influye en el descenso. Doblar las puntas cambia varias propiedades físicas, como la longitud efectiva y la rigidez. La prueba compara dos diseños: no estudia solo la longitud ni garantiza que uno gane siempre.",
+        "parentNote": "La construcción puede ocupar una sesión breve aparte. Ayude con los cortes y con la suelta simultánea; deje que los niños decidan sus predicciones y explicaciones. Este rotor de papel cae y no tiene sustentación impulsada por un motor como un helicóptero real.",
+        "transfer": "Si cambiaras a la vez el papel, las palas y la altura, ¿qué podrías concluir honestamente sobre la causa de cualquier diferencia?"
+      }
+    },
+    "sources": [{"title": "NASA JPL · Make a Paper Mars Helicopter", "url": "https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-mars-helicopter-2/", "note": {"en": "Inspiration for folding a rotor and revising a design. The dimensions, paired test and floor-level limits here are our adaptation.", "da": "Inspiration til en foldet rotor og forbedring af en konstruktion. Målene, parforsøget og reglen om at blive på gulvet er vores tilpasning.", "es": "Inspira la construcción y mejora de un rotor. Las medidas, la comparación por parejas y la norma de permanecer en el suelo son nuestra adaptación."}}]
+  },
+  {
+    "id": "dig",
+    "subject": {"en": "Archaeology · evidence", "da": "Arkæologi · spor", "es": "Arqueología · evidencias"},
+    "title": {"en": "The museum of maybe", "da": "Måske-museet", "es": "El museo del quizá"},
+    "teaser": {"en": "Tell a story about the past without inventing certainty.", "da": "Fortæl om fortiden uden at opfinde sikker viden.", "es": "Cuenta una historia del pasado sin inventarte certezas."},
+    "clues": {
+      "en": ["A lower floor has a hearth and pottery fragments with black marks on their outer surfaces.", "A stone disc with a central hole and a worn groove lies beside the doorway on that floor.", "A layer of broken roof tiles covers the floor. A narrow pit was later dug through that tile layer into the floor below.", "An iron nail lies deep inside the material that filled the narrow pit. It was not found on the undisturbed lower floor."],
+      "da": ["På et nedre gulv findes et ildsted og potteskår med sorte mærker på ydersiden.", "En stenskive med et hul i midten og en slidt rille ligger ved døråbningen på gulvet.", "Et lag knækkede tagsten dækker gulvet. Senere blev en smal grube gravet gennem tagstenslaget og ned i gulvet.", "Et jernsøm ligger dybt nede i det materiale, der fyldte den smalle grube. Det blev ikke fundet på det uforstyrrede nedre gulv."],
+      "es": ["Un suelo inferior tiene un hogar y fragmentos de cerámica con marcas negras en la superficie exterior.", "Junto a la puerta, sobre ese suelo, hay un disco de piedra con un agujero central y un surco desgastado.", "Una capa de tejas rotas cubre el suelo. Más tarde se excavó un hoyo estrecho que atravesó las tejas y entró en el suelo inferior.", "Hay un clavo de hierro a bastante profundidad, dentro del material que rellenó el hoyo. No se encontró sobre el suelo inferior sin alterar."]
+    },
+    "content": {
+      "en": {
+        "hook": "A museum wants a label for a mysterious room. One writer says, “A family cooked here.” Another says, “This was a workshop.” You have four clues and permission to disagree with both.",
+        "question": "What can these finds tell us—and what must remain a question? This is a fictional excavation invented for this mission.",
+        "materials": "Paper, pencils and the four clue cards. No digging or real artefacts needed. You can draw, dictate or speak your museum label.",
+        "steps": [
+          "Reveal the clues one at a time. After each, separate a recorded observation from an interpretation. “The pot has black marks” is different from “someone cooked soup in it.”",
+          "Draw a side view: lower floor, tile layer above it, then a later pit cutting through both. Put the nail in the pit fill. Explain why a deep object is not automatically an old object.",
+          "Build two possible stories that fit all four clues. A room could serve several purposes or change its use. For each story, point to supporting evidence and one unanswered question.",
+          "Choose the next investigation you would request: examine residues on the pottery, study wear on the disc, or compare the room with neighbouring spaces. Explain how your chosen evidence could distinguish your stories."
+        ],
+        "create": "Curate a tiny exhibition. Give it three labels: “We observed…”, “This may mean…”, and “We still need to find out…”. Ask a partner to spot one claim that needs softer wording or stronger evidence.",
+        "stretch": "Invent an extra clue that weakens your favourite story. Update the label rather than defending the old version at all costs. Could your new clue fit more than one explanation too?",
+        "hints": ["Objects make more sense when you know where and with what they were found.", "The pit cuts older layers. Its fill arrived after the pit was dug.", "The disc’s shape alone cannot tell you its exact use or who used it."],
+        "explanation": "Archaeologists record context: an object’s location and relationships to layers and other finds. Cooking is plausible here, but the clues do not establish the users, exact date, only activity or final cause of abandonment. The nail’s depth cannot make it contemporary with the floor because it lies in a later pit fill. Even that fill could contain a reused older nail.",
+        "parentNote": "There is no secret single correct story. Look for claims linked to clues, willingness to revise, and a useful next question. The lesson concerns how historical knowledge is built, not identifying an ancient culture from invented finds.",
+        "transfer": "When reading a confident headline, how could you separate what was observed from the story someone built around it?"
+      },
+      "da": {
+        "hook": "Et museum mangler en tekst om et mystisk rum. Én forfatter skriver: “Her lavede en familie mad.” En anden siger: “Det var et værksted.” Du har fire spor og lov til at være uenig med begge.",
+        "question": "Hvad kan fundene fortælle os, og hvad må stadig være et spørgsmål? Udgravningen er opdigtet til denne mission.",
+        "materials": "Papir, blyanter og de fire sporkort. Der skal ikke graves eller bruges rigtige oldsager. Du kan tegne, diktere eller fortælle din museumstekst.",
+        "steps": [
+          "Åbn sporene ét ad gangen. Skeln efter hvert spor mellem en registreret iagttagelse og en fortolkning. “Potten har sorte mærker” er ikke det samme som “nogen kogte suppe i den”.",
+          "Tegn et snit fra siden: det nedre gulv, tagstenslaget ovenpå og en senere grube gennem begge lag. Placér sømmet i grubens fyld. Forklar, hvorfor en genstand langt nede ikke automatisk er gammel.",
+          "Lav to mulige fortællinger, som passer med alle fire spor. Et rum kan have flere formål eller skifte anvendelse. Find noget, der støtter hver fortælling, og ét ubesvaret spørgsmål.",
+          "Vælg en undersøgelse, du vil bede om: undersøg rester på keramikken, slid på skiven eller sammenlign rummet med naborum. Forklar, hvordan de nye oplysninger kan hjælpe dig med at skelne mellem fortællingerne."
+        ],
+        "create": "Lav en lille udstilling med tre skilte: “Vi iagttog…”, “Det kan betyde…”, og “Vi mangler stadig at undersøge…”. Bed en makker finde en påstand, der bør formuleres mere forsigtigt eller kræver flere spor.",
+        "stretch": "Opfind et ekstra spor, som svækker din yndlingsfortælling. Ret museumsteksten i stedet for at forsvare den gamle version for enhver pris. Kan dit nye spor også passe med flere forklaringer?",
+        "hints": ["Genstande giver mere mening, når du ved, hvor og sammen med hvad de blev fundet.", "Gruben skærer gennem ældre lag. Fyldet kom til, efter at gruben blev gravet.", "Skivens form alene fortæller ikke præcis, hvad den blev brugt til, eller hvem der brugte den."],
+        "explanation": "Arkæologer registrerer fundenes sammenhæng: placering og forhold til lag og andre fund. Madlavning er en mulig forklaring, men sporene fastslår ikke brugerne, den præcise dato, den eneste aktivitet eller grunden til, at rummet blev forladt. Sømmets dybde gør det ikke samtidigt med gulvet, fordi det ligger i en senere grubes fyld. Fyldet kan endda indeholde et ældre søm, der blev genbrugt.",
+        "parentNote": "Der findes ikke én hemmelig facitfortælling. Læg mærke til, om børnene forbinder påstande med spor, reviderer deres idéer og stiller et nyttigt næste spørgsmål. Missionen handler om, hvordan historisk viden opbygges, ikke om at genkende en oldtidskultur ud fra opdigtede fund.",
+        "transfer": "Hvordan kan du i en skråsikker overskrift skelne mellem det, nogen har iagttaget, og fortællingen, de har bygget op omkring det?"
+      },
+      "es": {
+        "hook": "Un museo necesita un cartel para una habitación misteriosa. Una persona escribe: “Aquí cocinaba una familia”. Otra dice: “Era un taller”. Tienes cuatro pistas y permiso para discrepar con ambas.",
+        "question": "¿Qué nos pueden contar estos hallazgos y qué debe seguir siendo una pregunta? Esta excavación es ficticia y se ha inventado para la misión.",
+        "materials": "Papel, lápices y las cuatro tarjetas de pistas. No hace falta excavar ni utilizar objetos antiguos reales. Puedes dibujar, dictar o explicar tu cartel del museo.",
+        "steps": [
+          "Descubre las pistas de una en una. Después de cada una, separa una observación registrada de una interpretación. “La vasija tiene marcas negras” no es lo mismo que “alguien cocinó sopa en ella”.",
+          "Dibuja una vista lateral: el suelo inferior, la capa de tejas encima y un hoyo posterior que atraviesa ambos. Coloca el clavo en el relleno del hoyo. Explica por qué un objeto profundo no es automáticamente antiguo.",
+          "Construye dos historias posibles que encajen con las cuatro pistas. Una habitación puede tener varios usos o cambiar de función. Para cada historia, señala una prueba que la apoye y una pregunta sin resolver.",
+          "Elige la siguiente investigación que pedirías: analizar restos en la cerámica, estudiar el desgaste del disco o comparar la habitación con espacios vecinos. Explica cómo esas nuevas pruebas permitirían distinguir tus historias."
+        ],
+        "create": "Organiza una pequeña exposición con tres carteles: “Observamos…”, “Esto podría significar…”, y “Aún necesitamos averiguar…”. Pide a otra persona que encuentre una afirmación que necesite palabras más prudentes o mejores pruebas.",
+        "stretch": "Inventa otra pista que debilite tu historia favorita. Actualiza el cartel en vez de defender la versión anterior a toda costa. ¿Podría tu nueva pista encajar también con más de una explicación?",
+        "hints": ["Los objetos se entienden mejor cuando sabemos dónde y junto a qué se encontraron.", "El hoyo atraviesa capas más antiguas. Su relleno llegó después de que se excavara.", "La forma del disco por sí sola no revela su uso exacto ni quién lo utilizó."],
+        "explanation": "La arqueología registra el contexto: la ubicación de un objeto y su relación con las capas y otros hallazgos. Cocinar es una posibilidad, pero las pistas no establecen quién usó el lugar, la fecha exacta, su única actividad ni la causa final del abandono. La profundidad del clavo no lo hace contemporáneo del suelo: está en el relleno de un hoyo posterior. Ese relleno incluso podría contener un clavo antiguo reutilizado.",
+        "parentNote": "No hay una única historia correcta escondida. Busque afirmaciones apoyadas en pistas, disposición a revisar ideas y una buena pregunta siguiente. La misión trata de cómo se construye el conocimiento histórico, no de identificar una cultura antigua mediante hallazgos inventados.",
+        "transfer": "Al leer un titular muy seguro, ¿cómo distinguirías lo observado de la historia que alguien construyó a su alrededor?"
+      }
+    },
+    "sources": [{"title": "Archaeological Institute of America · Glossary", "url": "https://www.archaeological.org/programs/educators/introduction-to-archaeology/glossary/", "note": {"en": "Background on context, stratigraphy and disturbed deposits. All four clue cards are invented.", "da": "Baggrund om kontekst, stratigrafi og forstyrrede aflejringer. Alle fire sporkort er opdigtede.", "es": "Explica contexto, estratigrafía y depósitos alterados. Las cuatro tarjetas de pistas son inventadas."}}]
+  },
+  {
+    "id": "planet",
+    "subject": {"en": "Astronomy · models", "da": "Astronomi · modeller", "es": "Astronomía · modelos"},
+    "title": {"en": "Find a world you cannot see", "da": "Find en verden, du ikke kan se", "es": "Encuentra un mundo que no puedes ver"},
+    "teaser": {"en": "Hunt for a planet in a tiny dip of starlight.", "da": "Led efter en planet i et lille fald i stjernelyset.", "es": "Busca un planeta en una pequeña bajada de luz estelar."},
+    "content": {
+      "en": {
+        "hook": "The telescope shows one bright dot. Yet the light keeps dipping at regular intervals. Could an unseen world be crossing in front of its star?",
+        "question": "If a planet is twice as wide, will it block twice as much light—or something else? Predict before changing the model.",
+        "materials": "Paper and pencil. For an optional demonstration: an ordinary torch, a small ball and a wall. Shine at the wall, not into eyes. Do not use the Sun or a laser.",
+        "steps": [
+          "Read this invented brightness sequence at equal time steps: 100, 100, 99, 99, 100; then the pattern repeats. Draw its shape. What stays steady, and what changes? These are model numbers, not telescope measurements.",
+          "In the model, compare planet radii of 10%, 20% and 30% of the star’s radius. Keep the same star and a central crossing. Predict which dip is deepest, then inspect the result.",
+          "Sketch what the observer sees before, during and after a crossing. Explain why a bigger planet can block more light even though you cannot see the planet itself in the distant telescope view.",
+          "If you have the materials, move the ball across the torch beam onto a wall. Describe how it blocks light. This is an analogy: the shadow on the wall is not what the telescope measures.",
+          "Invent a second explanation for dimming, such as another star passing in front, or a changing star. Decide what extra observations would help. A repeating dip is a clue worth checking, not automatic proof of a planet."
+        ],
+        "create": "Record or perform a one-minute discovery announcement with three parts: “We noticed…”, “Our model suggests…”, and “Before claiming a planet, we would check…”. A drawing can replace the recording.",
+        "stretch": "A circle twice as wide covers four times the area. Can you use that idea to explain why our 10%, 20% and 30% radius models hide 1%, 4% and 9% of the star’s light?",
+        "hints": ["The dip represents light missing from the observer’s view.", "Compare covered area, not just the width of the planet.", "Our model assumes an equally bright stellar disc and full overlap at the middle of the crossing. Real stars and observations are more complicated."],
+        "explanation": "During a transit, a planet passes between its star and the observer. For our uniform-brightness disc with full overlap, the blocked fraction is the planet-to-star radius ratio squared. Thus the model gives remaining brightness 99%, 96% or 91%. Real light curves include gradual entry and exit, uneven stellar brightness, noise and possible non-planet explanations.",
+        "parentNote": "Start with larger planet, deeper dip; the square relationship is optional. Ask children to distinguish what the model assumes from what a real observation could establish. No actual planet discovery is claimed here.",
+        "transfer": "What else could you learn about something hidden by measuring its effect on something you can see?"
+      },
+      "da": {
+        "hook": "Teleskopet viser én lysende prik. Alligevel falder lysstyrken igen og igen med regelmæssige mellemrum. Kan en usynlig verden bevæge sig foran stjernen?",
+        "question": "Hvis en planet er dobbelt så bred, blokerer den så dobbelt så meget lys eller noget andet? Giv et bud, før du ændrer modellen.",
+        "materials": "Papir og blyant. Til en frivillig demonstration: en almindelig lommelygte, en lille bold og en væg. Lys mod væggen, ikke ind i øjne. Brug hverken Solen eller en laser.",
+        "steps": [
+          "Læs denne opdigtede række af lysstyrker med lige lange tidsrum mellem målingerne: 100, 100, 99, 99, 100; derefter gentages mønstret. Tegn formen. Hvad er stabilt, og hvad ændrer sig? Det er modeltal, ikke målinger fra et teleskop.",
+          "Sammenlign planetradier på 10 %, 20 % og 30 % af stjernens radius i modellen. Brug samme stjerne og en passage over midten. Giv et bud på, hvilket fald der bliver størst, og se så resultatet.",
+          "Tegn, hvad observatøren ser før, under og efter passagen. Forklar, hvorfor en større planet kan blokere mere lys, selv om du ikke kan se selve planeten i det fjerne teleskopbillede.",
+          "Hvis du har materialerne, så før bolden gennem lommelygtens lys mod væggen. Beskriv, hvordan den blokerer lyset. Det er en sammenligning: skyggen på væggen er ikke det, teleskopet måler.",
+          "Find på en anden forklaring på svagere lys, for eksempel en anden stjerne foran den første eller en stjerne, der ændrer sig. Vælg ekstra observationer, der kan hjælpe. Et gentaget fald er et spor, der skal undersøges, ikke et automatisk bevis på en planet."
+        ],
+        "create": "Optag eller fremfør en nyhed på ét minut med tre dele: “Vi lagde mærke til…”, “Vores model tyder på…”, og “Før vi påstår, at det er en planet, vil vi tjekke…”. Du kan tegne i stedet for at optage.",
+        "stretch": "En cirkel, der er dobbelt så bred, har fire gange så stort areal. Kan du bruge det til at forklare, hvorfor modellerne med 10 %, 20 % og 30 % radius skjuler 1 %, 4 % og 9 % af stjernens lys?",
+        "hints": ["Faldet viser lys, som ikke når frem til observatøren.", "Sammenlign det dækkede areal, ikke kun planetens bredde.", "Modellen antager en stjerneskive med ens lysstyrke overalt, og at planeten er helt foran skiven midt i passagen. Rigtige stjerner og målinger er mere komplicerede."],
+        "explanation": "Ved en transit passerer en planet mellem sin stjerne og observatøren. I vores model med ens lysstyrke og fuldt overlap er den blokerede andel forholdet mellem planetens og stjernens radius ganget med sig selv. Derfor er den resterende lysstyrke 99 %, 96 % eller 91 %. Rigtige lyskurver har gradvis ind- og udgang, ujævn lysstyrke, målestøj og mulige forklaringer uden planeter.",
+        "parentNote": "Begynd med sammenhængen større planet, større fald; kvadratforholdet er frivilligt. Bed børnene skelne mellem modellens antagelser og det, en rigtig observation kan vise. Her påstår vi ikke at have opdaget en rigtig planet.",
+        "transfer": "Hvad kan du ellers lære om noget skjult ved at måle dets virkning på noget, du kan se?"
+      },
+      "es": {
+        "hook": "El telescopio muestra un punto brillante. Sin embargo, su luz disminuye a intervalos regulares. ¿Podría un mundo invisible estar pasando por delante de su estrella?",
+        "question": "Si un planeta es el doble de ancho, ¿bloqueará el doble de luz o una cantidad distinta? Haz una predicción antes de cambiar el modelo.",
+        "materials": "Papel y lápiz. Para una demostración opcional: una linterna normal, una pelota pequeña y una pared. Ilumina la pared, no los ojos. No utilices el Sol ni un láser.",
+        "steps": [
+          "Lee esta secuencia inventada de brillo, con intervalos de tiempo iguales: 100, 100, 99, 99, 100; después se repite el patrón. Dibuja su forma. ¿Qué permanece estable y qué cambia? Son números de un modelo, no mediciones de un telescopio.",
+          "En el modelo, compara planetas con radios del 10 %, 20 % y 30 % del radio de la estrella. Mantén la misma estrella y un cruce por el centro. Predice qué bajada será más profunda y después observa el resultado.",
+          "Dibuja lo que ve quien observa antes, durante y después del cruce. Explica por qué un planeta mayor puede bloquear más luz aunque no distingamos el propio planeta en la imagen del telescopio lejano.",
+          "Si tienes los materiales, mueve la pelota por el haz de la linterna hacia la pared. Describe cómo bloquea luz. Es una analogía: la sombra de la pared no es lo que mide el telescopio.",
+          "Inventa otra explicación para la disminución de luz, como otra estrella que pasa por delante o una estrella que cambia. Decide qué observaciones adicionales ayudarían. Una bajada repetida es una pista que investigar, no una prueba automática de un planeta."
+        ],
+        "create": "Graba o representa un anuncio de descubrimiento de un minuto con tres partes: “Observamos…”, “Nuestro modelo sugiere…”, y “Antes de afirmar que hay un planeta, comprobaríamos…”. Puedes dibujarlo en vez de grabarlo.",
+        "stretch": "Un círculo el doble de ancho ocupa cuatro veces más área. ¿Puedes usar esa idea para explicar por qué nuestros modelos con radios del 10 %, 20 % y 30 % ocultan el 1 %, 4 % y 9 % de la luz estelar?",
+        "hints": ["La bajada representa luz que no llega a quien observa.", "Compara el área cubierta, no solo la anchura del planeta.", "Nuestro modelo supone un disco estelar con brillo uniforme y el planeta completamente delante de él a mitad del cruce. Las estrellas y las observaciones reales son más complicadas."],
+        "explanation": "Durante un tránsito, un planeta pasa entre su estrella y quien observa. En nuestro disco de brillo uniforme, con el planeta completamente superpuesto, la fracción bloqueada es la proporción entre los radios del planeta y la estrella multiplicada por sí misma. Así, queda el 99 %, 96 % o 91 % del brillo. Las curvas reales tienen entradas y salidas graduales, brillo estelar desigual, ruido y posibles explicaciones sin planetas.",
+        "parentNote": "Empiece por la idea de que un planeta mayor produce una bajada mayor; la relación al cuadrado es opcional. Pida distinguir las suposiciones del modelo de lo que podría establecer una observación real. Aquí no se afirma haber descubierto ningún planeta real.",
+        "transfer": "¿Qué otra cosa podrías aprender sobre algo oculto midiendo su efecto sobre algo que sí puedes ver?"
+      }
+    },
+    "sources": [{"title": "NASA Science · What’s a transit?", "url": "https://science.nasa.gov/exoplanets/whats-a-transit/", "note": {"en": "Scientific background for transit detection. The numerical sequence and uniform-disc model here are invented teaching examples.", "da": "Faglig baggrund om at finde planeter med transitter. Talrækken og modellen med ens lysstyrke er opdigtede undervisningseksempler.", "es": "Fundamento científico de la detección por tránsitos. La secuencia numérica y el modelo de disco uniforme son ejemplos didácticos inventados."}}]
+  }
+]

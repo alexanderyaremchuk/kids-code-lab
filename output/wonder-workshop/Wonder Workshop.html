@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Five playful learning labs. Move, build, test and discover. English, Danish and Spanish."><title>Wonder Workshop</title><style>:root{font-family:ui-rounded,'Avenir Next','Segoe UI',sans-serif;color:#222b3c;background:#f2f5fa;font-size:17px;--navy:#222b3c;--mint:#cbf0e2;--purple:#6156bc;--coral:#e89772;--line:#d5dde7;--teal:#086c67;--surface:#fff}*{box-sizing:border-box}body{margin:0}button,select,input{font:inherit}button,select{cursor:pointer}button{border:1px solid #cbd6e2;border-radius:12px;padding:.6rem 1rem;min-height:44px;background:white;color:var(--navy);font-weight:650}button:hover{border-color:var(--teal);background:#f2faf7}button[aria-pressed=true]{background:#e2f5ed;border-color:#147e67;box-shadow:inset 0 0 0 1px #147e67}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #6156bc;outline-offset:3px}input[type=range]{accent-color:#147e67;cursor:ew-resize}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#08544f;color:white}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}header{max-width:1080px;padding:1rem 1.5rem .75rem;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem}.brand-icon{font-size:2rem;color:#6156bc;line-height:1}.brand b{font-size:1.04rem;display:block;font-weight:800}.brand span:not(.brand-icon){display:block;font-size:.78rem;color:#536578;margin-top:.16rem}.lang select{appearance:none;min-height:44px;padding:.4rem 1.8rem .4rem .8rem;border:1px solid var(--line);border-radius:11px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23222b3c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .55rem center;color:var(--navy)}main{max-width:1080px;margin:auto;padding:0 1.5rem 1.5rem}.skip{position:absolute;top:-100px;left:1rem;padding:1rem;background:white;z-index:100}.skip:focus{top:0}nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem;margin:.5rem 0 1rem}nav button{display:flex;align-items:center;gap:.55rem;justify-content:center;min-height:64px;font-size:.88rem;padding:.4rem .5rem;line-height:1.2;background:transparent;border-color:transparent;border-radius:14px}nav button svg{width:42px;height:42px;flex-shrink:0;overflow:visible}nav button[aria-pressed=true]{background:white;border-color:#b4c7cd;box-shadow:0 3px 0 #dde7e9}nav button:hover{background:white}.workshop{background:white;border:1px solid var(--line);border-radius:24px;padding:1.35rem 1.6rem 1rem;box-shadow:0 5px 0 #e7edf3}.challenge-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}.challenge-heading>div:first-child{max-width:100%}.challenge-heading p{font-size:.73rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .25rem;color:#566979}h1{font-size:clamp(1.7rem,3vw,2.25rem);letter-spacing:-.03em;line-height:1.15;margin:0;font-weight:800}#levels{display:flex;gap:.35rem;flex-shrink:0}#levels button{padding:0;width:44px;height:44px;border-radius:50%;font-size:.9rem}#goal{font-size:1.12rem;font-weight:550;margin:.65rem 0 1rem;line-height:1.4;max-width:68ch}#play{min-height:320px;position:relative;margin:0 auto;width:100%;isolation:isolate}#play button{font-size:.92rem}#play svg{max-width:100%}.finish{display:flex;gap:1rem;align-items:center;justify-content:center;margin:.9rem 0;padding:.6rem 1rem;background:#dff5e8;border-radius:14px;min-height:60px}.finish[hidden]{display:none}.finish span{font-weight:700;font-size:.98rem}.finish span::before{content:'✓';margin-right:.5rem;color:#086c67}.finish button{font-size:.9rem;padding:.5rem .9rem}.tools{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;border-top:1px solid #e6ecf0;margin-top:1rem;padding-top:.85rem}.tools button{font-size:.84rem;min-height:44px;padding:.45rem .8rem;background:#f5f8fa}.tools p{flex-basis:100%;margin:0;font-size:.98rem;line-height:1.45;color:#354b5b}.discovery{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:.75rem}.discovery details{border-top:1px solid #e6ecf0;padding-top:.65rem}.discovery summary{font-size:.88rem;min-height:30px;font-weight:650;cursor:pointer}.discovery p{font-size:.94rem;line-height:1.55;max-width:58ch;margin:.5rem 0}.parents{padding:1rem .25rem 0;color:#526373;max-width:880px}.parents summary{cursor:pointer;font-size:.83rem;min-height:32px}.parents p{font-size:.88rem;line-height:1.6}.parents a{color:var(--teal);text-underline-offset:3px}.parents ul{font-size:.85rem;line-height:1.6;padding-left:1.2rem}.status,.feedback{font-size:.95rem;min-height:1.7rem;text-align:center;line-height:1.4}@media(max-width:700px){header{padding:.8rem 1rem}.brand b{font-size:.94rem}.brand-icon{font-size:1.75rem}main{padding:0 .8rem 1rem}nav{gap:.15rem}nav button{flex-direction:column;gap:.2rem;font-size:.76rem;padding:.35rem .15rem;min-height:76px}nav button svg{width:33px;height:33px}.workshop{padding:1.05rem .95rem .8rem;border-radius:18px}.challenge-heading{align-items:flex-start}h1{font-size:1.7rem}#levels{gap:.2rem}#levels button{width:36px;height:44px;min-width:36px;border-radius:10px}#goal{font-size:1rem}#play{min-height:270px}.finish{flex-wrap:wrap;gap:.5rem}.discovery{grid-template-columns:1fr;gap:.5rem}}@media(max-width:380px){header{padding:.7rem .75rem;gap:.5rem}.brand b{font-size:.85rem}.brand span:not(.brand-icon){font-size:.72rem}.brand-icon{display:none}.lang select{font-size:.85rem;max-width:108px}main{padding:0 .5rem 1rem}nav button{font-size:.73rem}nav button svg{width:30px;height:30px}.workshop{padding:.9rem .65rem}.challenge-heading{gap:.5rem}h1{font-size:1.5rem}.challenge-heading>div:first-child{max-width:100%}.challenge-heading p{font-size:.68rem}#levels button{min-width:32px;width:32px;font-size:.82rem}#goal{margin:.5rem 0 .8rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}[hidden]{display:none!important}
+</style></head>
+<body>
+<a href="#main" class="skip">Skip to the lab</a>
+<header><div class="brand"><span class="brand-icon" aria-hidden="true">✳</span><div><b id="brand"></b><span id="tagline"></span></div></div><label class="lang"><span id="language-label" class="sr-only">Language</span><select id="language"><option value="en">English</option><option value="da">Dansk</option><option value="es">Español</option></select></label></header>
+<main id="main"><nav id="labs" aria-label="Labs"></nav><section class="workshop"><div class="challenge-heading"><div><p id="topic"></p><h1 id="title"></h1></div><div id="levels" role="group"></div></div><p id="goal"></p><div id="play"></div><div class="finish" id="finish" hidden><span id="success"></span><button id="next" type="button" class="primary"></button></div><div class="tools"><button type="button" id="reset"></button><button type="button" id="hint" aria-expanded="false" aria-controls="hint-text"></button><p id="hint-text" hidden></p></div><div class="discovery"><details id="why"><summary></summary><p></p></details><details id="real"><summary></summary><p></p></details></div></section><details class="parents"><summary id="parent-label"></summary><div id="parent-content"></div></details></main>
+<script>const LABS={}; const T=(a,lang)=>a[['en','da','es'].indexOf(lang)]; const E=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));</script>
+<script>(()=>{'use strict';
+const puzzles=[{left:2,at:3,weights:[3],start:[4]},{left:3,at:4,weights:[4],start:[1]},{left:3,at:3,weights:[1,2],start:[4,1]}];
+LABS.balance={title:['Balance it','Find balancen','Busca el equilibrio'],tag:['Physics · turning forces','Fysik · drejekræfter','Física · fuerzas de giro'],description:['Move a weight. Feel the balance.','Flyt en vægt. Find balancen.','Mueve un peso. Encuentra el equilibrio.'],goals:[['Slide the blue weight. Make the beam level.','Flyt den blå vægt. Få bjælken i balance.','Desliza el peso azul. Equilibra la barra.'],['A heavier weight! Where should it go?','En tungere vægt! Hvor skal den være?','¡Un peso mayor! ¿Dónde debe ir?'],['Move both blue weights. Find a balance.','Flyt begge blå vægte. Find en balance.','Mueve los dos pesos azules. Encuentra el equilibrio.']],hints:[['Try moving the blue weight nearer the middle.','Prøv at flytte den blå vægt tættere på midten.','Prueba a acercar el peso azul al centro.'],['Moving away from the middle increases the turning effect.','Længere fra midten giver større drejevirkning.','Alejarlo del centro aumenta su efecto de giro.'],['One blue weight can do more work farther out.','En blå vægt kan virke mere længere ude.','Un peso azul puede hacer más efecto si está lejos.']],why:['Mass × distance must match on both sides. A farther-out weight turns more. This model’s tilt shows the turning direction, not a resting angle.','Masse × afstand skal være ens på begge sider. En vægt længere ude drejer mere. Modellens hældning viser drejeretningen, ikke en hvilevinkel.','Masa × distancia debe coincidir a ambos lados. Un peso más alejado gira más. La inclinación del modelo indica el sentido de giro, no el reposo.'],real:['Balance a ruler on a pencil over a table. Use identical coins as weights. Move one coin and predict the tilt.','Balancér en lineal på en blyant over et bord. Brug ens mønter som vægte. Flyt én mønt, og forudsig hældningen.','Equilibra una regla sobre un lápiz en una mesa. Usa monedas iguales. Mueve una y predice la inclinación.'],icon:'<path d="M13 44h54" stroke="#222b3c" stroke-width="6" stroke-linecap="round"/><path d="m40 44-12 22h24z" fill="#6156bc"/><rect x="12" y="20" width="19" height="24" rx="5" fill="#e89772"/><rect x="53" y="11" width="17" height="33" rx="5" fill="#62b9cf"/>',mount(host,{lang,level,state,onWin}){
+ const p=puzzles[level];const tr=a=>T(a,lang);if(!Array.isArray(state.positions))state.positions=p.start.slice();
+ host.innerHTML=`<style>.bl-lab{max-width:760px;margin:auto}.bl-scene{display:block;width:100%;max-height:290px}.bl-arm{transform-origin:340px 220px;transition:transform .45s ease}.bl-sliders{display:flex;justify-content:center;gap:1.6rem;flex-wrap:wrap;margin:.1rem auto .5rem;max-width:650px}.bl-control{flex:1;min-width:210px;max-width:350px}.bl-label{display:flex;justify-content:space-between;font-size:1rem;font-weight:650;gap:.5rem}.bl-control input{width:100%;height:34px;margin:.3rem 0 0}.bl-ticks{display:flex;justify-content:space-between;color:#435b6c;font-size:.82rem;padding:0 6px}.bl-status{font-size:.94rem;text-align:center;min-height:1.6rem;margin:.5rem 0 0}.bl-control b{color:#176683}@media(max-width:500px){.bl-sliders{gap:.7rem}.bl-control{min-width:100%}.bl-scene{margin:-.2rem 0 0}.bl-label{font-size:.94rem}}</style><div class="bl-lab"><svg class="bl-scene" viewBox="0 0 680 350" role="img" aria-label="${E(tr(['A beam with a fixed coral weight and movable blue weights','En bjælke med en fast koralrød vægt og flytbare blå vægte','Una barra con peso coral fijo y pesos azules móviles']))}"><path d="M70 310h540" stroke="#d5e0e6" stroke-width="4" stroke-linecap="round"/><ellipse cx="340" cy="314" rx="68" ry="8" fill="#e4e9f4"/><path d="m340 220-43 85h86z" fill="#cfc9ee" stroke="#6156bc" stroke-width="3"/><g class="bl-arm"><path d="M60 220h560" stroke="#222b3c" stroke-width="12" stroke-linecap="round"/>${[-4,-3,-2,-1,1,2,3,4].map(n=>`<circle cx="${340+n*60}" cy="220" r="5" fill="white"/>`).join('')}<g transform="translate(${340-p.at*60} 0)"><rect x="-28" y="159" width="56" height="56" rx="12" fill="#edaa88" stroke="#a95d39" stroke-width="2"/><text x="0" y="198" text-anchor="middle" fill="#222b3c" font-size="36" font-weight="700">${p.left}</text></g>${p.weights.map((w,i)=>`<g class="bl-weight" data-weight="${i}"><rect x="-28" y="159" width="56" height="56" rx="12" fill="${i?'#afe4db':'#86d0e6'}" stroke="#176683" stroke-width="2"/><text x="0" y="198" text-anchor="middle" fill="#123346" font-size="36" font-weight="700">${w}</text></g>`).join('')}</g><circle cx="340" cy="220" r="9" fill="white" stroke="#6156bc" stroke-width="4"/><text x="85" y="51" font-size="28" fill="#a15430">${p.left} kg · ${tr(['fixed','fast','fijo'])}</text></svg><div class="bl-sliders">${p.weights.map((w,i)=>`<label class="bl-control"><span class="bl-label"><b>${w} kg</b><span>${tr(['Position','Plads','Posición'])} <output id="bl-pos-${i}">${state.positions[i]}</output></span></span><input type="range" min="1" max="4" step="1" value="${state.positions[i]}" data-slider="${i}" aria-label="${w} kg: ${E(tr(['distance from the middle','afstand fra midten','distancia desde el centro']))}"><span class="bl-ticks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span></span></label>`).join('')}</div><p class="bl-status" aria-live="polite"></p></div>`;
+ const arm=host.querySelector('.bl-arm'),status=host.querySelector('.bl-status');let last=null;
+ function draw(){const left=p.left*p.at,right=p.weights.reduce((n,w,i)=>n+w*state.positions[i],0),diff=right-left;arm.style.transform=`rotate(${diff===0?0:Math.sign(diff)*Math.min(16,5+Math.abs(diff)*1.6)}deg)`;p.weights.forEach((w,i)=>{const stack=state.positions.slice(0,i).filter(x=>x===state.positions[i]).length;host.querySelector(`[data-weight="${i}"]`).setAttribute('transform',`translate(${340+state.positions[i]*60} ${-stack*59})`);host.querySelector(`#bl-pos-${i}`).textContent=String(state.positions[i]);});status.textContent=tr(diff===0?['Balanced! What matters besides how heavy it is?','Balance! Hvad betyder noget ud over vægten?','¡Equilibrio! ¿Qué importa además de cuánto pesa?']:diff>0?['The blue side turns down.','Den blå side drejer ned.','El lado azul baja.']:['The coral side turns down.','Den koralrøde side drejer ned.','El lado coral baja.']);if(last!==(diff===0)){last=diff===0;onWin(last)}}
+ function input(e){if(!e.target.matches('[data-slider]'))return;state.positions[Number(e.target.dataset.slider)]=Number(e.target.value);draw()}
+ host.addEventListener('input',input);draw();return()=>host.removeEventListener('input',input);
+}};
+})();
+
+/* Original puzzles. Reflection reference, checked 2026-11-30:
+   https://lipa.physics.oregonstate.edu/sec_reflection.html
+   Screen coordinates: +x right, +y down. / maps (dx,dy) to (-dy,-dx);
+   backslash maps (dx,dy) to (dy,dx). Mirrors reflect from either side. */
+(() => {
+  'use strict';
+
+  const PUZZLES = [
+    { cols: 7, rows: 5, sourceRow: 3, mirrors: [[3, 3]], initial: [1], target: [3, -1] },
+    { cols: 7, rows: 5, sourceRow: 3, mirrors: [[2, 3], [2, 1], [5, 1]], initial: [1, 1, 0], target: [5, 5] },
+    { cols: 7, rows: 6, sourceRow: 4, mirrors: [[1, 4], [1, 1], [5, 1], [5, 4], [3, 4]], initial: [1, 1, 0, 1, 0], target: [3, -1] }
+  ];
+
+  function trace(puzzle, mirrors) {
+    let x = -1, y = puzzle.sourceRow, dx = 1, dy = 0;
+    const points = [[x, y]], seen = new Set(), touched = new Set();
+    for (let step = 0; step < 256; step++) {
+      x += dx;
+      y += dy;
+      if (x < 0 || y < 0 || x >= puzzle.cols || y >= puzzle.rows) {
+        points.push([x, y]);
+        return { points, touched, win: x === puzzle.target[0] && y === puzzle.target[1], loop: false };
+      }
+      const signature = `${x},${y},${dx},${dy}`;
+      if (seen.has(signature)) {
+        points.push([x, y]);
+        return { points, touched, win: false, loop: true };
+      }
+      seen.add(signature);
+      const i = puzzle.mirrors.findIndex(([mx, my]) => mx === x && my === y);
+      if (i !== -1) {
+        points.push([x, y]);
+        touched.add(i);
+        [dx, dy] = mirrors[i] === 0 ? [-dy, -dx] : [dy, dx];
+      }
+    }
+    return { points, touched, win: false, loop: true };
+  }
+
+  LABS.mirrors = {
+    title: ['Bend the light', 'Bøj lyset', 'Desvía la luz'],
+    tag: ['Light · reflection', 'Lys · spejling', 'Luz · reflexión'],
+    description: ['Turn mirrors. Light up the target.', 'Drej spejlene. Tænd målet.', 'Gira espejos. Ilumina la diana.'],
+    goals: [
+      ['Light the top target with one mirror.', 'Tænd målet øverst med ét spejl.', 'Ilumina la diana de arriba con un espejo.'],
+      ['Guide the light through three turns.', 'Før lyset gennem tre sving.', 'Guía la luz a través de tres giros.'],
+      ['Can you light the target after five reflections?', 'Kan du tænde målet efter fem spejlinger?', '¿Puedes iluminar la diana tras cinco reflexiones?']
+    ],
+    hints: [
+      ['Try the other tilt. Where does the light go?', 'Prøv den anden hældning. Hvor går lyset hen?', 'Prueba la otra inclinación. ¿Adónde va la luz?'],
+      ['Follow the beam. Change the first mirror sending it away.', 'Følg strålen. Drej det første spejl, der sender den forkert.', 'Sigue el rayo. Gira el primer espejo que lo desvía.'],
+      ['Work forward from the lamp, one reflection at a time.', 'Begynd ved lampen, og følg én spejling ad gangen.', 'Empieza por la lámpara, una reflexión cada vez.']
+    ],
+    why: [
+      'Light reflects at equal angles to a line perpendicular to the mirror; these diagonal mirrors turn horizontal rays vertical, and vertical rays horizontal.',
+      'Lys spejles med lige store vinkler til en linje vinkelret på spejlet; de skrå spejle sender vandrette stråler lodret og lodrette stråler vandret.',
+      'La luz se refleja con ángulos iguales respecto a una línea perpendicular al espejo; estos espejos diagonales convierten rayos horizontales en verticales y viceversa.'
+    ],
+    real: [
+      'With an adult, bounce torchlight off a mirror onto paper. Turn the mirror. Keep light away from eyes; use no sunlight.',
+      'Spejl lommelygtelys på papir sammen med en voksen. Drej spejlet. Hold lyset væk fra øjnene; brug ikke sollys.',
+      'Con un adulto, refleja una linterna sobre papel. Gira el espejo. No apuntes a los ojos ni uses luz solar.'
+    ],
+    icon: '<path d="M8 36h22V11" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="m18 48 24-24" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="30" cy="9" r="5" fill="currentColor"/>',
+
+    mount(host, { lang, level, state, onWin }) {
+      const p = PUZZLES[Math.min(2, Math.max(0, level))];
+      if (state.mirrors === undefined) state.mirrors = p.initial.slice();
+      const tr = a => T(a, lang);
+      const px = x => x < 0 ? 24 : x >= p.cols ? 656 : 80 + x * 520 / (p.cols - 1);
+      const py = y => y < 0 ? 26 : y >= p.rows ? 314 : 65 + y * 210 / (p.rows - 1);
+      const point = ([x, y]) => `${px(x)},${py(y)}`;
+      const targetX = px(p.target[0]), targetY = py(p.target[1]);
+      const sourceY = py(p.sourceRow);
+      const mirrorLabel = i => `${tr(['Mirror', 'Spejl', 'Espejo'])} ${i + 1}. ${tr(['Tap to turn.', 'Tryk for at dreje.', 'Pulsa para girar.'])}`;
+      const grid = Array.from({ length: p.rows }, (_, y) =>
+        Array.from({ length: p.cols }, (_, x) => `<circle cx="${px(x)}" cy="${py(y)}" r="2"/>`).join('')
+      ).join('');
+
+      host.innerHTML = `
+        <style>
+          .ww-mirrors{width:100%;max-width:680px;margin-inline:auto}
+          .ww-mirrors .ww-m-scene{position:relative;width:100%;height:340px;overflow:hidden;border-radius:22px;background:#102e3a;isolation:isolate}
+          .ww-mirrors .ww-m-scene>svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible}
+          .ww-mirrors .ww-m-grid{fill:#4a6a73}
+          .ww-mirrors .ww-m-halo{fill:none;stroke:#ffd76b;stroke-width:11;stroke-opacity:.13;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+          .ww-mirrors .ww-m-ray{fill:none;stroke:#ffe28d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+          .ww-mirrors .ww-m-end{fill:#ffe28d;vector-effect:non-scaling-stroke}
+          .ww-mirrors .ww-m-control{position:absolute;width:48px;height:48px;min-width:48px;min-height:48px;transform:translate(-50%,-50%);border:1px solid #6d8a96;border-radius:12px;padding:0;background:#173d49;box-shadow:none;z-index:2;cursor:pointer;touch-action:manipulation}
+          .ww-mirrors .ww-m-control:hover{background:#214d59;border-color:#def8ff}
+          .ww-mirrors .ww-m-control:focus-visible{outline:3px solid #ffffff;outline-offset:3px}
+          .ww-mirrors .ww-m-control.ww-m-hit{border-color:#e4c56f}
+          .ww-mirrors .ww-m-bar{position:absolute;left:5px;right:5px;top:21px;height:5px;background:#d9f6ff;border-radius:3px;box-shadow:0 3px 0 #628c9c;transform:rotate(var(--tilt));transition:transform .16s ease;pointer-events:none}
+          .ww-mirrors .ww-m-control::after{content:'';position:absolute;left:21px;top:21px;width:4px;height:4px;border-radius:50%;background:#102e3a;pointer-events:none}
+          .ww-mirrors .ww-m-lamp,.ww-mirrors .ww-m-target{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;pointer-events:none;z-index:1}
+          .ww-mirrors .ww-m-lamp{width:24px;height:34px;border-radius:7px;background:#ffd76b;border:3px solid #fff3bd;box-shadow:4px 0 0 #9c7d31}
+          .ww-mirrors .ww-m-lamp::after{content:'';width:5px;height:17px;border-radius:2px;background:#8b6b26}
+          .ww-mirrors .ww-m-target{width:34px;height:34px;border:3px solid #79d8d1;border-radius:50%;background:#173d49;box-shadow:0 0 0 5px #204a54}
+          .ww-mirrors .ww-m-target::before{content:'';position:absolute;inset:7px;border:2px solid #79d8d1;border-radius:50%}
+          .ww-mirrors .ww-m-target.ww-m-lit{background:#ffe28d;border-color:#fff1b8;box-shadow:0 0 0 5px #345e59,0 0 24px #ffd76b55}
+          .ww-mirrors .ww-m-target.ww-m-lit::before{border-color:#735a21}
+          .ww-mirrors .ww-m-feedback{margin:.65rem 0 0;text-align:center;min-height:1.55em;font-size:1rem;font-weight:600;color:inherit}
+          @media(max-width:520px){.ww-mirrors .ww-m-scene{height:280px;border-radius:16px}.ww-mirrors .ww-m-control{width:44px;height:44px;min-width:44px;min-height:44px}.ww-mirrors .ww-m-bar{left:4px;right:4px;top:19px}.ww-mirrors .ww-m-control::after{left:19px;top:19px}.ww-mirrors .ww-m-lamp{width:17px;height:28px}.ww-mirrors .ww-m-target{width:29px;height:29px}}
+          @media(prefers-reduced-motion:reduce){.ww-mirrors .ww-m-bar{transition:none}}
+        </style>
+        <div class="ww-mirrors">
+          <div class="ww-m-scene" role="group" aria-label="${E(tr(['Light-ray model: rotate mirrors to reach the round target.', 'Model af en lysstråle: Drej spejlene for at ramme det runde mål.', 'Modelo de rayos de luz: gira los espejos para alcanzar la diana circular.']))}">
+            <svg viewBox="0 0 680 340" preserveAspectRatio="none" role="img" aria-label="${E(tr(['The beam travels from the lamp through the mirrors.', 'Strålen går fra lampen via spejlene.', 'El rayo viaja desde la lámpara por los espejos.']))}">
+              <g class="ww-m-grid">${grid}</g>
+              <polyline class="ww-m-halo" points=""/>
+              <polyline class="ww-m-ray" points=""/>
+              <circle class="ww-m-end" r="4" cx="0" cy="0"/>
+            </svg>
+            <span class="ww-m-lamp" role="img" aria-label="${E(tr(['Lamp', 'Lampe', 'Lámpara']))}" style="left:${24 / 6.8}%;top:${sourceY / 3.4}%"></span>
+            <span class="ww-m-target" role="img" aria-label="${E(tr(['Target, not lit', 'Mål, ikke tændt', 'Diana, apagada']))}" style="left:${targetX / 6.8}%;top:${targetY / 3.4}%"></span>
+            ${p.mirrors.map(([x, y], i) => `<button type="button" class="ww-m-control" data-mirror="${i}" style="left:${px(x) / 6.8}%;top:${py(y) / 3.4}%;--tilt:${state.mirrors[i] === 0 ? -45 : 45}deg" aria-label="${E(mirrorLabel(i))}"><span class="ww-m-bar" aria-hidden="true"></span></button>`).join('')}
+          </div>
+          <p class="ww-m-feedback" role="status" aria-live="polite"></p>
+        </div>`;
+
+      const wrapper = host.querySelector('.ww-mirrors');
+      const beam = wrapper.querySelector('.ww-m-ray');
+      const halo = wrapper.querySelector('.ww-m-halo');
+      const endpoint = wrapper.querySelector('.ww-m-end');
+      const target = wrapper.querySelector('.ww-m-target');
+      const status = wrapper.querySelector('.ww-m-feedback');
+      const buttons = [...wrapper.querySelectorAll('button[data-mirror]')];
+      let previousWin;
+
+      function draw() {
+        const result = trace(p, state.mirrors);
+        const path = result.points.map(point).join(' ');
+        beam.setAttribute('points', path);
+        halo.setAttribute('points', path);
+        const last = result.points[result.points.length - 1];
+        endpoint.setAttribute('cx', px(last[0]));
+        endpoint.setAttribute('cy', py(last[1]));
+        buttons.forEach((button, i) => {
+          button.style.setProperty('--tilt', `${state.mirrors[i] === 0 ? -45 : 45}deg`);
+          button.classList.toggle('ww-m-hit', result.touched.has(i));
+          button.setAttribute('aria-label', `${mirrorLabel(i)} ${tr(['Tilt:', 'Hældning:', 'Inclinación:'])} ${state.mirrors[i] === 0 ? '/' : '\\'}`);
+        });
+        target.classList.toggle('ww-m-lit', result.win);
+        target.setAttribute('aria-label', tr(result.win ? ['Target lit', 'Målet er tændt', 'Diana iluminada'] : ['Target, not lit', 'Mål, ikke tændt', 'Diana, apagada']));
+        status.textContent = tr(result.win ? ['Target lit! Can you trace every turn?', 'Målet lyser! Kan du følge alle svingene?', '¡Diana iluminada! ¿Puedes seguir cada giro?'] : result.loop ? ['A loop! Turn a mirror to release the light.', 'En løkke! Drej et spejl, og slip lyset fri.', '¡Un bucle! Gira un espejo para liberar la luz.'] : ['Tap a mirror. Follow the light.', 'Tryk på et spejl. Følg lyset.', 'Pulsa un espejo. Sigue la luz.']);
+        if (previousWin !== result.win) {
+          previousWin = result.win;
+          onWin(result.win);
+        }
+      }
+
+      function rotate(event) {
+        const button = event.target.closest('button[data-mirror]');
+        if (!button || !wrapper.contains(button)) return;
+        const i = Number(button.dataset.mirror);
+        state.mirrors[i] = 1 - state.mirrors[i];
+        draw();
+      }
+      wrapper.addEventListener('click', rotate);
+      draw();
+      return () => wrapper.removeEventListener('click', rotate);
+    }
+  };
+})();
+
+(function () {
+  const maps = [
+    { cols: 5, rows: 5, start: [0, 4], direction: 1, goal: [3, 2], rocks: [[1, 3], [2, 3], [4, 4]], solution: 'FFFLFF' },
+    { cols: 5, rows: 5, start: [0, 4], direction: 1, goal: [4, 0], path: [[0, 4], [1, 4], [2, 4], [2, 3], [2, 2], [3, 2], [4, 2], [4, 1], [4, 0]], solution: 'FFLFFRFFLFF' },
+    { cols: 6, rows: 5, start: [0, 4], direction: 0, goal: [5, 0], path: [[0, 4], [0, 3], [0, 2], [1, 2], [2, 2], [3, 2], [3, 1], [3, 0], [4, 0], [5, 0]], solution: 'FFRFFFLFFRFF' }
+  ];
+  const arrow = {
+    F: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27V6m-8 8 8-8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    L: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M24 26v-9a7 7 0 0 0-7-7H6m7-7-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    R: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 26v-9a7 7 0 0 1 7-7h11m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+  };
+  const rockSVG = '<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="41" cy="61" rx="25" ry="6" fill="#23494c" opacity=".1"/><path d="m15 50 9-27 28-7 17 20-7 25-32 3Z" fill="#738b91"/><path d="m24 23 14 17 14-24 17 20-18 17-13-13-23 10Z" fill="#98aab0"/><path d="m38 40 13 13 11 8-32 3-15-14Z" fill="#5b747c"/></svg>';
+  const goalSVG = '<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="29" fill="#ffd58a"/><circle cx="40" cy="40" r="22" fill="#ffe8b5"/><path d="M40 56V35" stroke="#236650" stroke-width="4" stroke-linecap="round"/><path d="M39 44C21 42 21 29 24 24c12 0 19 8 15 20Z" fill="#32a47c"/><path d="M41 38c0-15 9-21 20-20 1 12-6 21-20 20Z" fill="#238263"/><path d="m13 12 3 6 6 3-6 3-3 6-3-6-6-3 6-3Z" fill="#e6a650"/></svg>';
+  const roverSVG = '<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="55" rx="23" ry="13" fill="#173e48" opacity=".16"/><rect x="16" y="27" width="10" height="18" rx="4" fill="#214954"/><rect x="54" y="27" width="10" height="18" rx="4" fill="#214954"/><rect x="16" y="49" width="10" height="16" rx="4" fill="#214954"/><rect x="54" y="49" width="10" height="16" rx="4" fill="#214954"/><rect x="24" y="22" width="32" height="43" rx="12" fill="#9de3c7" stroke="#1c5f55" stroke-width="2.5"/><path d="m40 8 10 14H30Z" fill="#ea705a"/><rect x="29" y="30" width="22" height="14" rx="6" fill="#214954"/><circle cx="35" cy="37" r="2.4" fill="#e4fff5"/><circle cx="45" cy="37" r="2.4" fill="#e4fff5"/><path d="M34 53h12" stroke="#438c77" stroke-width="3" stroke-linecap="round"/></svg>';
+  const labels = {
+    F: ['Forward', 'Frem', 'Avanzar'],
+    L: ['Turn left', 'Drej venstre', 'Girar izquierda'],
+    R: ['Turn right', 'Drej højre', 'Girar derecha'],
+    run: ['Run', 'Kør', 'Ejecutar'],
+    undo: ['Undo', 'Fortryd', 'Deshacer'],
+    undoLabel: ['Remove the last command', 'Fjern den sidste kommando', 'Quitar la última orden'],
+    clear: ['Clear', 'Ryd', 'Borrar'],
+    clearLabel: ['Clear all commands', 'Fjern alle kommandoer', 'Borrar todas las órdenes'],
+    empty: ['Add commands to make a plan.', 'Tilføj kommandoer, og lav en plan.', 'Añade órdenes para crear un plan.'],
+    plan: ['Your plan', 'Din plan', 'Tu plan'],
+    limit: ['12 commands maximum', 'Højst 12 kommandoer', 'Máximo 12 órdenes'],
+    initialEast: ['Facing right. Plan a route to the seed.', 'Vender mod højre. Planlæg en rute til frøet.', 'Mira a la derecha. Planea una ruta hasta la semilla.'],
+    initialNorth: ['Facing up. Plan a route to the seed.', 'Vender opad. Planlæg en rute til frøet.', 'Mira hacia arriba. Planea una ruta hasta la semilla.'],
+    ready: ['Ready to test your plan?', 'Klar til at afprøve din plan?', '¿Listo para probar tu plan?'],
+    running: ['Following your commands…', 'Følger dine kommandoer…', 'Siguiendo tus órdenes…'],
+    wall: ['Rock ahead! Change your plan and try again.', 'En sten! Ret din plan, og prøv igen.', '¡Una roca! Cambia tu plan y vuelve a probar.'],
+    edge: ['Edge ahead! Change your plan and try again.', 'Kanten! Ret din plan, og prøv igen.', '¡El borde! Cambia tu plan y vuelve a probar.'],
+    short: ['Not at the seed yet. What should change?', 'Ikke ved frøet endnu. Hvad skal ændres?', 'Aún no llegaste. ¿Qué cambiarías?'],
+    won: ['Seed reached! Your plan worked.', 'Frøet er nået! Din plan virkede.', '¡Semilla alcanzada! Tu plan funcionó.'],
+    full: ['Plan full. Undo a command to change it.', 'Planen er fuld. Fortryd en kommando for at ændre den.', 'Plan completo. Deshaz una orden para cambiarlo.'],
+    legendStart: ['Start', 'Start', 'Inicio'],
+    legendGoal: ['Seed', 'Frø', 'Semilla'],
+    legendRock: ['Rock', 'Sten', 'Roca'],
+    directions: [['up', 'right', 'down', 'left'], ['opad', 'mod højre', 'nedad', 'mod venstre'], ['arriba', 'a la derecha', 'abajo', 'a la izquierda']]
+  };
+  function coordinateText(map, x, y, d, rocks, lang) {
+    const direction = labels.directions[lang === 'da' ? 1 : lang === 'es' ? 2 : 0][d];
+    const stones = rocks.map(p => `${p[1] + 1},${p[0] + 1}`).join('; ');
+    return T([
+      `${map.rows} rows, ${map.cols} columns. Count rows from top and columns from left. Rover row ${y + 1}, column ${x + 1}, facing ${direction}. Seed row ${map.goal[1] + 1}, column ${map.goal[0] + 1}. Rocks at row,column: ${stones}.`,
+      `${map.rows} rækker, ${map.cols} kolonner. Tæl rækker fra toppen og kolonner fra venstre. Rover i række ${y + 1}, kolonne ${x + 1}, vender ${direction}. Frø i række ${map.goal[1] + 1}, kolonne ${map.goal[0] + 1}. Sten ved række,kolonne: ${stones}.`,
+      `${map.rows} filas, ${map.cols} columnas. Cuenta filas desde arriba y columnas desde la izquierda. Rover en fila ${y + 1}, columna ${x + 1}, mirando ${direction}. Semilla en fila ${map.goal[1] + 1}, columna ${map.goal[0] + 1}. Rocas en fila,columna: ${stones}.`
+    ], lang);
+  }
+  LABS.rover = {
+    title: ['The garden rover', 'Haverobotten', 'El robot del jardín'],
+    tag: ['Coding', 'Kodning', 'Programación'],
+    description: ['Make a plan. Test it. Fix the bumps.', 'Lav en plan. Afprøv den. Ret fejlene.', 'Planea una ruta. Pruébala. Corrige los tropiezos.'],
+    goals: [
+      ['Guide the rover to the seed.', 'Før robotten hen til frøet.', 'Guía al robot hasta la semilla.'],
+      ['Plan your turns around the rocks.', 'Planlæg dine sving rundt om stenene.', 'Planea los giros para rodear las rocas.'],
+      ['Reach the seed with at most 12 commands.', 'Nå frøet med højst 12 kommandoer.', 'Llega a la semilla con un máximo de 12 órdenes.']
+    ],
+    hints: [
+      ['Forward means the way its coral nose points.', 'Frem er den vej, den koralfarvede næse peger.', 'Avanzar sigue la dirección de la nariz color coral.'],
+      ['A turn changes direction without moving a square.', 'Et drej ændrer retning uden at flytte en rude.', 'Girar cambia la dirección sin cambiar de casilla.'],
+      ['Trace the clear path. Count moves between turns.', 'Følg den frie sti. Tæl skridt mellem svingene.', 'Sigue el camino libre. Cuenta pasos entre giros.']
+    ],
+    why: [
+      'A program is an ordered set of instructions. Testing shows where your plan and the result disagree. Change a command, then test again.',
+      'Et program er instruktioner i en bestemt rækkefølge. Forsøget viser, hvor planen og resultatet er forskellige. Ret en kommando, og prøv igen.',
+      'Un programa tiene instrucciones en un orden concreto. Al probarlo ves dónde el resultado difiere del plan. Cambia una orden y vuelve a probar.'
+    ],
+    real: [
+      'Draw a floor grid. Guide a partner using only forward, left and right. Swap roles; explain one fix.',
+      'Tegn et gitter på gulvet. Styr en makker med frem, venstre og højre. Byt roller, og forklar én rettelse.',
+      'Dibuja una cuadrícula en el suelo. Guía a alguien con avanzar, izquierda y derecha. Intercambiad papeles y explicad una corrección.'
+    ],
+    icon: '<rect x="7" y="9" width="18" height="19" rx="6" fill="currentColor" opacity=".2"/><path d="m16 2 5 7H11Z" fill="currentColor"/><rect x="9" y="11" width="14" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 13v5m22-5v5M5 22v5m22-5v5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="13" cy="16" r="1.5" fill="currentColor"/><circle cx="19" cy="16" r="1.5" fill="currentColor"/>',
+    mount(host, { lang, level, state, onWin }) {
+      const map = maps[Math.max(0, Math.min(2, level))];
+      const openSet = map.path && new Set(map.path.map(p => p.join(',')));
+      const rocks = map.rocks ? map.rocks.slice() : [];
+      if (openSet) {
+        for (let y = 0; y < map.rows; y++) {
+          for (let x = 0; x < map.cols; x++) {
+            if (!openSet.has(`${x},${y}`)) rocks.push([x, y]);
+          }
+        }
+      }
+      const blocked = new Set(rocks.map(p => p.join(',')));
+      state.roverCommands = Array.isArray(state.roverCommands)
+        ? state.roverCommands.filter(c => c === 'F' || c === 'L' || c === 'R').slice(0, 12)
+        : [];
+      const commands = state.roverCommands;
+      let disposed = false;
+      let running = false;
+      let x = map.start[0], y = map.start[1], d = map.direction, angle = d * 90;
+      let active = -1;
+      const timers = new Set();
+      const listeners = new AbortController();
+      const reduced = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const stepDelay = reduced ? 130 : 520;
+      const tr = key => T(labels[key], lang);
+      const later = (fn, delay) => {
+        const timer = setTimeout(() => { timers.delete(timer); if (!disposed) fn(); }, delay);
+        timers.add(timer);
+      };
+      host.innerHTML = `
+        <style>
+          .rover-lab{--rv-ink:#214954;--rv-mint:#d8f1e4;--rv-coral:#ea705a;color:var(--rv-ink);width:100%;max-width:620px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center}
+          .rover-lab *{box-sizing:border-box}
+          .rover-lab .rv-map-side{width:100%;max-width:340px;min-width:0;margin:0 auto}
+          .rover-lab .rv-controls-side{min-width:0}
+          .rover-lab .rv-board{position:relative;width:100%;aspect-ratio:var(--cols)/var(--rows);border-radius:24px;overflow:hidden;background:#d8eee4;isolation:isolate}
+          .rover-lab .rv-grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(var(--cols),1fr);grid-template-rows:repeat(var(--rows),1fr)}
+          .rover-lab .rv-cell{position:relative;background:#e6f4eb;border-right:1px solid #cfe4d8;border-bottom:1px solid #cfe4d8}
+          .rover-lab .rv-cell.rv-shade{background:#dceee2}
+          .rover-lab .rv-cell.rv-rock{background:#c9ddd5}
+          .rover-lab .rv-cell svg{display:block;width:100%;height:100%}
+          .rover-lab .rv-start:after{content:'';position:absolute;inset:20%;border:2px dashed #7ba995;border-radius:50%}
+          .rover-lab .rv-hit:after{content:'';position:absolute;inset:3px;border:3px solid #d45e4e;border-radius:9px}
+          .rover-lab .rv-board.rv-edge{box-shadow:inset 0 0 0 4px #d45e4e}
+          .rover-lab .rv-piece{position:absolute;left:0;top:0;width:calc(100% / var(--cols));height:calc(100% / var(--rows));transform:translate(calc(var(--x) * 100%),calc(var(--y) * 100%));transition:transform .36s ease;z-index:2;pointer-events:none}
+          .rover-lab .rv-piece-inner{height:100%;width:100%;transform:rotate(var(--angle));transition:transform .3s ease}
+          .rover-lab .rv-piece svg{display:block;width:100%;height:100%}
+          .rover-lab .rv-board.rv-home .rv-piece,.rover-lab .rv-board.rv-home .rv-piece-inner{transition:none}
+          .rover-lab .rv-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:9px 0 0;font-size:.875rem}
+          .rover-lab .rv-legend span{display:inline-flex;align-items:center;gap:5px}
+          .rover-lab .rv-legend svg{height:21px;width:21px}
+          .rover-lab .rv-start-mark{display:inline-block;width:16px;height:16px;border:2px dashed #67947f;border-radius:50%}
+          .rover-lab .rv-add{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+          .rover-lab button{font:inherit;line-height:1.2;color:var(--rv-ink);background:#fff;border:1px solid #bbd5cd;border-radius:14px;min-height:48px;cursor:pointer;touch-action:manipulation}
+          .rover-lab button:hover:not(:disabled){background:#e5f4ed}
+          .rover-lab button:focus-visible{outline:3px solid #ee816d;outline-offset:3px}
+          .rover-lab button:disabled{opacity:.48;cursor:default}
+          .rover-lab .rv-command{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:7px 4px;min-height:68px;font-size:.875rem;font-weight:600;overflow-wrap:anywhere}
+          .rover-lab .rv-command svg{width:24px;height:24px}
+          .rover-lab .rv-plan-label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:15px 0 7px;font-size:.875rem}
+          .rover-lab .rv-counter{font-variant-numeric:tabular-nums;color:#4b6e72}
+          .rover-lab .rv-plan{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-height:54px;padding:8px;border-radius:15px;background:#edf5f2;border:1px solid #c9ded5}
+          .rover-lab .rv-empty{margin:0 4px;font-size:.9rem;color:#486b70}
+          .rover-lab .rv-token{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:#fff;color:#2c625c;border:1px solid #d1e4da}
+          .rover-lab .rv-token svg{height:23px;width:23px}
+          .rover-lab .rv-token.rv-active{background:#ffd8ad;border-color:#db8e50;color:#69421f}
+          .rover-lab .rv-actions{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;margin-top:10px}
+          .rover-lab .rv-actions button{padding:10px 6px;font-size:.9rem}
+          .rover-lab button.rv-run{background:#245d56;color:white;border-color:#245d56;font-weight:600}
+          .rover-lab button.rv-run:hover:not(:disabled){background:#174d46}
+          .rover-lab .rv-feedback{margin:12px 0 0;min-height:2.5em;text-align:center;line-height:1.4;font-size:1rem}
+          .rover-lab .rv-feedback.rv-success{color:#216e4e;font-weight:600}
+          @media(prefers-reduced-motion:reduce){.rover-lab .rv-piece,.rover-lab .rv-piece-inner{transition:none}}
+          @media(max-width:660px){.rover-lab{grid-template-columns:minmax(0,1fr);max-width:340px;gap:12px}.rover-lab .rv-map-side{max-width:280px}.rover-lab .rv-command{min-height:62px}.rover-lab .rv-plan-label{margin-top:11px}.rover-lab .rv-feedback{margin-top:9px}}
+          @media(max-width:380px){.rover-lab .rv-board{border-radius:18px}.rover-lab .rv-command{font-size:.8rem}.rover-lab .rv-legend{gap:10px}.rover-lab .rv-add,.rover-lab .rv-actions{gap:6px}}
+        </style>
+        <div class="rover-lab">
+          <div class="rv-map-side">
+          <div class="rv-board rv-home" role="img" style="--cols:${map.cols};--rows:${map.rows}">
+            <div class="rv-grid" aria-hidden="true"></div>
+            <div class="rv-piece" style="--x:${x};--y:${y};--angle:${angle}deg" aria-hidden="true"><div class="rv-piece-inner">${roverSVG}</div></div>
+          </div>
+          <div class="rv-legend" aria-hidden="true"><span><i class="rv-start-mark"></i>${E(tr('legendStart'))}</span><span>${goalSVG}${E(tr('legendGoal'))}</span><span>${rockSVG}${E(tr('legendRock'))}</span></div>
+          </div>
+          <div class="rv-controls-side">
+          <div class="rv-add">${['F', 'L', 'R'].map(c => `<button type="button" class="rv-command" data-command="${c}">${arrow[c]}<span>${E(tr(c))}</span></button>`).join('')}</div>
+          <div class="rv-plan-label"><span>${E(tr('plan'))}</span><span class="rv-counter" aria-label="${E(tr('limit'))}"></span></div>
+          <div class="rv-plan" role="list" aria-label="${E(tr('plan'))}"></div>
+          <div class="rv-actions"><button type="button" class="rv-undo" aria-label="${E(tr('undoLabel'))}">${E(tr('undo'))}</button><button type="button" class="rv-clear" aria-label="${E(tr('clearLabel'))}">${E(tr('clear'))}</button><button type="button" class="rv-run">${E(tr('run'))}</button></div>
+          <p class="rv-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+          </div>
+        </div>`;
+      const board = host.querySelector('.rv-board');
+      const grid = host.querySelector('.rv-grid');
+      const piece = host.querySelector('.rv-piece');
+      const plan = host.querySelector('.rv-plan');
+      const counter = host.querySelector('.rv-counter');
+      const feedback = host.querySelector('.rv-feedback');
+      const undo = host.querySelector('.rv-undo');
+      const clear = host.querySelector('.rv-clear');
+      const run = host.querySelector('.rv-run');
+      const addButtons = [...host.querySelectorAll('[data-command]')];
+      let cellHTML = '';
+      for (let cy = 0; cy < map.rows; cy++) {
+        for (let cx = 0; cx < map.cols; cx++) {
+          const stone = blocked.has(`${cx},${cy}`);
+          const isGoal = cx === map.goal[0] && cy === map.goal[1];
+          const isStart = cx === map.start[0] && cy === map.start[1];
+          cellHTML += `<div class="rv-cell${(cx + cy) % 2 ? ' rv-shade' : ''}${stone ? ' rv-rock' : ''}${isStart ? ' rv-start' : ''}">${stone ? rockSVG : isGoal ? goalSVG : ''}</div>`;
+        }
+      }
+      grid.innerHTML = cellHTML;
+      function updatePosition() {
+        piece.style.setProperty('--x', x);
+        piece.style.setProperty('--y', y);
+        piece.style.setProperty('--angle', `${angle}deg`);
+        board.setAttribute('aria-label', coordinateText(map, x, y, d, rocks, lang));
+      }
+      function setFeedback(key, success = false) {
+        feedback.textContent = tr(key);
+        feedback.classList.toggle('rv-success', success);
+      }
+      function drawPlan() {
+        plan.innerHTML = commands.length
+          ? commands.map((c, i) => `<span role="listitem" class="rv-token${active === i ? ' rv-active' : ''}" aria-label="${i + 1}: ${E(tr(c))}">${arrow[c]}</span>`).join('')
+          : `<span class="rv-empty">${E(tr('empty'))}</span>`;
+        counter.textContent = `${commands.length} / 12`;
+        for (const button of addButtons) button.disabled = running || commands.length >= 12;
+        undo.disabled = running || !commands.length;
+        clear.disabled = running || !commands.length;
+        run.disabled = running || !commands.length;
+      }
+      function resetPose() {
+        board.classList.add('rv-home');
+        board.classList.remove('rv-edge');
+        for (const cell of grid.querySelectorAll('.rv-hit')) cell.classList.remove('rv-hit');
+        x = map.start[0]; y = map.start[1]; d = map.direction; angle = d * 90;
+        updatePosition();
+      }
+      function edited() {
+        const wasWon = !!state.roverWin;
+        state.roverWin = false;
+        state.roverPose = null;
+        active = -1;
+        resetPose();
+        drawPlan();
+        setFeedback(commands.length >= 12 ? 'full' : commands.length ? 'ready' : map.direction === 1 ? 'initialEast' : 'initialNorth');
+        if (wasWon) onWin(false);
+      }
+      function finish(key, won) {
+        running = false;
+        if (key !== 'wall' && key !== 'edge') active = -1;
+        state.roverWin = won;
+        state.roverPose = won ? [x, y, d, angle] : null;
+        drawPlan();
+        setFeedback(key, won);
+        onWin(won);
+      }
+      function step(i) {
+        if (i >= commands.length) {
+          const won = x === map.goal[0] && y === map.goal[1];
+          finish(won ? 'won' : 'short', won);
+          return;
+        }
+        active = i;
+        drawPlan();
+        const command = commands[i];
+        if (command === 'L' || command === 'R') {
+          const change = command === 'L' ? -1 : 1;
+          d = (d + change + 4) % 4;
+          angle += change * 90;
+          updatePosition();
+          later(() => step(i + 1), stepDelay);
+          return;
+        }
+        const dx = [0, 1, 0, -1][d], dy = [-1, 0, 1, 0][d];
+        const nx = x + dx, ny = y + dy;
+        if (nx < 0 || nx >= map.cols || ny < 0 || ny >= map.rows) {
+          board.classList.add('rv-edge');
+          later(() => finish('edge', false), stepDelay);
+          return;
+        }
+        if (blocked.has(`${nx},${ny}`)) {
+          grid.children[ny * map.cols + nx].classList.add('rv-hit');
+          later(() => finish('wall', false), stepDelay);
+          return;
+        }
+        x = nx; y = ny;
+        updatePosition();
+        later(() => step(i + 1), stepDelay);
+      }
+      for (const button of addButtons) button.addEventListener('click', () => {
+        if (running || commands.length >= 12) return;
+        commands.push(button.dataset.command);
+        edited();
+      }, { signal: listeners.signal });
+      undo.addEventListener('click', () => {
+        if (running || !commands.length) return;
+        commands.pop(); edited();
+      }, { signal: listeners.signal });
+      clear.addEventListener('click', () => {
+        if (running || !commands.length) return;
+        commands.length = 0; edited();
+      }, { signal: listeners.signal });
+      run.addEventListener('click', () => {
+        if (running || !commands.length) return;
+        running = true;
+        state.roverWin = false;
+        state.roverPose = null;
+        active = -1;
+        resetPose();
+        drawPlan();
+        setFeedback('running');
+        onWin(false);
+        later(() => {
+          board.classList.remove('rv-home');
+          later(() => step(0), reduced ? 40 : 100);
+        }, 40);
+      }, { signal: listeners.signal });
+      if (state.roverWin && Array.isArray(state.roverPose) && state.roverPose.length === 4) {
+        [x, y, d, angle] = state.roverPose;
+        setFeedback('won', true);
+      } else {
+        setFeedback(commands.length ? 'ready' : map.direction === 1 ? 'initialEast' : 'initialNorth');
+      }
+      updatePosition();
+      drawPlan();
+      onWin(!!state.roverWin);
+      return () => {
+        disposed = true;
+        listeners.abort();
+        for (const timer of timers) clearTimeout(timer);
+        timers.clear();
+      };
+    }
+  };
+})();
+
+(() => {
+  'use strict';
+  const puzzles = [
+    { w: 3, h: 3, pieces: [[[0,0],[1,0],[2,0]], [[0,0],[0,1],[1,1]], [[0,0],[0,1],[1,1]]] },
+    { w: 4, h: 3, pieces: [[[0,0],[1,0],[0,1],[1,1]], [[0,0],[0,1],[0,2],[1,2]], [[0,0],[0,1],[0,2],[1,2]]] },
+    { w: 4, h: 4, pieces: Array.from({length: 4}, () => [[0,0],[1,0],[2,0],[1,1]]) }
+  ];
+  const colours = ['#89d9be', '#f4a48f', '#f3cf75', '#a8b8ec'];
+  const labels = ['A', 'B', 'C', 'D'];
+  const messages = {
+    start: ['Choose a piece. Put its white dot on the board.', 'Vælg en brik. Sæt dens hvide prik på brættet.', 'Elige una pieza. Coloca su punto blanco en el tablero.'],
+    selected: ['Put the white dot on an empty board square.', 'Sæt den hvide prik på et tomt felt.', 'Coloca el punto blanco en una casilla vacía.'],
+    outside: ['That reaches outside. Try turning it or moving its dot.', 'Den rager udenfor. Drej den, eller flyt prikken.', 'Sobresale del tablero. Gírala o mueve su punto.'],
+    overlap: ['Two pieces overlap. Try another place or turn.', 'Brikkerne overlapper. Prøv et andet sted, eller drej.', 'Las piezas se superponen. Prueba otro lugar o gírala.'],
+    pick: ['Choose a piece from the tray first.', 'Vælg først en brik fra bakken.', 'Primero elige una pieza de la bandeja.'],
+    placed: ['It fits. Choose your next piece.', 'Den passer. Vælg den næste brik.', 'Encaja. Elige la siguiente pieza.'],
+    returned: ['Piece returned. Turn it, or try a new position.', 'Brikken er tilbage. Drej den, eller prøv et nyt sted.', 'Pieza recuperada. Gírala o prueba otra posición.'],
+    rotated: ['A quarter-turn. Where could its white dot go?', 'En kvart omgang. Hvor kan den hvide prik være?', 'Un cuarto de vuelta. ¿Dónde puede ir su punto blanco?'],
+    complete: ['Every square covered! Show how your pieces fit together.', 'Alle felter dækket! Vis, hvordan dine brikker passer sammen.', '¡Todo cubierto! Explica cómo encajan tus piezas.']
+  };
+  function cells(base, turns) {
+    let result = base.map(([x,y]) => [x,y]);
+    for (let i=0; i<turns%4; i++) result = result.map(([x,y]) => [-y,x]);
+    const minX = Math.min(...result.map(p => p[0]));
+    const minY = Math.min(...result.map(p => p[1]));
+    return result.map(([x,y]) => [x-minX,y-minY]).sort((a,b) => a[1]-b[1] || a[0]-b[0]);
+  }
+  function tilePicture(shape, colour, anchor) {
+    const width = Math.max(...shape.map(p => p[0])) + 1;
+    const height = Math.max(...shape.map(p => p[1])) + 1;
+    const unit = 22;
+    return `<svg viewBox="0 0 ${width*unit+4} ${height*unit+4}" aria-hidden="true">${shape.map(([x,y]) => `<rect x="${x*unit+2}" y="${y*unit+2}" width="${unit-2}" height="${unit-2}" rx="4" fill="${colour}" stroke="#193b45" stroke-width="1.3"/>`).join('')}${anchor?`<circle cx="${shape[0][0]*unit+12}" cy="${shape[0][1]*unit+12}" r="4.5" fill="#fff" stroke="#193b45" stroke-width="1.5"/>`:''}</svg>`;
+  }
+  LABS.shapes = {
+    title: ['Shape maker', 'Formværkstedet', 'Taller de formas'],
+    tag: ['Space · rotation · reasoning', 'Rum · drejning · logik', 'Espacio · giros · lógica'],
+    description: ['Turn little pieces into one whole.', 'Lav små brikker til én helhed.', 'Une piezas pequeñas en una figura completa.'],
+    goals: [
+      ['Cover nine squares with three pieces.', 'Dæk ni felter med tre brikker.', 'Cubre nueve casillas con tres piezas.'],
+      ['Fit every piece inside this rectangle.', 'Få alle brikker ind i rektanglet.', 'Encaja todas las piezas en este rectángulo.'],
+      ['Four matching shapes. One square. Can you fit them?', 'Fire ens former. Ét kvadrat. Kan du få dem ind?', 'Cuatro formas iguales. Un cuadrado. ¿Caben todas?']
+    ],
+    hints: [
+      ['Try the long piece along an edge. Then turn an L.', 'Prøv den lange brik langs kanten. Drej derefter et L.', 'Prueba la pieza larga junto al borde. Después gira una L.'],
+      ['The square can sit in a corner. Turn the L pieces.', 'Kvadratet kan ligge i et hjørne. Drej L-brikkerne.', 'El cuadrado puede ir en una esquina. Gira las piezas L.'],
+      ['Let each T touch a different outer edge. Leave room inside.', 'Lad hvert T røre sin egen yderkant. Giv plads i midten.', 'Coloca cada T junto a un borde distinto. Deja espacio dentro.']
+    ],
+    why: [
+      'Turning changes a piece’s direction, not its area. A successful packing must cover every square exactly once. Equal total area helps, but does not guarantee a fit.',
+      'En drejning ændrer brikkens retning, ikke dens areal. Hvert felt skal dækkes præcis én gang. Det rigtige samlede areal hjælper, men garanterer ikke, at brikkerne passer.',
+      'Girar cambia la orientación, no el área. Hay que cubrir cada casilla exactamente una vez. Tener el área total correcta ayuda, pero no garantiza que las piezas encajen.'
+    ],
+    real: [
+      'Cut your own pieces from squared paper. Make a puzzle, then swap with someone. Keep one complete solution to show it is possible.',
+      'Klip brikker af ternet papir. Lav en gåde, og byt med en anden. Gem én løsning, der viser, at gåden kan løses.',
+      'Recorta piezas de papel cuadriculado. Inventa un puzle e intercámbialo. Guarda una solución completa que muestre que es posible.'
+    ],
+    icon: '<rect x="18" y="18" width="27" height="27" rx="6" fill="#89d9be" stroke="#193b45" stroke-width="2"/><rect x="18" y="48" width="27" height="27" rx="6" fill="#89d9be" stroke="#193b45" stroke-width="2"/><rect x="48" y="48" width="27" height="27" rx="6" fill="#89d9be" stroke="#193b45" stroke-width="2"/><rect x="50" y="16" width="27" height="27" rx="6" fill="#f4a48f" stroke="#193b45" stroke-width="2"/><rect x="80" y="16" width="27" height="27" rx="6" fill="#f4a48f" stroke="#193b45" stroke-width="2"/><rect x="80" y="46" width="27" height="27" rx="6" fill="#f4a48f" stroke="#193b45" stroke-width="2"/><circle cx="31.5" cy="31.5" r="5" fill="#fff" stroke="#193b45" stroke-width="1.5"/>',
+    mount(host, {lang, level, state, onWin}) {
+      const puzzle = puzzles[level];
+      const tr = a => T(a,lang);
+      if (!Array.isArray(state.placed) || state.placed.length !== puzzle.pieces.length) state.placed = puzzle.pieces.map(() => null);
+      if (!Array.isArray(state.turns) || state.turns.length !== puzzle.pieces.length) state.turns = puzzle.pieces.map(() => 0);
+      if (!('selected' in state)) state.selected = null;
+      if (!messages[state.message]) state.message = 'start';
+      host.innerHTML = `<style>
+        .shape-lab{max-width:520px;margin:0 auto;color:#193b45;--shape-line:#193b45}
+        .shape-lab *{box-sizing:border-box}
+        .shape-lab .shape-board{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:5px;width:min(100%,360px);margin:0 auto 18px;padding:10px;background:#dcece8;border:2px solid #193b45;border-radius:20px;box-shadow:0 6px 0 #b5cfc7}
+        .shape-lab .shape-cell{appearance:none;display:grid;place-items:center;min-height:44px;min-width:0;padding:0;aspect-ratio:1;border:1.5px solid #aec8c0;border-radius:9px;background:#f8fcf9;color:#78958c;font:700 18px/1 system-ui;cursor:pointer;touch-action:manipulation;box-shadow:none}
+        .shape-lab .shape-cell.filled{background:var(--piece-colour);border-color:#193b45;color:#193b45;box-shadow:inset 0 -3px 0 #193b451c}
+        .shape-lab .shape-cell:hover{border-color:#193b45}
+        .shape-lab .shape-cell[data-preview="yes"]{background:var(--preview-colour);border:2px dashed #193b45;color:#193b45;opacity:.72}
+        .shape-lab .shape-cell[data-preview="blocked"]{border:3px dashed #a13d34}
+        .shape-lab .shape-cell.shape-anchor::after{content:'';position:absolute;width:12px;height:12px;border:2px solid #193b45;border-radius:50%;background:#fff}
+        .shape-lab .shape-cell.shape-anchor{position:relative}
+        .shape-lab .shape-cell:focus-visible,.shape-lab .shape-piece:focus-visible,.shape-lab .shape-turn:focus-visible{outline:3px solid #176697;outline-offset:3px}
+        .shape-lab .shape-tray{display:grid;grid-template-columns:repeat(var(--pieces),minmax(0,1fr));gap:9px;max-width:430px;margin:0 auto}
+        .shape-lab .shape-piece{appearance:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:112px;padding:9px 5px;border:2px solid #c1d5ce;border-radius:15px;background:#fff;color:#193b45;font:700 15px/1 system-ui;cursor:pointer;touch-action:manipulation;box-shadow:0 3px 0 #dcece8}
+        .shape-lab .shape-piece[aria-pressed="true"]{border-color:#193b45;box-shadow:0 3px 0 #193b45;background:#f1faf6}
+        .shape-lab .shape-piece:disabled{opacity:.35;cursor:default;box-shadow:none}
+        .shape-lab .shape-piece svg{display:block;width:100%;height:66px;max-width:82px}
+        .shape-lab .shape-tools{display:flex;justify-content:center;align-items:center;gap:12px;margin:15px 0 0}
+        .shape-lab .shape-turn{appearance:none;min-height:46px;padding:10px 18px;border:2px solid #193b45;border-radius:12px;background:#193b45;color:#fff;font:700 16px/1.2 system-ui;cursor:pointer;touch-action:manipulation;display:flex;align-items:center;gap:9px}
+        .shape-lab .shape-turn:disabled{opacity:.38;cursor:default}
+        .shape-lab .shape-turn svg{width:24px;height:24px}
+        .shape-lab .shape-feedback{font:600 15px/1.4 system-ui;text-align:center;min-height:22px;margin:14px 0 0}
+        .shape-lab .shape-return{font:500 13px/1.4 system-ui;color:#47675e;text-align:center;margin:3px 0 0}
+        .shape-lab .shape-win .shape-cell.filled{border-color:#126445;box-shadow:inset 0 -3px 0 #193b451c}
+        @media(min-width:600px){.shape-lab{max-width:570px}.shape-lab .shape-stage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:1fr auto;column-gap:24px;row-gap:12px;align-items:center}.shape-lab .shape-board{grid-column:1;grid-row:1/3;max-width:280px;margin:0 auto}.shape-lab .shape-tray{grid-column:2;grid-row:1;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;margin:0}.shape-lab .shape-piece{min-height:94px;padding:7px 4px;gap:4px}.shape-lab .shape-piece svg{height:56px}.shape-lab .shape-tools{grid-column:2;grid-row:2;margin:0}.shape-lab .shape-feedback{margin-top:16px}}
+        @media(max-width:380px){.shape-lab .shape-board{gap:4px;padding:7px}.shape-lab .shape-tray{gap:6px}.shape-lab .shape-piece{min-height:103px;padding:7px 3px}.shape-lab .shape-piece svg{height:60px}.shape-lab .shape-feedback{font-size:14px}}
+      </style><div class="shape-lab"><div class="shape-stage"></div><p class="shape-feedback" aria-live="polite" aria-atomic="true"></p><p class="shape-return">${E(tr(['Tap a placed piece to move it.', 'Tryk på en lagt brik for at flytte den.', 'Pulsa una pieza colocada para moverla.']))}</p></div>`;
+      const root = host.querySelector('.shape-lab');
+      const stage = root.querySelector('.shape-stage');
+      const feedback = root.querySelector('.shape-feedback');
+      let notifiedComplete = null;
+      function occupied() {
+        const map = Array(puzzle.w*puzzle.h).fill(null);
+        state.placed.forEach((p,i) => {if(p) cells(puzzle.pieces[i],p.turn).forEach(([x,y]) => {map[(p.y+y)*puzzle.w+p.x+x]=i;});});
+        return map;
+      }
+      function selectedShape() {return state.selected === null ? null : cells(puzzle.pieces[state.selected],state.turns[state.selected]);}
+      function targetPlacement(index) {
+        const shape=selectedShape();
+        if(!shape) return null;
+        const x=index%puzzle.w-shape[0][0],y=Math.floor(index/puzzle.w)-shape[0][1];
+        const covered=shape.map(([dx,dy]) => [x+dx,y+dy]);
+        const out=covered.some(([px,py]) => px<0 || py<0 || px>=puzzle.w || py>=puzzle.h);
+        const map=occupied();
+        const overlap=covered.some(([px,py]) => px>=0 && py>=0 && px<puzzle.w && py<puzzle.h && map[py*puzzle.w+px]!==null);
+        return {x,y,covered,out,overlap};
+      }
+      function clearPreview() {stage.querySelectorAll('[data-preview]').forEach(el => {el.removeAttribute('data-preview');el.style.removeProperty('--preview-colour');});}
+      function preview(index) {
+        clearPreview();
+        if(state.selected === null || occupied()[index]!==null) return;
+        const p=targetPlacement(index);
+        p.covered.forEach(([x,y]) => {
+          if(x<0||y<0||x>=puzzle.w||y>=puzzle.h) return;
+          const el=stage.querySelector(`[data-cell="${y*puzzle.w+x}"]`);
+          el.dataset.preview=p.out||p.overlap?'blocked':'yes';
+          el.style.setProperty('--preview-colour',colours[state.selected]);
+        });
+      }
+      function draw(focus) {
+        const map=occupied();
+        const complete=map.every(v=>v!==null);
+        const anchors=state.placed.map((p,i)=>p?{x:p.x+cells(puzzle.pieces[i],p.turn)[0][0],y:p.y+cells(puzzle.pieces[i],p.turn)[0][1]}:null);
+        stage.innerHTML=`<div class="shape-board ${complete?'shape-win':''}" style="--cols:${puzzle.w}" role="group" aria-label="${E(tr(['Packing board','Bræt til brikker','Tablero para encajar']))}">${map.map((id,index)=>{
+          const x=index%puzzle.w,y=Math.floor(index/puzzle.w);
+          const part=id===null?tr(['empty','tomt','vacía']):tr(['piece','brik','pieza'])+' '+labels[id];
+          const isAnchor=id!==null&&anchors[id].x===x&&anchors[id].y===y;
+          return `<button type="button" class="shape-cell ${id!==null?'filled':''} ${isAnchor?'shape-anchor':''}" data-cell="${index}" ${id!==null?`style="--piece-colour:${colours[id]}"`:''} aria-label="${E(tr(['Row','Række','Fila']))} ${y+1}, ${E(tr(['column','kolonne','columna']))} ${x+1}: ${E(part)}${id!==null?'. '+E(tr(['Return to tray','Tilbage til bakken','Devolver a la bandeja'])):''}">${id===null?'·':isAnchor?'':labels[id]}</button>`;
+        }).join('')}</div><div class="shape-tray" style="--pieces:${puzzle.pieces.length}" role="group" aria-label="${E(tr(['Choose a piece','Vælg en brik','Elige una pieza']))}">${puzzle.pieces.map((base,i)=>`<button type="button" class="shape-piece" data-piece="${i}" aria-pressed="${state.selected===i}" aria-label="${E(tr(['Piece','Brik','Pieza']))} ${labels[i]}${state.placed[i]?', '+E(tr(['on the board','på brættet','en el tablero'])):''}" ${state.placed[i]?'disabled':''}>${tilePicture(cells(base,state.turns[i]),colours[i],!state.placed[i])}<span>${labels[i]}</span></button>`).join('')}</div><div class="shape-tools"><button type="button" class="shape-turn" data-turn ${state.selected===null?'disabled':''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 8A7.5 7.5 0 1 0 19 16M18.5 8V2.5M18.5 8H13" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>${E(tr(['Turn','Drej','Girar']))}</button></div>`;
+        feedback.textContent=tr(messages[complete?'complete':state.message]);
+        if(focus) stage.querySelector(focus)?.focus({preventScroll:true});
+        if(complete!==notifiedComplete){notifiedComplete=complete;onWin(complete);}
+      }
+      function click(e) {
+        const piece=e.target.closest('[data-piece]');
+        const cell=e.target.closest('[data-cell]');
+        const turn=e.target.closest('[data-turn]');
+        if(piece&&!piece.disabled){state.selected=Number(piece.dataset.piece);state.message='selected';draw(`[data-piece="${state.selected}"]`);return;}
+        if(turn&&state.selected!==null){state.turns[state.selected]=(state.turns[state.selected]+1)%4;state.message='rotated';draw('[data-turn]');return;}
+        if(!cell) return;
+        const index=Number(cell.dataset.cell),pieceId=occupied()[index];
+        if(pieceId!==null){state.placed[pieceId]=null;state.selected=pieceId;state.message='returned';draw(`[data-cell="${index}"]`);return;}
+        if(state.selected===null){state.message='pick';feedback.textContent=tr(messages.pick);return;}
+        const p=targetPlacement(index);
+        if(p.out||p.overlap){state.message=p.out?'outside':'overlap';feedback.textContent=tr(messages[state.message]);preview(index);return;}
+        state.placed[state.selected]={x:p.x,y:p.y,turn:state.turns[state.selected]};
+        state.selected=null;state.message='placed';
+        draw(`[data-cell="${index}"]`);
+      }
+      function hover(e){if(e.pointerType==='touch')return;const cell=e.target.closest('[data-cell]');if(cell)preview(Number(cell.dataset.cell));}
+      function leave(e){if(!e.relatedTarget||!stage.contains(e.relatedTarget)||!e.relatedTarget.closest('[data-cell]'))clearPreview();}
+      function focus(e){const cell=e.target.closest('[data-cell]');if(cell)preview(Number(cell.dataset.cell));else clearPreview();}
+      root.addEventListener('click',click);
+      root.addEventListener('pointerover',hover);
+      root.addEventListener('pointerout',leave);
+      root.addEventListener('focusin',focus);
+      draw();
+      return () => {root.removeEventListener('click',click);root.removeEventListener('pointerover',hover);root.removeEventListener('pointerout',leave);root.removeEventListener('focusin',focus);};
+    }
+  };
+})();
+
+(()=>{'use strict';
+const puzzles=[{caps:[3,5],target:2},{caps:[3,5],target:4},{caps:[4,7],target:5}];
+LABS.water={title:['Pour exactly','Hæld præcist','Vierte justo'],tag:['Maths · capacity','Matematik · rumfang','Matemáticas · capacidad'],description:['Two jugs. One exact amount.','To kander. Én præcis mængde.','Dos jarras. Una cantidad exacta.'],goals:[['Leave exactly 2 litres in either jug.','Få præcis 2 liter i en af kanderne.','Deja exactamente 2 litros en una jarra.'],['Now make exactly 4 litres. No guessing!','Lav nu præcis 4 liter. Uden at gætte!','Ahora consigue 4 litros exactos. ¡Sin adivinar!'],['New jugs. Can you leave exactly 5 litres?','Nye kander. Kan du få præcis 5 liter?','Jarras nuevas. ¿Puedes dejar exactamente 5 litros?']],hints:[['Fill the big jug. Pour into the small one.','Fyld den store kande. Hæld over i den lille.','Llena la grande. Vierte en la pequeña.'],['Save 2 litres in the small jug. What space remains?','Gem 2 liter i den lille kande. Hvor meget plads er tilbage?','Guarda 2 litros en la pequeña. ¿Cuánto espacio queda?'],['Use the small jug twice. Save the leftover litre.','Brug den lille kande to gange. Gem den liter, der er tilbage.','Usa la jarra pequeña dos veces. Guarda el litro sobrante.']],why:['A pour stops when the source empties or the other jug fills. Known capacities let you measure new amounts without estimating.','Du hælder, til den første kande er tom eller den anden fuld. Kendte størrelser lader dig måle nye mængder uden at gætte.','Al verter, paras cuando se vacía una jarra o se llena la otra. Las capacidades conocidas permiten medir cantidades nuevas sin estimar.'],real:['Use counters instead of water. Draw cups holding 3 and 5 counters. Move counters until one cup is empty or the other full.','Brug brikker som vand. Tegn kopper til 3 og 5 brikker. Flyt brikker, til én kop er tom eller den anden fuld.','Usa fichas como agua. Dibuja vasos para 3 y 5 fichas. Transfiere fichas hasta vaciar uno o llenar el otro.'],icon:'<path d="M12 30v35q0 7 7 7h15q7 0 7-7V30M47 13v52q0 7 7 7h14q7 0 7-7V13" fill="#d4eff8" stroke="#222b3c" stroke-width="3"/><path d="M14 48h25v17q0 5-5 5H19q-5 0-5-5ZM49 33h24v32q0 5-5 5H54q-5 0-5-5Z" fill="#63b6db"/>',mount(host,{lang,level,state,onWin}){
+const p=puzzles[level],tr=a=>T(a,lang);if(!Array.isArray(state.amounts))state.amounts=[0,0];
+host.innerHTML=`<style>.water-lab{max-width:680px;margin:auto}.water-jugs{display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:570px;margin:auto}.water-station{text-align:center}.water-cap{font-size:.9rem;font-weight:650;margin:.3rem 0 .65rem}.water-display{height:var(--jug-height,230px);display:flex;align-items:flex-end;justify-content:center}.water-cup{height:210px;width:132px;border:4px solid #274657;border-top:0;border-radius:0 0 22px 22px;position:relative;overflow:hidden;background:#edf7fb;margin:0 auto 1rem}.water-fill{position:absolute;bottom:0;left:0;right:0;background:#6fbedd;transition:height .6s ease}.water-fill::before{content:'';position:absolute;left:0;right:0;top:0;height:6px;background:#a5e1ed}.water-number{position:absolute;inset:0;display:grid;place-items:center;font-size:1.9rem;font-weight:800;color:#173b50;z-index:1}.water-label{font-size:1rem;font-weight:800;color:#274657;margin:0 0 .5rem}.water-actions{display:flex;flex-direction:column;gap:.4rem;max-width:210px;margin:auto}.water-actions button{min-height:44px;font-size:.9rem!important;padding:.5rem .3rem}.water-actions .water-pour{background:#e2f5ee;border-color:#95b9ac}.water-note{font-size:.9rem;text-align:center;margin:1rem 0 .2rem;line-height:1.4;min-height:1.4rem}.water-cup.exact{border-color:#087759;box-shadow:0 0 0 4px #d2f3df}.water-guide{font-size:.82rem;color:#536879;text-align:center;margin:.3rem 0 .8rem;line-height:1.45}@media(max-width:500px){.water-jugs{gap:1rem}.water-cup{height:170px;width:104px}.water-number{font-size:1.7rem}.water-cap{font-size:.82rem}.water-actions button{font-size:.83rem!important}.water-note{font-size:.88rem}}</style><div class="water-lab"><p class="water-guide">${tr(['Fill completely. Empty completely. Pour until empty or full.','Fyld helt. Tøm helt. Hæld, til én er tom eller fuld.','Llena del todo. Vacía del todo. Vierte hasta vaciar o llenar.'])}</p><div class="water-jugs" style="--jug-height:${Math.max(...p.caps)*30+20}px">${p.caps.map((cap,i)=>`<div class="water-station"><p class="water-label">${i?'B':'A'}</p><p class="water-cap">${tr(['Holds','Rummer','Capacidad'])} ${cap} L</p><div class="water-display"><div class="water-cup" data-cup="${i}" style="height:${cap*30}px" role="img" aria-label=""><div class="water-fill" style="height:${100*state.amounts[i]/cap}%"></div><span class="water-number">${state.amounts[i]} L</span></div></div><div class="water-actions"><button type="button" data-jug="${i}" data-water="fill">${tr(['Fill','Fyld','Llenar'])} ${i?'B':'A'}</button><button type="button" data-jug="${i}" data-water="pour" class="water-pour">${tr(['Pour into','Hæld i','Verter en'])} ${i?'A':'B'}</button><button type="button" data-jug="${i}" data-water="empty">${tr(['Empty','Tøm','Vaciar'])} ${i?'B':'A'}</button></div></div>`).join('')}</div><p class="water-note" aria-live="polite"></p></div>`;
+const note=host.querySelector('.water-note');let last=null;
+function update(message){for(let i=0;i<2;i++){const amt=state.amounts[i],cup=host.querySelector(`[data-cup="${i}"]`);cup.querySelector('.water-fill').style.height=`${100*amt/p.caps[i]}%`;cup.querySelector('.water-number').textContent=`${amt} L`;cup.setAttribute('aria-label',`${i?'B':'A'}: ${amt} ${tr(['of','af','de'])} ${p.caps[i]} L`);cup.classList.toggle('exact',amt===p.target);host.querySelector(`[data-jug="${i}"][data-water="fill"]`).disabled=amt===p.caps[i];host.querySelector(`[data-jug="${i}"][data-water="empty"]`).disabled=amt===0;host.querySelector(`[data-jug="${i}"][data-water="pour"]`).disabled=amt===0||state.amounts[1-i]===p.caps[1-i];}const win=state.amounts.includes(p.target);note.textContent=win?tr(['Exactly right. Can you show the steps again?','Helt præcist. Kan du vise trinnene igen?','Exacto. ¿Puedes repetir los pasos?']):message||tr(['Choose a jug to fill.','Vælg en kande at fylde.','Elige una jarra para llenar.']);if(last!==win){last=win;onWin(win)}}
+function click(e){const b=e.target.closest('[data-water]');if(!b||b.disabled)return;const i=Number(b.dataset.jug),j=1-i,act=b.dataset.water;let moved=0;if(act==='fill'){moved=p.caps[i]-state.amounts[i];state.amounts[i]=p.caps[i]}if(act==='empty'){moved=state.amounts[i];state.amounts[i]=0}if(act==='pour'){moved=Math.min(state.amounts[i],p.caps[j]-state.amounts[j]);state.amounts[i]-=moved;state.amounts[j]+=moved}update(`${moved} L ${tr(act==='fill'?['added.','fyldt på.','añadidos.']:act==='empty'?['removed.','tømt ud.','retirados.']:['poured.','hældt over.','vertidos.'])}`)}
+host.addEventListener('click',click);update();return()=>host.removeEventListener('click',click);
+}};
+})();
+</script><script>(()=>{'use strict';
+LABS.mirrors.source='https://lipa.physics.oregonstate.edu/sec_reflection.html';
+const navNames={balance:['Balance','Vægt','Pesos'],mirrors:['Light','Lys','Luz'],rover:['Rover','Robot','Robot'],shapes:['Shapes','Former','Formas'],water:['Water','Vand','Agua']};
+const iconViews={balance:'0 0 80 80',mirrors:'0 0 56 56',rover:'0 0 32 32',shapes:'0 0 120 90',water:'0 0 80 80'};
+const ids=['balance','mirrors','rover','shapes','water'];let lang='en',cleanup=()=>{},current='',won=false;
+const levels=Object.fromEntries(ids.map(id=>[id,0]));const states=Object.fromEntries(ids.map(id=>[id,[{},{},{}]]));const $=id=>document.getElementById(id);const tr=a=>T(a,lang);
+function render(){cleanup();cleanup=()=>{};current=ids.includes(location.hash.slice(1))?location.hash.slice(1):'balance';const m=LABS[current];const level=levels[current];
+ document.documentElement.lang=lang;document.title=tr(['Wonder Workshop','Opdagerværkstedet','Taller de descubrimientos']);$('brand').textContent=document.title;$('tagline').textContent=tr(['Move. Try. Discover.','Flyt. Prøv. Opdag.','Mueve. Prueba. Descubre.']);$('language-label').textContent=tr(['Language','Sprog','Idioma']);$('language').value=lang;document.querySelector('.skip').textContent=tr(['Skip to the lab','Gå til værkstedet','Ir al taller']);
+ $('labs').setAttribute('aria-label',tr(['Choose a lab','Vælg et værksted','Elige un taller']));$('labs').innerHTML=ids.map(id=>`<button type="button" data-lab="${id}" aria-pressed="${id===current}" aria-label="${E(tr(LABS[id].title))}"><svg viewBox="${iconViews[id]}" aria-hidden="true">${LABS[id].icon}</svg><span>${E(tr(navNames[id]))}</span></button>`).join('');
+ $('topic').textContent=tr(m.tag);$('title').textContent=tr(m.title);$('goal').textContent=tr(m.goals[level]);$('levels').setAttribute('aria-label',tr(['Choose a challenge','Vælg en udfordring','Elige un reto']));$('levels').innerHTML=[0,1,2].map(n=>`<button type="button" data-level="${n}" aria-pressed="${level===n}" aria-label="${tr(['Challenge','Udfordring','Reto'])} ${n+1}">${n+1}</button>`).join('');
+ $('reset').textContent=tr(['Start again','Prøv igen','Empezar de nuevo']);$('hint').textContent=tr(['A little hint','En lille ledetråd','Una pista']);$('hint').setAttribute('aria-expanded','false');$('hint-text').hidden=true;$('hint-text').textContent=tr(m.hints[level]);
+ $('why').open=false;$('why').querySelector('summary').textContent=tr(['Why does it work?','Hvorfor virker det?','¿Por qué funciona?']);$('why').querySelector('p').textContent=tr(m.why);$('real').open=false;$('real').querySelector('summary').textContent=tr(['Try it away from the screen','Prøv væk fra skærmen','Pruébalo fuera de la pantalla']);$('real').querySelector('p').textContent=tr(m.real);
+ $('parent-label').textContent=tr(['For grown-ups · ideas & sources','Til voksne · idéer og kilder','Para adultos · ideas y fuentes']);$('parent-content').innerHTML=`<p>${tr(['Five labs, three challenges each. Try one for 5–15 minutes. Ask for a prediction; then let the child test. Swap who operates and who predicts. Hints are optional. Stop whenever you have made a useful discovery.','Fem værksteder med tre udfordringer hver. Prøv ét i 5–15 minutter. Bed om en forudsigelse, og lad barnet afprøve den. Skift mellem at styre og forudsige. Ledetråde er valgfrie. Stop efter en nyttig opdagelse.','Cinco talleres con tres retos cada uno. Prueba uno durante 5–15 minutos. Pide una predicción y deja que el niño la compruebe. Turnaos para manejar y predecir. Las pistas son opcionales. Parad tras un descubrimiento útil.'])}</p><p>${tr(['These original puzzles use simplified models. The beam’s tilt shows the direction of turning, not a predicted resting angle. Light follows ideal mirror reflections. Water amounts are exact model quantities. Nothing is timed or recorded; changing language preserves the current puzzle.','Disse nye opgaver bruger forenklede modeller. Bjælkens hældning viser drejeretningen, ikke en beregnet hvilevinkel. Lyset følger ideelle spejlrefleksioner. Vandmængderne er præcise modeltal. Intet tidtages eller gemmes; sprogskift bevarer opgaven.','Estos puzles originales usan modelos simplificados. La inclinación indica el sentido de giro, no un ángulo de reposo calculado. La luz sigue reflejos ideales. Las cantidades de agua son exactas en el modelo. Nada se cronometra ni se registra; cambiar de idioma conserva el puzle.'])}</p><ul><li><a href="https://phet.colorado.edu/en/simulations/balancing-act" target="_blank" rel="noopener">PhET · Balancing Act</a></li><li><a href="https://nrich.maths.org/problems/pouring-punch-drink" target="_blank" rel="noopener">NRICH · Pouring the Punch Drink</a></li><li id="reflection-source"></li></ul><p>${tr(['The links provide background, not evidence that these activities have been evaluated. English · Dansk · Español. Works offline; source links need internet.','Links giver faglig baggrund, ikke dokumentation for, at disse aktiviteter er evalueret. English · Dansk · Español. Virker offline; kildelinks kræver internet.','Los enlaces aportan información, no pruebas de que estas actividades se hayan evaluado. English · Dansk · Español. Funciona sin conexión; los enlaces requieren internet.'])}</p>`;
+ if(LABS.mirrors.source)$('reflection-source').innerHTML=`<a href="${E(LABS.mirrors.source)}" target="_blank" rel="noopener">${E(tr(['Reflection of light','Lysets refleksion','Reflexión de la luz']))}</a>`;else $('reflection-source').hidden=true;
+ $('finish').hidden=true;won=false;$('success').textContent=tr(['You found a way!','Du fandt en løsning!','¡Encontraste una solución!']);$('next').textContent=tr(level<2?['Try the next challenge','Prøv næste udfordring','Prueba el siguiente reto']:['Explore another lab','Prøv et andet værksted','Explora otro taller']);
+ const stamp=current+':'+level;cleanup=m.mount($('play'),{lang,level,state:states[current][level],onWin(ok){if(stamp!==current+':'+levels[current])return;won=!!ok;$('finish').hidden=!won;}})||(()=>{});
+}
+document.addEventListener('click',e=>{const lab=e.target.closest('[data-lab]');if(lab){if(current!==lab.dataset.lab){location.hash=lab.dataset.lab}return}const level=e.target.closest('[data-level]');if(level){levels[current]=Number(level.dataset.level);render();return}if(e.target.closest('.skip')){e.preventDefault();$('main').tabIndex=-1;$('main').focus();}});
+$('language').addEventListener('change',e=>{lang=e.target.value;render()});$('reset').addEventListener('click',()=>{states[current][levels[current]]={};render()});$('hint').addEventListener('click',()=>{const show=$('hint-text').hidden;$('hint-text').hidden=!show;$('hint').setAttribute('aria-expanded',String(show))});$('next').addEventListener('click',()=>{if(!won)return;if(levels[current]<2){levels[current]++;render()}else location.hash=ids[(ids.indexOf(current)+1)%ids.length]});window.addEventListener('hashchange',()=>{render();window.scrollTo({top:0,behavior:'instant'})});window.addEventListener('pagehide',()=>cleanup());render();
+})();
+</script>
+</body></html>

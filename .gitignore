@@ -26,3 +26,22 @@ coverage/
 *.pem
 *.key
 
+
+# Local planning and family context
+.private/
+/reports/
+/research_notes/
+/tmp/
+/AGENTS.md
+/TUTORING.md
+/.agents/
+/.claude/
+**/import-manifest.json
+
+# Generated previews and verification output
+**/tests/screenshots/
+learning-artifacts/*/dev/
+stories/*/qa/
+**/__pycache__/
+*.pyc
+stories/*/cover-preview.png

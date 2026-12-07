@@ -1,0 +1,89 @@
+/* Companion identity and readable, touch-friendly NBA labs. Team badges are text marks, not logos. */
+.q-league{--q:var(--h1)} .q-points{--q:var(--h2)} .q-record{--q:var(--h3)} .q-clock{--q:var(--h4)}
+.q-playin{--q:var(--h5)} .q-series{--q:var(--h6)} .q-cup{--q:var(--h7)}
+.season-strip{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;align-items:center;margin-top:1.2rem;color:var(--fg-soft)}
+.season-strip span{display:inline-flex;align-items:baseline;gap:.35rem}
+.season-strip b{font:800 1.7rem/1.1 var(--display);color:var(--fg)}
+.season-label{display:inline-block;padding:.3rem .8rem;border:1.5px solid var(--line);border-radius:8px;font-size:.88rem;font-weight:700;background:var(--card)}
+.hero .season-note{font-size:.92rem;color:var(--fg-soft);max-width:65ch;margin-top:1rem}
+.star-strip{display:flex;gap:.65rem;overflow:auto;padding:.35rem .1rem .7rem;margin:1.5rem 0 1.1rem}
+.star-strip .team-label{min-width:16rem;border-radius:14px;background:var(--card);border:1.5px solid var(--line-soft);padding:.7rem}
+.team-badge{display:inline-flex;align-items:center;justify-content:center;flex:none;width:3.05rem;height:3.05rem;border-radius:50%;background:var(--team);color:#fff;font:800 .91rem/1 var(--display);letter-spacing:.03em;box-shadow:inset 0 0 0 2px #ffffff55}
+.team-label{display:flex;gap:.7rem;align-items:center;min-width:0;text-align:left;line-height:1.35}
+.team-label>span:last-child{min-width:0}
+.team-label strong{display:block;font-size:.99rem;font-weight:700}
+.team-label small{display:block;font-size:.88rem;color:var(--fg-soft);margin-top:.25rem}
+.division-buttons{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.conference h3{font-size:1.05rem;margin-bottom:.6rem}
+.conference .seg{flex-wrap:wrap}
+.division-pane{padding:1rem;border-radius:14px;background:var(--card-2)}
+.division-pane h3{margin-bottom:1rem}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.team-card{background:var(--card);padding:.8rem;border-radius:10px;border:1px solid var(--line-soft)}
+.practice-label{font-size:.88rem;color:var(--fg-soft);padding:.4rem .8rem;background:var(--card-2);border-left:3px solid var(--line);border-radius:0 6px 6px 0}
+.player-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.player-card{padding:1.1rem;background:var(--card-2);border:1.5px solid var(--line-soft);border-radius:16px;display:grid;gap:.8rem;align-content:start}
+.player-card h3{font-size:1.35rem}
+.player-card label{font-size:.95rem}
+.player-card output{font-weight:700}
+.player-card input[type=range]{width:100%;min-height:44px;accent-color:var(--gold-text)}
+.shot-dots{display:flex;gap:.35rem;flex-wrap:wrap;min-height:2rem}
+.shot-dot{display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;color:var(--floor-ink);background:var(--floor);font-weight:700}
+.duel-score{display:flex;align-items:center;justify-content:center;gap:2rem;background:var(--panel);color:var(--lamp);border-radius:16px;padding:.9rem}
+.duel-score>span{display:grid;text-align:center}
+.duel-score small{font-size:.9rem}
+.duel-score strong{font:800 3.2rem/1.2 var(--display)}
+.duel-score .versus{font-size:2rem}
+.lab-hint{background:var(--card-2);border-radius:12px;padding:.8rem 1rem}
+.lab-hint summary{cursor:pointer;color:var(--gold-text);font-weight:700;min-height:30px}
+.lab-hint p{margin-top:.5rem}
+.record-team{padding:1rem 0;border-bottom:1px solid var(--line-soft)}
+.record-team p{margin:.5rem 0}
+.record-chips{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.35rem;max-width:31rem}
+.record-chips span{display:grid;place-items:center;aspect-ratio:1;border-radius:6px;font-size:.9rem;font-weight:700}
+.record-chips .win{background:var(--good-bg);color:var(--good);border:1px solid var(--good)}
+.record-chips .loss{background:var(--card-2);color:var(--fg-soft);border:1px solid var(--line)}
+.time-bars{display:flex;gap:.4rem;min-height:100px;align-items:stretch}
+.time-bars>div{flex:var(--minutes);display:flex;flex-direction:column;justify-content:center;align-items:center;background:var(--info-bg);border-radius:10px;color:var(--fg)}
+.time-bars .time-ot{background:var(--try-bg);color:var(--try)}
+.time-bars strong{font:800 1.8rem/1.2 var(--display)}
+.time-bars small{font-size:.8rem}
+.time-total{font-weight:700;text-align:center;padding:1rem;background:var(--card-2);border-radius:12px}
+.matchup{border:2px solid var(--line);border-radius:16px;padding:1rem;margin-top:.7rem}
+.matchup h3{font-size:1.2rem;margin-bottom:1rem}
+.match-options{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.match-options .btn{min-height:64px;white-space:normal;text-align:left;justify-content:flex-start}
+.match-options .team-label strong{font-size:.92rem}
+.path-result{display:flex;gap:1.2rem;align-items:center;background:var(--good-bg);padding:1rem;border-radius:12px;margin:.7rem 0}
+.path-result>b{color:var(--good);white-space:nowrap}
+.series-score{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.series-score>div{display:grid;gap:.8rem;padding:1rem;background:var(--card-2);border-radius:14px}
+.series-score>div>strong{font-size:1.5rem}
+.series-pips{display:flex;gap:.4rem}
+.series-pips span{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;border:1px solid var(--line);color:var(--fg-faint)}
+.series-pips .filled{background:var(--good-bg);color:var(--good);border-color:var(--good)}
+.series-games{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.4rem}
+.game-cell{text-align:center;background:var(--card-2);padding:.6rem .1rem;border-radius:8px;display:grid;justify-items:center;gap:.5rem}
+.game-cell small{font-size:.8rem}.game-cell .team-badge{width:2.4rem;height:2.4rem;font-size:.8rem}
+.pair-teams{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.pair-teams button{text-align:left;min-height:64px;white-space:normal;justify-content:flex-start}
+.pair-teams [aria-pressed=true]{background:var(--info-bg);border-color:var(--fg);color:var(--fg)}
+.fixture-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem}
+.fixture{display:flex;align-items:center;gap:.6rem;padding:.5rem;border-radius:10px;background:var(--card-2)}
+.fixture small{width:1.5rem}.fixture .team-badge{width:2.4rem;height:2.4rem;font-size:.8rem}
+.source-list li{margin:.75rem 0}.source-list a{overflow-wrap:anywhere}
+.format-flow{display:flex;gap:.5rem;flex-wrap:wrap;padding:1rem;background:var(--card-2);border-radius:14px;align-items:center}
+.format-flow span{padding:.35rem .6rem;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+@media(max-width:600px){
+ .division-buttons,.team-grid,.player-pair,.series-score{grid-template-columns:1fr}
+ .star-strip .team-label{min-width:14rem}
+ .match-options{grid-template-columns:1fr}
+ .pair-teams{grid-template-columns:1fr}
+ .series-games{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .season-strip{gap:.65rem 1rem}
+ .season-strip b{font-size:1.4rem}
+ .team-badge{width:2.65rem;height:2.65rem;font-size:.83rem}
+ .path-result{gap:.8rem;padding:.8rem}
+ .time-bars{gap:.25rem}
+ .time-bars strong{font-size:1.4rem}
+}

@@ -1,0 +1,378 @@
+[
+  {
+    "id": "signal",
+    "subject": {
+      "en": "Computing · error correction",
+      "da": "Datalogi · fejlretning",
+      "es": "Informática · corrección de errores"
+    },
+    "title": {
+      "en": "The damaged message",
+      "da": "Den beskadigede besked",
+      "es": "El mensaje estropeado"
+    },
+    "teaser": {
+      "en": "Repair a message you have never seen before.",
+      "da": "Reparer en besked, du aldrig har set før.",
+      "es": "Repara un mensaje que nunca has visto."
+    },
+    "content": {
+      "en": {
+        "hook": "A tiny picture has arrived from a fictional research station. One square changed on the journey. Nobody sent you the original. Can a few extra squares tell you where the damage is?",
+        "question": "How could you find one changed square without remembering the picture?",
+        "materials": "Paper, pencil and 25 small paper squares with a dark side and a light side. Drawing 0s and 1s works too.",
+        "steps": [
+          "Start small: arrange four counters in a row. Add one counter so the number of dark sides is even: 0, 2 or 4. Turn one over. What changed about the count?",
+          "Inspect the message in the lab. Its top-left 4 × 4 squares carry the picture; the extra row and column are checks. Before the damage, every complete row and column contained an even number of 1s.",
+          "Count one row at a time, then one column at a time. Mark any odd counts. Explain your prediction before selecting a square to repair.",
+          "Make your own 4 × 4 picture. Add the rightmost check column, then the bottom check row. Choose the bottom-right square so both its row and its column have even totals. Ask a partner to change exactly one square while you look away. Repair it, then swap jobs."
+        ],
+        "create": "Make a rescue postcard: a tiny picture, its check border, and a spoken or drawn explanation of how another person can repair it. The explanation is your invention's instruction manual.",
+        "stretch": "Turn over the four corner squares of any rectangle inside a correct grid. Do the checks notice? Explain why. Keep the original grid so you can compare.",
+        "hints": [
+          "Count dark squares, not all squares.",
+          "A single flip changes an even count to an odd count in one row and one column.",
+          "Find where the odd row and odd column meet."
+        ],
+        "explanation": "A single changed bit sits at the intersection of the odd row and odd column. Flip it back and all counts become even again. The extra bits add useful redundancy: information that helps protect other information. This guarantee assumes exactly one changed bit. Four flips at a rectangle's corners change each affected count by an even amount, so this check can miss them.",
+        "parentNote": "Offer a row of four counters before the full grid if even/odd is unfamiliar. Accept a demonstration instead of a written explanation. In the paper activity, the bottom-right check agrees for its row and column when the other checks are correct. A mismatch means recheck the setup.",
+        "transfer": "Where would detecting a damaged message matter more than sending the shortest possible message? Give one example and a reason."
+      },
+      "da": {
+        "hook": "Et lille billede er kommet fra en opdigtet forskningsstation. Ét felt blev ændret undervejs. Ingen har sendt dig originalen. Kan nogle ekstra felter afsløre, hvor skaden er?",
+        "question": "Hvordan kan du finde ét ændret felt uden at huske billedet?",
+        "materials": "Papir, blyant og 25 små papirkvadrater med en mørk og en lys side. Du kan også tegne 0'er og 1-taller.",
+        "steps": [
+          "Begynd i det små: Læg fire brikker på en række. Tilføj én brik, så antallet af mørke sider er lige: 0, 2 eller 4. Vend én brik. Hvad skete der med antallet?",
+          "Undersøg beskeden i laboratoriet. De øverste 4 × 4 felter til venstre viser billedet; den ekstra række og kolonne er kontrolfelter. Før skaden havde hver hel række og kolonne et lige antal 1-taller.",
+          "Tæl én række ad gangen og derefter én kolonne ad gangen. Marker de ulige antal. Forklar dit bud, før du vælger et felt at reparere.",
+          "Lav dit eget billede på 4 × 4 felter. Tilføj kontrolkolonnen til højre og derefter kontrolrækken nederst. Vælg feltet nederst til højre, så både dets række og kolonne har lige antal. Lad en makker ændre præcis ét felt, mens du kigger væk. Reparer beskeden, og byt roller."
+        ],
+        "create": "Lav et redningspostkort: et lille billede, dets kontrolkant og en mundtlig eller tegnet forklaring på, hvordan andre kan reparere det. Forklaringen er brugsanvisningen til din opfindelse.",
+        "stretch": "Vend de fire hjørnefelter i et vilkårligt rektangel i et korrekt gitter. Opdager kontrollen det? Forklar hvorfor. Gem det oprindelige gitter, så du kan sammenligne.",
+        "hints": [
+          "Tæl de mørke felter, ikke alle felterne.",
+          "Én vending gør et lige antal ulige i én række og én kolonne.",
+          "Find feltet, hvor rækken og kolonnen med ulige antal mødes."
+        ],
+        "explanation": "Den ene ændrede bit ligger dér, hvor rækken og kolonnen med ulige antal mødes. Vend den tilbage, så bliver alle antal lige igen. De ekstra bit giver nyttig redundans: ekstra information, der beskytter anden information. Det virker med sikkerhed, når præcis én bit er ændret. Fire vendinger i et rektangels hjørner ændrer hvert berørt antal med et lige tal, så kontrollen kan overse dem.",
+        "parentNote": "Begynd med fire brikker på en række, hvis lige og ulige er nyt. En demonstration er lige så velkommen som en skriftlig forklaring. I papirforsøget passer kontrolfeltet nederst til højre til både rækken og kolonnen, når de andre kontrolfelter er korrekte. Ellers skal opstillingen tjekkes igen.",
+        "transfer": "Hvornår er det vigtigere at opdage en beskadiget besked end at sende den kortest mulige besked? Giv et eksempel og en begrundelse."
+      },
+      "es": {
+        "hook": "Ha llegado un pequeño dibujo de una estación de investigación imaginaria. Una casilla cambió durante el viaje. Nadie te ha enviado el original. ¿Pueden unas casillas extra revelar dónde está el daño?",
+        "question": "¿Cómo encontrarías una casilla cambiada sin memorizar el dibujo?",
+        "materials": "Papel, lápiz y 25 cuadraditos de papel con una cara oscura y otra clara. También puedes dibujar ceros y unos.",
+        "steps": [
+          "Empieza con algo pequeño: coloca cuatro fichas en fila. Añade una para que la cantidad de caras oscuras sea par: 0, 2 o 4. Da la vuelta a una ficha. ¿Qué ha cambiado en la cuenta?",
+          "Examina el mensaje del laboratorio. Las 4 × 4 casillas de arriba a la izquierda contienen el dibujo; la fila y la columna adicionales sirven para comprobarlo. Antes del daño, cada fila y cada columna completas tenían un número par de unos.",
+          "Cuenta una fila cada vez y después una columna cada vez. Señala las cuentas impares. Explica tu predicción antes de elegir una casilla para repararla.",
+          "Crea tu propio dibujo de 4 × 4 casillas. Añade la columna de comprobación a la derecha y luego la fila de abajo. Elige la casilla inferior derecha para que tanto su fila como su columna tengan cuentas pares. Pide a otra persona que cambie exactamente una casilla mientras no miras. Repárala e intercambiad los papeles."
+        ],
+        "create": "Crea una postal de rescate: un dibujito, su borde de comprobación y una explicación oral o dibujada que permita a otra persona repararla. Esa explicación será el manual de tu invento.",
+        "stretch": "Da la vuelta a las cuatro casillas de las esquinas de cualquier rectángulo dentro de una cuadrícula correcta. ¿Lo detectan las comprobaciones? Explica por qué. Conserva el original para comparar.",
+        "hints": [
+          "Cuenta las casillas oscuras, no todas las casillas.",
+          "Un solo cambio convierte una cuenta par en impar en una fila y una columna.",
+          "Busca dónde se cruzan la fila y la columna con cuentas impares."
+        ],
+        "explanation": "El único bit cambiado está en el cruce de la fila y la columna con cuentas impares. Al devolverlo a su estado anterior, todas las cuentas vuelven a ser pares. Los bits extra aportan redundancia útil: información que protege otra información. Esta garantía supone que ha cambiado exactamente un bit. Cuatro cambios en las esquinas de un rectángulo alteran cada cuenta afectada en una cantidad par, por lo que esta comprobación puede pasarlos por alto.",
+        "parentNote": "Empieza con cuatro fichas en fila si las ideas de par e impar son nuevas. Una demostración vale tanto como una explicación escrita. En la actividad de papel, la casilla inferior derecha sirve para su fila y su columna cuando las demás comprobaciones son correctas. Si no coincide, revisad la preparación.",
+        "transfer": "¿Cuándo sería más importante detectar un mensaje dañado que enviar el mensaje más corto posible? Da un ejemplo y una razón."
+      }
+    },
+    "sources": [
+      {
+        "title": "CS Unplugged — Parity Magic",
+        "url": "https://www.csunplugged.org/en/at-a-distance/parity-magic/",
+        "note": {
+          "en": "Background on parity checks, read 30 November 2026. This 4 × 4 rescue-postcard mission is our adaptation.",
+          "da": "Baggrund om paritetskontrol, læst 30. november 2026. Missionen med et redningspostkort på 4 × 4 felter er vores bearbejdning.",
+          "es": "Información sobre comprobaciones de paridad, consultada el 30 de noviembre de 2026. La misión de la postal de 4 × 4 es nuestra adaptación."
+        }
+      }
+    ]
+  },
+  {
+    "id": "floor",
+    "subject": {
+      "en": "Maths · proof",
+      "da": "Matematik · beviser",
+      "es": "Matemáticas · demostración"
+    },
+    "title": {
+      "en": "The impossible floor",
+      "da": "Det umulige gulv",
+      "es": "El suelo imposible"
+    },
+    "teaser": {
+      "en": "Stop trying every arrangement. Find a reason.",
+      "da": "Find en begrundelse, der gælder for alle muligheder.",
+      "es": "No pruebes todas las posiciones. Busca una razón."
+    },
+    "content": {
+      "en": {
+        "hook": "The Bureau needs a new tiled floor. There are fourteen square spaces and seven tiles. Every tile covers two neighbouring squares. The numbers fit perfectly. The tiles might not.",
+        "question": "Can seven domino-shaped tiles cover a 4 × 4 floor with two diagonally opposite corners missing?",
+        "materials": "Squared paper, pencil and seven paper rectangles, each exactly two grid squares long and one wide. An adult can help cut them.",
+        "steps": [
+          "Draw a 4 × 4 board. Cross out its top-left and bottom-right squares. Each tile must cover two side-by-side squares; no overlap, gaps, stacking or bending.",
+          "Try a few arrangements on paper. Keep one near-success. Getting stuck is a clue, but it does not prove every possible arrangement fails.",
+          "Colour the board like a checkerboard, or mark alternating squares with circles and crosses. What must every tile cover, wherever it goes? Count the two kinds of remaining square.",
+          "Present your case to a pretend architect: a drawing, three spoken sentences, or a short comic. Then restore the board and remove the two neighbouring squares at the top-left instead. Can you actually show a complete tiling now?"
+        ],
+        "create": "Invent a two-board puzzle for someone else: one board you can tile and one you can prove impossible. Keep a complete tiling or a convincing reason as your answer key. Ask your tester which clue helped.",
+        "stretch": "Investigate an 8 × 8 board with opposite corners missing. Can the same explanation work without trying to arrange 31 tiles? What part of your argument stays unchanged?",
+        "hints": [
+          "Look at what one tile always does to the two colours.",
+          "A horizontal or vertical domino covers one square of each colour.",
+          "The removed opposite corners have the same colour. Compare how many of each colour remain."
+        ],
+        "explanation": "The 4 × 4 board starts with eight squares of each colour. Removing opposite corners leaves six of one colour and eight of the other. Every domino covers one of each, so seven dominoes would require seven of each. That contradiction proves this floor impossible. Removing the two top-left neighbouring squares leaves the rest of the top row as one horizontal pair; each of the other three rows takes two horizontal tiles. Equal colour counts alone are not a complete proof that any arbitrary shape can be tiled.",
+        "parentNote": "If the child has never tiled a board, begin with a full 2 × 4 rectangle. Ask what every domino does, rather than requesting a formal proof. The important distinction is between “I have not found a way” and “this reason rules out every way.”",
+        "transfer": "The damaged-message case also used even and odd counts. When does counting reveal something that looking at the whole picture hides?"
+      },
+      "da": {
+        "hook": "Bureauet skal have nyt flisegulv. Der er fjorten kvadratiske pladser og syv fliser. Hver flise dækker to nabofelter. Tallene passer perfekt. Det gør fliserne måske ikke.",
+        "question": "Kan syv dominofliser dække et gulv på 4 × 4 felter, hvor to diagonalt modsatte hjørner mangler?",
+        "materials": "Ternet papir, blyant og syv papirrektangler, der hver er præcis to felter lange og ét felt brede. En voksen kan hjælpe med at klippe.",
+        "steps": [
+          "Tegn et bræt på 4 × 4 felter. Kryds det øverste venstre og det nederste højre felt ud. Hver flise skal dække to felter med en fælles side. Fliserne må ikke overlappe, efterlade huller, stables eller bøjes.",
+          "Prøv nogle opstillinger på papiret. Gem en, der næsten lykkes. At sidde fast er et spor, men det beviser ikke, at alle muligheder mislykkes.",
+          "Farv brættet som et skakbræt, eller marker skiftevis med cirkler og krydser. Hvad må hver flise altid dække, uanset hvor den ligger? Tæl de to slags felter, der er tilbage.",
+          "Forklar din sag for en tænkt arkitekt med en tegning, tre mundtlige sætninger eller en kort tegneserie. Genskab så hele brættet, og fjern i stedet de to nabofelter øverst til venstre. Kan du nu vise en fuldstændig fliselægning?"
+        ],
+        "create": "Opfind en gåde med to brætter: ét, du kan dække, og ét, du kan bevise er umuligt. Gem en fuldstændig fliselægning eller en overbevisende begrundelse som facit. Spørg den, der prøver gåden, hvilket spor der hjalp.",
+        "stretch": "Undersøg et bræt på 8 × 8 felter, hvor modsatte hjørner mangler. Kan samme forklaring bruges uden at prøve at lægge 31 fliser? Hvilken del af argumentet er uændret?",
+        "hints": [
+          "Se på, hvad én flise altid gør ved de to farver.",
+          "En vandret eller lodret dominoflise dækker ét felt af hver farve.",
+          "De fjernede modsatte hjørner har samme farve. Sammenlign, hvor mange felter af hver farve der er tilbage."
+        ],
+        "explanation": "Brættet på 4 × 4 begynder med otte felter af hver farve. Når modsatte hjørner fjernes, er der seks af den ene farve og otte af den anden. Hver dominoflise dækker ét felt af hver farve, så syv fliser kræver syv af hver. Denne modstrid beviser, at gulvet er umuligt. Fjerner man de to nabofelter øverst til venstre, kan resten af øverste række dækkes af én vandret flise; de tre andre rækker får to vandrette fliser hver. Lige mange felter af hver farve er ikke i sig selv et fuldstændigt bevis for, at enhver tænkelig figur kan dækkes.",
+        "parentNote": "Begynd med et helt rektangel på 2 × 4 felter, hvis barnet ikke har prøvet flisegåder før. Spørg, hvad hver dominoflise gør, frem for at kræve et formelt bevis. Forskellen mellem “jeg har ikke fundet en måde” og “denne begrundelse udelukker alle måder” er det centrale.",
+        "transfer": "I sagen om den beskadigede besked brugte vi også lige og ulige antal. Hvornår afslører optælling noget, som er svært at se i hele billedet?"
+      },
+      "es": {
+        "hook": "La Agencia necesita un suelo nuevo. Hay catorce espacios cuadrados y siete baldosas. Cada baldosa cubre dos casillas vecinas. Los números encajan perfectamente. Quizá las baldosas no.",
+        "question": "¿Pueden siete baldosas de dominó cubrir un suelo de 4 × 4 al que le faltan dos esquinas diagonalmente opuestas?",
+        "materials": "Papel cuadriculado, lápiz y siete rectángulos de papel de exactamente dos casillas de largo y una de ancho. Una persona adulta puede ayudar a recortarlos.",
+        "steps": [
+          "Dibuja un tablero de 4 × 4. Tacha las casillas superior izquierda e inferior derecha. Cada baldosa debe cubrir dos casillas que compartan un lado; no se puede superponer, dejar huecos, apilar ni doblar.",
+          "Prueba algunas posiciones sobre el papel. Conserva un intento que casi funcione. Atascarse es una pista, pero no demuestra que fallen todas las posibilidades.",
+          "Colorea el tablero como uno de ajedrez, o alterna círculos y cruces. ¿Qué tiene que cubrir cada baldosa, esté donde esté? Cuenta los dos tipos de casillas que quedan.",
+          "Presenta tu argumento a un arquitecto imaginario: mediante un dibujo, tres frases habladas o un cómic breve. Después recupera el tablero completo y quita las dos casillas vecinas de arriba a la izquierda. ¿Puedes mostrar ahora cómo cubrirlo entero?"
+        ],
+        "create": "Inventa un reto con dos tableros: uno que puedas cubrir y otro que puedas demostrar que es imposible. Guarda una solución completa o una razón convincente como respuesta. Pregunta a quien lo pruebe qué pista le ayudó.",
+        "stretch": "Investiga un tablero de 8 × 8 sin dos esquinas opuestas. ¿Sirve la misma explicación sin intentar colocar 31 baldosas? ¿Qué parte del argumento no cambia?",
+        "hints": [
+          "Fíjate en lo que siempre hace una baldosa con los dos colores.",
+          "Un dominó horizontal o vertical cubre una casilla de cada color.",
+          "Las esquinas opuestas que quitaste son del mismo color. Compara cuántas casillas de cada color quedan."
+        ],
+        "explanation": "El tablero de 4 × 4 empieza con ocho casillas de cada color. Al quitar esquinas opuestas quedan seis de un color y ocho del otro. Cada dominó cubre una de cada color, por lo que siete dominós necesitarían siete de cada. Esta contradicción demuestra que el suelo es imposible. Al quitar las dos casillas vecinas de arriba a la izquierda, el resto de esa fila se cubre con una baldosa horizontal; las otras tres filas necesitan dos baldosas horizontales cada una. Tener la misma cantidad de ambos colores no demuestra por sí solo que cualquier figura pueda cubrirse.",
+        "parentNote": "Si es la primera vez que coloca baldosas, empieza con un rectángulo completo de 2 × 4. Pregunta qué hace siempre un dominó, sin exigir una demostración formal. Lo importante es distinguir entre “no he encontrado una manera” y “esta razón descarta todas las maneras”.",
+        "transfer": "El caso del mensaje estropeado también usaba cuentas pares e impares. ¿Cuándo revela contar algo que no se aprecia al mirar el dibujo entero?"
+      }
+    },
+    "sources": [
+      {
+        "title": "Jeremy Avigad, Carnegie Mellon — A formalization of the mutilated chessboard problem",
+        "url": "https://www.andrew.cmu.edu/user/avigad/Papers/mutilated.pdf",
+        "note": {
+          "en": "Mathematical background for adults, read 30 November 2026. Our smaller board uses the same colouring argument; this paper is not assigned reading for children.",
+          "da": "Matematisk baggrund for voksne, læst 30. november 2026. Vores mindre bræt bruger samme farveargument; artiklen er ikke læsestof til børnene.",
+          "es": "Fundamento matemático para adultos, consultado el 30 de noviembre de 2026. El tablero pequeño usa el mismo argumento de colores; no es una lectura asignada a los niños."
+        }
+      }
+    ]
+  },
+  {
+    "id": "game",
+    "subject": {
+      "en": "Maths · probability · design",
+      "da": "Matematik · sandsynlighed · spildesign",
+      "es": "Matemáticas · probabilidad · diseño"
+    },
+    "title": {
+      "en": "The game that cheats",
+      "da": "Spillet, der snyder",
+      "es": "El juego tramposo"
+    },
+    "teaser": {
+      "en": "Become the designer. Give both sides a fair chance.",
+      "da": "Bliv spildesigner, og giv begge sider samme chance.",
+      "es": "Diseña las reglas. Da la misma oportunidad a ambos lados."
+    },
+    "content": {
+      "en": {
+        "hook": "A game inventor offers two teams a deal. Roll two ordinary dice and add them. Team A wins on 2–6. Team B wins on 7–12. The inventor calls it fair. Your job is to audit the rules, then improve them.",
+        "question": "Is choosing a similar number of totals enough to make a game fair?",
+        "materials": "Two six-sided dice, preferably different colours; paper and pencil. The on-screen outcome table can replace the dice.",
+        "steps": [
+          "Choose which team you would rather join and give a reason. If you have dice, play twelve rounds and tally the results. Treat this as a small experiment, not a verdict.",
+          "Build a 6 × 6 table: the first die labels the rows, the second labels the columns. Put their sum in each square. A first-die 1 with second-die 2 is a different outcome from first-die 2 with second-die 1.",
+          "In the lab, reveal all 36 outcomes. Compare the number of outcomes belonging to each team, rather than counting only the different totals.",
+          "Rewrite the rules by assigning totals to Team A or Team B. Every total from 2 to 12 must belong to exactly one team. Find a division giving each team 18 outcomes. Explain why it is fair before trying it."
+        ],
+        "create": "Publish a tiny game box: a name, your rules, one turn illustrated, and an honest fairness claim. Let someone else test whether the rules are clear. You are allowed to revise the box.",
+        "stretch": "Can you design two different fair divisions? Can a fair game still finish 9–3 after twelve rounds? Explain the difference between an equal chance and a guaranteed tie.",
+        "hints": [
+          "How many ways make 2? How many make 7?",
+          "For a total of 7, list 1+6, 2+5 and keep going. Do not lose the reversed pairs.",
+          "Try giving one team odd totals and the other even totals. Count the outcomes to check."
+        ],
+        "explanation": "With fair, independent dice, the 36 ordered pairs are equally likely. Totals 2–6 have 1+2+3+4+5 = 15 outcomes; totals 7–12 have 6+5+4+3+2+1 = 21. Team B has the advantage. Odd versus even totals gives 18 outcomes each. A fair chance does not promise equal wins in a short game; twelve real throws can differ a lot from the exact proportions.",
+        "parentNote": "Start by finding the ways to make 4 if a full table feels large. Children can move counters onto outcome squares instead of calculating fractions. A fair rule means equal winning probability here; it does not settle every question about fairness in real life.",
+        "transfer": "When would you trust a complete list of possibilities more than a handful of trial runs? When would a real experiment still be necessary?"
+      },
+      "da": {
+        "hook": "En spilopfinder tilbyder to hold en aftale. Kast to almindelige terninger, og læg øjnene sammen. Hold A vinder på 2–6. Hold B vinder på 7–12. Opfinderen siger, at spillet er fair. Du skal undersøge reglerne og forbedre dem.",
+        "question": "Er næsten lige mange mulige summer nok til at gøre et spil fair?",
+        "materials": "To sekssidede terninger, gerne i forskellige farver, samt papir og blyant. Tabellen på skærmen kan bruges i stedet for terningerne.",
+        "steps": [
+          "Vælg det hold, du helst vil være på, og forklar hvorfor. Har du terninger, så spil tolv runder, og før regnskab. Det er et lille forsøg, ikke en endelig dom.",
+          "Lav en tabel på 6 × 6: Den første terning giver rækken, den anden kolonnen. Skriv summen i hvert felt. En etter på første terning og en toer på anden er et andet udfald end en toer på første og en etter på anden.",
+          "Vis alle 36 udfald i laboratoriet. Sammenlign antallet af udfald for hvert hold i stedet for kun at tælle de forskellige summer.",
+          "Lav nye regler ved at give hver sum til hold A eller hold B. Hver sum fra 2 til 12 skal tilhøre præcis ét hold. Find en fordeling med 18 udfald til hvert hold. Forklar, hvorfor den er fair, før I prøver den."
+        ],
+        "create": "Lav en lille spilæske: et navn, dine regler, en tegning af én tur og en ærlig forklaring på, om spillet er fair. Lad en anden afprøve, om reglerne er tydelige. Du må gerne forbedre æsken bagefter.",
+        "stretch": "Kan du finde to forskellige fair fordelinger? Kan et fair spil stadig ende 9–3 efter tolv runder? Forklar forskellen mellem samme chance og en garanti for uafgjort.",
+        "hints": [
+          "Hvor mange måder giver summen 2? Hvor mange giver 7?",
+          "For summen 7 kan du begynde med 1+6 og 2+5 og fortsætte. Husk også de omvendte par.",
+          "Prøv at give det ene hold ulige summer og det andet lige summer. Tæl udfaldene for at tjekke."
+        ],
+        "explanation": "Med fair, uafhængige terninger er de 36 ordnede par lige sandsynlige. Summerne 2–6 har 1+2+3+4+5 = 15 udfald; summerne 7–12 har 6+5+4+3+2+1 = 21. Hold B har fordelen. Ulige mod lige summer giver 18 udfald til hver. Samme chance garanterer ikke lige mange sejre i et kort spil; tolv virkelige kast kan afvige meget fra den præcise fordeling.",
+        "parentNote": "Begynd med at finde alle måder at få summen 4, hvis hele tabellen virker stor. Børnene kan lægge brikker på tabellens felter i stedet for at regne med brøker. En fair regel betyder her samme sandsynlighed for at vinde; det afgør ikke alle spørgsmål om retfærdighed i virkeligheden.",
+        "transfer": "Hvornår ville du stole mere på en fuldstændig liste over muligheder end på nogle få forsøg? Hvornår ville et rigtigt forsøg stadig være nødvendigt?"
+      },
+      "es": {
+        "hook": "Un inventor de juegos propone un trato a dos equipos. Lanzad dos dados normales y sumad los puntos. El equipo A gana con 2–6. El equipo B, con 7–12. El inventor dice que es justo. Tu trabajo es revisar las reglas y mejorarlas.",
+        "question": "¿Basta con elegir una cantidad parecida de sumas para que un juego sea justo?",
+        "materials": "Dos dados de seis caras, mejor de colores distintos; papel y lápiz. La tabla de la pantalla puede sustituir a los dados.",
+        "steps": [
+          "Elige en qué equipo preferirías jugar y explica por qué. Si tienes dados, juega doce rondas y anota los resultados. Es un pequeño experimento, no un veredicto.",
+          "Construye una tabla de 6 × 6: el primer dado indica las filas y el segundo, las columnas. Escribe su suma en cada casilla. Un 1 en el primer dado y un 2 en el segundo es un resultado distinto de un 2 en el primero y un 1 en el segundo.",
+          "Muestra los 36 resultados en el laboratorio. Compara cuántos pertenecen a cada equipo, en vez de contar solo las sumas diferentes.",
+          "Cambia las reglas asignando sumas al equipo A o al equipo B. Cada suma de 2 a 12 debe pertenecer a un solo equipo. Busca un reparto que dé 18 resultados a cada uno. Explica por qué es justo antes de probarlo."
+        ],
+        "create": "Crea la caja de un juego pequeño: un nombre, tus reglas, un turno ilustrado y una explicación honesta de si es justo. Deja que otra persona compruebe si las reglas se entienden. Puedes revisar la caja después.",
+        "stretch": "¿Puedes diseñar dos repartos justos diferentes? ¿Puede un juego justo acabar 9–3 tras doce rondas? Explica la diferencia entre tener la misma oportunidad y un empate garantizado.",
+        "hints": [
+          "¿De cuántas formas sale 2? ¿Y 7?",
+          "Para sumar 7, empieza con 1+6, 2+5 y sigue. No pierdas las parejas en orden inverso.",
+          "Prueba a dar las sumas impares a un equipo y las pares al otro. Cuenta los resultados para comprobarlo."
+        ],
+        "explanation": "Con dados justos e independientes, las 36 parejas ordenadas tienen la misma probabilidad. Las sumas 2–6 tienen 1+2+3+4+5 = 15 resultados; las sumas 7–12 tienen 6+5+4+3+2+1 = 21. El equipo B tiene ventaja. Impares contra pares da 18 resultados a cada uno. La misma oportunidad no garantiza el mismo número de victorias en un juego corto; doce lanzamientos reales pueden alejarse mucho de las proporciones exactas.",
+        "parentNote": "Empieza buscando las maneras de sumar 4 si la tabla completa parece demasiado grande. Se pueden colocar fichas sobre las casillas en vez de calcular fracciones. Aquí una regla justa significa la misma probabilidad de ganar; no resuelve todas las cuestiones de justicia de la vida real.",
+        "transfer": "¿Cuándo confiarías más en una lista completa de posibilidades que en unos pocos ensayos? ¿Cuándo seguiría siendo necesario un experimento real?"
+      }
+    },
+    "sources": [
+      {
+        "title": "NRICH, University of Cambridge — Strange Dice",
+        "url": "https://nrich.maths.org/problems/strange-dice",
+        "note": {
+          "en": "Background on listing ordered dice outcomes, read 30 November 2026. Our game uses ordinary dice and original rules, not NRICH's unusual dice.",
+          "da": "Baggrund om at opstille ordnede terningeudfald, læst 30. november 2026. Vores spil bruger almindelige terninger og egne regler, ikke NRICHs særlige terninger.",
+          "es": "Información sobre tablas de resultados ordenados, consultada el 30 de noviembre de 2026. Nuestro juego usa dados normales y reglas propias, no los dados especiales de NRICH."
+        }
+      }
+    ]
+  },
+  {
+    "id": "robot",
+    "subject": {
+      "en": "Computing · data · critical thinking",
+      "da": "Datalogi · data · kritisk tænkning",
+      "es": "Informática · datos · pensamiento crítico"
+    },
+    "title": {
+      "en": "The robot's wrong rule",
+      "da": "Robottens forkerte regel",
+      "es": "La regla equivocada del robot"
+    },
+    "teaser": {
+      "en": "Find the example that changes a machine's mind.",
+      "da": "Find eksemplet, der får maskinen til at skifte regel.",
+      "es": "Busca el ejemplo que haga cambiar de idea a una máquina."
+    },
+    "content": {
+      "en": {
+        "hook": "A fictional robot labels little alien drawings “Welcome” or “Not welcome”. So far, every blue, dotted alien has been welcomed and every orange, plain alien has not. The robot boasts: “I got every example right!” But what did it actually learn?",
+        "question": "Can two different rules fit every example and still disagree about the next one?",
+        "materials": "Paper, pencil and two colouring pencils. Draw shapes with or without dots. Write colour names too, so colour vision is not needed.",
+        "steps": [
+          "Inspect the training cards: blue with dots is labelled Welcome; orange without dots is labelled Not welcome. Suggest at least two rules that fit. You can point or draw instead of naming a technical rule.",
+          "Before revealing new labels, compare “welcome blue” with “welcome dotted”. Predict what each rule will say about a blue plain alien and an orange dotted alien.",
+          "Reveal the test labels. Which rule agrees with them? Which new card helps you distinguish the rules? Why would another blue dotted example not settle the disagreement?",
+          "Make a better set of teaching cards containing all four colour-and-dot combinations. Give it to a partner who has not heard your rule. Ask them to predict a new drawing, explain their rule, and identify any uncertainty. Swap jobs."
+        ],
+        "create": "Record a one-minute robot repair report, or make a four-panel comic: the old examples, two possible rules, the revealing test, and the better examples. Include one thing the test still cannot tell you.",
+        "stretch": "Invent a third rule that agrees with all the cards already shown but could fail on a new feature, such as stripes. What example would help distinguish it? More examples are useful when they answer a real question.",
+        "hints": [
+          "Look separately at colour and dots.",
+          "On the original cards, blue and dotted always occur together. The evidence cannot yet tell you which feature matters.",
+          "Choose a card on which the two rules predict different labels."
+        ],
+        "explanation": "Both simple rules fit the original examples perfectly. The test cards separate the features: blue without dots and orange with dots. Under this world's dot-based labels, both expose mistakes in the colour rule. This is a toy rule classifier, not a neural network. It illustrates why success on familiar examples need not mean success on new ones. Even a rule that passes these tests is only supported within the cases tested, not proved correct for every imaginable situation.",
+        "parentNote": "Keep the true dot rule hidden until predictions are made. The goal is to question evidence, not to guess the adult's preferred answer. These arbitrary labels belong to a fictional sorting game; appearance is not a fair basis for deciding which people deserve welcome.",
+        "transfer": "Connect this to the game audit: what would a convincing test look like, and what would merely repeat what you already know?"
+      },
+      "da": {
+        "hook": "En opdigtet robot mærker små rumvæsentegninger med “Velkommen” eller “Ikke velkommen”. Indtil nu er alle blå rumvæsner med prikker blevet budt velkommen, og alle orange uden prikker er blevet afvist. Robotten praler: “Jeg svarede rigtigt på alle eksempler!” Men hvad lærte den egentlig?",
+        "question": "Kan to forskellige regler passe til alle eksempler og alligevel være uenige om det næste?",
+        "materials": "Papir, blyant og to farveblyanter. Tegn figurer med eller uden prikker. Skriv også farvernes navne, så opgaven ikke kræver, at man kan skelne farverne.",
+        "steps": [
+          "Undersøg træningskortene: Blå med prikker har mærket Velkommen; orange uden prikker har mærket Ikke velkommen. Foreslå mindst to regler, der passer. Du må gerne pege eller tegne i stedet for at bruge fagord.",
+          "Sammenlign “byd blå velkommen” med “byd dem med prikker velkommen”, før de nye mærker afsløres. Hvad vil hver regel sige om et blåt rumvæsen uden prikker og et orange med prikker?",
+          "Afslør testkortenes mærker. Hvilken regel passer med dem? Hvilket nyt kort hjælper dig med at skelne reglerne? Hvorfor ville endnu et blåt rumvæsen med prikker ikke afgøre uenigheden?",
+          "Lav et bedre sæt undervisningskort med alle fire kombinationer af farve og prikker. Giv det til en makker, der ikke har hørt din regel. Bed makkeren forudsige en ny tegning, forklare sin regel og sige, hvad der stadig er usikkert. Byt roller."
+        ],
+        "create": "Lav en mundtlig reparationsrapport på ét minut eller en tegneserie med fire billeder: de gamle eksempler, to mulige regler, den afslørende test og de bedre eksempler. Tag én ting med, som testen stadig ikke fortæller dig.",
+        "stretch": "Opfind en tredje regel, der passer til alle de viste kort, men kan fejle ved et nyt kendetegn, for eksempel striber. Hvilket eksempel kan skelne reglerne fra hinanden? Flere eksempler hjælper, når de besvarer et rigtigt spørgsmål.",
+        "hints": [
+          "Se på farven og prikkerne hver for sig.",
+          "På de oprindelige kort følges blå og prikker altid ad. Derfor kan eksemplerne endnu ikke vise, hvilket kendetegn der betyder noget.",
+          "Vælg et kort, som de to regler vil give forskellige mærker."
+        ],
+        "explanation": "Begge enkle regler passer perfekt til de oprindelige eksempler. Testkortene skiller kendetegnene ad: blå uden prikker og orange med prikker. Når denne verdens mærker følger prikkerne, afslører begge kort fejl i farvereglen. Dette er en enkel regelbaseret model, ikke et neuralt netværk. Den viser, hvorfor rigtige svar på kendte eksempler ikke nødvendigvis giver rigtige svar på nye. Selv en regel, der klarer disse test, er kun støttet af de undersøgte tilfælde, ikke bevist for alle tænkelige situationer.",
+        "parentNote": "Hold den egentlige prikregel skjult, indtil børnene har gættet og begrundet. Målet er at undersøge grundlaget, ikke at gætte den voksnes ønskede svar. De vilkårlige mærker hører til en opdigtet sorteringsleg; udseende er ikke et fair grundlag for at afgøre, hvilke mennesker der fortjener at blive budt velkommen.",
+        "transfer": "Tænk tilbage på undersøgelsen af spillet: Hvordan ser en overbevisende test ud, og hvad gentager bare det, du allerede ved?"
+      },
+      "es": {
+        "hook": "Un robot imaginario etiqueta dibujos de extraterrestres con “Bienvenido” o “No bienvenido”. Hasta ahora, todos los azules con puntos han sido bienvenidos y todos los naranjas sin puntos, no. El robot presume: “¡Acerté todos los ejemplos!”. Pero ¿qué aprendió en realidad?",
+        "question": "¿Pueden dos reglas distintas encajar con todos los ejemplos y aun así discrepar sobre el siguiente?",
+        "materials": "Papel, lápiz y dos lápices de colores. Dibuja figuras con o sin puntos. Escribe también los nombres de los colores para que no sea necesario distinguirlos a simple vista.",
+        "steps": [
+          "Examina las tarjetas de entrenamiento: azul con puntos lleva la etiqueta Bienvenido; naranja sin puntos lleva No bienvenido. Propón al menos dos reglas que encajen. Puedes señalar o dibujar sin usar palabras técnicas.",
+          "Antes de revelar etiquetas nuevas, compara “aceptar azules” con “aceptar los que tienen puntos”. Predice qué dirá cada regla de un extraterrestre azul sin puntos y de uno naranja con puntos.",
+          "Revela las etiquetas de prueba. ¿Qué regla coincide con ellas? ¿Qué tarjeta nueva permite distinguir las reglas? ¿Por qué otro ejemplo azul con puntos no resolvería la duda?",
+          "Crea un conjunto mejor de tarjetas que incluya las cuatro combinaciones de color y puntos. Entrégalo a alguien que no haya oído tu regla. Pídele que prediga la etiqueta de un dibujo nuevo, explique su regla y diga qué dudas quedan. Intercambiad los papeles."
+        ],
+        "create": "Haz un informe oral de reparación de un minuto o un cómic de cuatro viñetas: los ejemplos iniciales, dos reglas posibles, la prueba reveladora y los ejemplos mejorados. Incluye algo que la prueba todavía no permita saber.",
+        "stretch": "Inventa una tercera regla que coincida con todas las tarjetas mostradas, pero pueda fallar ante una característica nueva, como las rayas. ¿Qué ejemplo ayudaría a distinguirla? Más ejemplos sirven cuando responden a una pregunta real.",
+        "hints": [
+          "Observa por separado el color y los puntos.",
+          "En las tarjetas iniciales, azul y con puntos siempre aparecen juntos. Los datos todavía no permiten saber qué característica importa.",
+          "Elige una tarjeta para la que las dos reglas predigan etiquetas distintas."
+        ],
+        "explanation": "Las dos reglas sencillas encajan perfectamente con los ejemplos iniciales. Las tarjetas de prueba separan las características: azul sin puntos y naranja con puntos. Con las etiquetas basadas en puntos de este mundo, ambas revelan errores en la regla del color. Este es un clasificador de reglas muy sencillo, no una red neuronal. Ilustra por qué acertar con ejemplos conocidos no garantiza acertar con nuevos. Incluso una regla que supera estas pruebas solo está respaldada en los casos examinados; no queda demostrada para cualquier situación imaginable.",
+        "parentNote": "Mantén oculta la regla verdadera de los puntos hasta que hayan hecho predicciones. La meta es examinar las pruebas, no adivinar la respuesta que prefiere la persona adulta. Estas etiquetas arbitrarias pertenecen a un juego de clasificación imaginario; el aspecto no es una base justa para decidir qué personas merecen ser bienvenidas.",
+        "transfer": "Conecta este caso con la revisión del juego: ¿cómo sería una prueba convincente y qué se limitaría a repetir lo que ya sabes?"
+      }
+    },
+    "sources": [
+      {
+        "title": "Google for Developers — Overfitting",
+        "url": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+        "note": {
+          "en": "Adult background on performance with familiar versus unseen data, read 30 November 2026. The alien cards and two-rule demonstration are our simplified model; this is not Google's course or a working AI system.",
+          "da": "Baggrund for voksne om resultater på kendte og nye data, læst 30. november 2026. Rumvæsenkortene og demonstrationen med to regler er vores forenklede model, ikke Googles kursus eller et fungerende AI-system.",
+          "es": "Información para adultos sobre resultados con datos conocidos y nuevos, consultada el 30 de noviembre de 2026. Las tarjetas y la demostración de dos reglas son un modelo simplificado propio; no es el curso de Google ni un sistema de IA real."
+        }
+      }
+    ]
+  }
+]

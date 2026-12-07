@@ -1,0 +1,31 @@
+{
+  "tool": "Built-in image_gen",
+  "generated": "2026-11-24",
+  "prompts": [
+    {
+      "key": "01-danger",
+      "prompt": "Use case: illustration-story. Create one beautiful landscape illustration, approximately 3:2, for a Danish children's illustrated nonfiction adventure about Apollo 13, ages 9–11. Scene: the damaged Apollo command/service module still correctly docked nose-to-nose with the gold-foil lunar module in deep space after the oxygen-tank accident, pale vapor and a few small particles venting from a damaged panel on the cylindrical service module, a small distant blue Earth behind. The joined Apollo spacecraft is the clear main subject, believable 1970 hardware and proportions, lunar module four angular landing legs, white conical command module, metallic cylinder service module and single large engine bell. No flames in vacuum. Style: premium hand-painted adventure picture book, gouache and fine colored-pencil textures on paper, cinematic composition, rich midnight navy and indigo, ivory spacecraft, muted gold and restrained warm coral, delicate luminous stars. Serious yet inviting, thrilling but not frightening. No words, letters, captions, borders, panel divisions, logos or watermarks. Single full-bleed scene, no text. Not a photograph, not glossy 3D, not cartoon faces.",
+      "originalPath": "illustrations/01-danger.png"
+    },
+    {
+      "key": "02-filter",
+      "prompt": "Use case: illustration-story. Create one landscape 3:2 illustration for a premium Danish children's adventure picture book about the real Apollo 13 mission. Three adult male astronauts, short dark hair, clean shaven, approximately 35–42, inside the extremely cramped 1970 lunar module cabin. Wearing simple pale cream flight coveralls with no helmets, they carefully work together on an improvised air-cleaning adapter: a square gray filter canister wrapped with a clear plastic bag and gray tape, connected to a flexible corrugated hose. Focus on clear believable hands and their concentrated cooperative faces. One holds the canister, another guides a strip of tape, the third listens to a headset beside old switches and instrument panels. No open spacecraft hatch, no spacesuit helmets, no modern screens. Tiny Earth visible through a small angular window, dim amber task light, cool shadow. Style: hand-painted gouache with fine colored-pencil texture on paper, cinematic historical children's book, midnight navy/indigo, warm cream, muted gold and restrained coral highlights, detailed but readable, realistic people. No text, letters, labels, borders or watermarks. Single scene.",
+      "originalPath": "illustrations/02-filter.png"
+    },
+    {
+      "key": "03-moon",
+      "prompt": "Use case: illustration-story. One landscape 3:2 hand-painted illustration for a Danish children's picture-book adventure about Apollo 13's journey home. View from deep space: a historically recognizable Apollo spacecraft, lunar module docked nose-to-nose to the conical command module and cylindrical service module, passes the gray cratered Moon. Large dramatic curved lunar limb occupies the lower right foreground, small joined spacecraft at center left, distant blue-and-white Earth shines in dark space above and beyond. Earth is small, not enormous. Spacecraft still joined together, no astronauts outdoors. A still, quiet, cold moment of hope on the long return voyage. Premium gouache and fine colored-pencil textures on paper, rich indigo and midnight navy, lunar grays, tiny muted gold foil accents, subtle stars, beautiful cinematic scale, realistic historical science illustration with warmth of a children's book. No route arrows, diagrams, text, lettering, labels, borders, watermarks or fantasy planets. Single full-bleed scene.",
+      "originalPath": "illustrations/03-moon.png"
+    },
+    {
+      "key": "04-return",
+      "prompt": "Use case: illustration-story. One landscape 3:2 illustration for a premium Danish children's adventure picture book about Apollo 13. The small conical Apollo command capsule alone reenters Earth's upper atmosphere, its wide rounded heat-shield base leading the direction of travel and cone apex trailing, a brilliant warm orange plasma shock glow around the broad heat shield and a luminous wake trailing toward and beyond the cone tip. The attached service module and lunar module are gone; show only the single blunt cone capsule with no wings, no engine and no parachutes yet. Curved blue edge of Earth with white clouds below, deep blue-black sky above. Tense, magnificent but age-appropriate, no destruction of capsule. Hand-painted gouache and fine colored-pencil texture on paper, cinematic light, navy, ivory, muted gold and warm coral, historically believable proportions. Not a photograph or 3D render. No text, letters, labels, borders, panels or watermark. Single scene.",
+      "originalPath": "illustrations/04-return.png"
+    },
+    {
+      "key": "05-home",
+      "prompt": "Use case: illustration-story. One landscape 3:2 illustration for a Danish children's historical adventure picture book about Apollo 13. Safe return on 17 April 1970: a small scorched conical Apollo command capsule floats upright in a sunlit blue Pacific Ocean, wide base in the water, apex up. Three adult male astronauts in pale cream flight coveralls sit safely in an orange inflatable recovery raft beside the capsule with one dark-suited Navy rescue swimmer helping them. A period US Navy recovery helicopter approaches high in the background and an aircraft carrier is tiny on the far horizon. Relief, friendship, open air and soft warm sun after danger. Faces small but warm and believable, adults not children. Premium hand-painted gouache and fine colored-pencil texture on paper, rich ocean blue/teal, warm cream, restrained coral-orange raft, subtle gold light, cinematic composition with strong clear silhouette. No modern equipment, fantasy elements, text, labels, logos, borders or watermarks. Single full-bleed scene, approximately 3:2.",
+      "originalPath": "illustrations/05-home.png"
+    }
+  ]
+}

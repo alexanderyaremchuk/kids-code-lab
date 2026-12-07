@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Five playful learning labs. Move, build, test and discover. English, Danish and Spanish."><title>Wonder Workshop</title><style>/* CSS */</style></head>
+<body>
+<a href="#main" class="skip">Skip to the lab</a>
+<header><div class="brand"><span class="brand-icon" aria-hidden="true">✳</span><div><b id="brand"></b><span id="tagline"></span></div></div><label class="lang"><span id="language-label" class="sr-only">Language</span><select id="language"><option value="en">English</option><option value="da">Dansk</option><option value="es">Español</option></select></label></header>
+<main id="main"><nav id="labs" aria-label="Labs"></nav><section class="workshop"><div class="challenge-heading"><div><p id="topic"></p><h1 id="title"></h1></div><div id="levels" role="group"></div></div><p id="goal"></p><div id="play"></div><div class="finish" id="finish" hidden><span id="success"></span><button id="next" type="button" class="primary"></button></div><div class="tools"><button type="button" id="reset"></button><button type="button" id="hint" aria-expanded="false" aria-controls="hint-text"></button><p id="hint-text" hidden></p></div><div class="discovery"><details id="why"><summary></summary><p></p></details><details id="real"><summary></summary><p></p></details></div></section><details class="parents"><summary id="parent-label"></summary><div id="parent-content"></div></details></main>
+<script>const LABS={}; const T=(a,lang)=>a[['en','da','es'].indexOf(lang)]; const E=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));</script>
+<script>/* MODULES */</script><script>/* SHELL */</script>
+</body></html>
