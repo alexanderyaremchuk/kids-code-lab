@@ -2,7 +2,9 @@
 
 A standalone companion to [Seven Smart Plays](../seven-smart-plays.html), created on 7 December 2026 at the parent's request for an NBA-themed resource with real teams and players.
 
-Open [seven-nba-quests.html](../seven-nba-quests.html) in a browser. The file contains the application, drawings, and fonts, and its activities work offline. English, Danish, Spanish, separate local player notebooks, answer reveals, hints, language switching, and notebook import/export carry over from the original.
+Open [seven-nba-quests.html](../seven-nba-quests.html) in a browser. The file contains the application, player illustrations, drawings, and fonts, and its activities work offline. English, Danish, Spanish, separate local player notebooks, answer reveals, hints, language switching, and notebook import/export carry over from the original.
+
+Four original AI-generated player illustrations introduce Curry, Jokić, Gilgeous-Alexander, and Brunson. Their cards link to related quests; smaller portraits mark the learning path and accompany the scoring model. The responsive cards work in light and dark themes. See the [artwork and prompt record](src/images/README.md) for the originals, optimized assets, and exact generation prompts. The complete standalone page, including its embedded images and fonts, is about 793 KiB.
 
 ## Content
 
@@ -46,18 +48,19 @@ Edit `src/`, then build:
 node learning-artifacts/seven-nba-quests/build.cjs
 ```
 
-The build checks JavaScript syntax, embeds the three existing WOFF2 font files, and writes identical standalone documents to `../seven-nba-quests.html` and `dev/index.html`. There is no package installation or server requirement for using the file.
+The build checks JavaScript syntax, embeds the three existing WOFF2 font files and four WebP illustrations, and writes identical standalone documents to `../seven-nba-quests.html` and `dev/index.html`. Each image is embedded once and reused throughout the page. There is no package installation or server requirement for using the file.
 
 - `00-core.js`, `10-runner.js`: shared original engine, with separate quest IDs and storage key `seven-nba-quests-v1`.
+- `19-player-art.js`: illustrated player gallery, portraits, and quest thumbnails.
 - `20-art.js`, `21-nba-labs.js`: icons, the historical team directory, and all seven labs.
 - `31-q-league.js` through `37-q-cup.js`: content and translations.
 - `80-own.js`: original optional practice experiment.
 - `85-simple.js`, `90-views.js`: modelling notes, sources, home, notebook and adult guidance.
-- `40-nba.css`: NBA companion styling and responsive labs.
+- `40-nba.css`, `45-player-art.css`: NBA companion styling, responsive labs, and illustrated cards.
 
 Local notebook data stays in the browser. The new storage key separates it from Seven Smart Plays. Moving between a file URL and an HTTP preview changes the browser storage location; use notebook codes to transfer a profile. No data is sent anywhere by the activities. Source links contact NBA sites only when opened.
 
-Font files were copied unchanged from Seven Smart Plays. The original build retains their copyright and SIL Open Font License notices. Letters outside the embedded Latin subset use system fallbacks, including some accented player names.
+Font files were copied unchanged from Seven Smart Plays. The build embeds their full copyright and SIL Open Font License notices from `src/fonts/`. Letters outside the embedded Latin subset use system fallbacks, including some accented player names.
 
 ## Verification
 
@@ -68,3 +71,5 @@ PLAYWRIGHT_MODULE=/absolute/path/to/playwright node learning-artifacts/tests/sev
 Browser verification uses isolated Chromium contexts. The test file documents the covered paths. Manual screenshot inspection includes the home page and the scoring lab on desktop and a 390px Danish phone layout. Testing on physical phones, Safari and Firefox has not been performed. Translations were AI-authored and reviewed; they have not been checked by human language specialists.
 
 Final verification on 7 December 2026: all four offline Chromium runs passed (English dark desktop, Danish light phone, Spanish light desktop, Spanish dark phone). Each completed all seven quests and stretches plus the optional experiment, with independent assertions for scoring, records, overtime, both Play-In paths, four/seven-game series, and unique Cup pairings. Notebook reload, language state, profile isolation, export/import, layout, embedded fonts, zero runtime errors, and zero network requests also passed. Current screenshots are under `../tests/screenshots/nba/`. The standalone file and `dev/index.html` are byte-for-byte identical.
+
+After adding the player artwork, all four offline runs passed again with image decoding checks for the gallery and scoring lab. A targeted phone check confirmed that all four gallery links open the intended quests, with profile creation required first. Visual inspection covered desktop and phone portraits in both themes, including a 320px Spanish gallery with no sideways overflow.

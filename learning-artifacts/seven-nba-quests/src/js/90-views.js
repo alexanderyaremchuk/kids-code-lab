@@ -81,8 +81,8 @@ VIEWS.court = view => {
   const list = h('ol', { class: 'things' }, Q.map(q => {
     const p = peek(m, q.id), total = q.steps.length + 1;
     const state = p && p.done ? 'lit' : (p && (p.max > 0 || Object.keys(p.a).length) ? 'going' : '');
-    return h('li', null, h('a', { class: `thing qc q-${q.id} ${state}`, href: '#' + q.id, 'data-thing': q.id, onclick: e => { if (!m) { e.preventDefault(); askForExplorer(); } } },
-      medal(q.id, state === 'lit'),
+    return h('li', null, h('a', { class: `thing has-player-art qc q-${q.id} ${state}`, href: '#' + q.id, 'data-thing': q.id, onclick: e => { if (!m) { e.preventDefault(); askForExplorer(); } } },
+      questPortrait(q, state === 'lit'),
       h('span', { class: 't' }, h('strong', { text: q.title }), h('small', { text: `${q.short} · ${q.where}` })),
       h('span', { class: 'status', text: state === 'lit' ? FOUND() : state === 'going' ? L(`Step ${Math.min(p.s + 1, total)} of ${total}`, `Trin ${Math.min(p.s + 1, total)} af ${total}`, `Paso ${Math.min(p.s + 1, total)} de ${total}`) : L('Start', 'Start', 'Empezar') })));
   }));
@@ -106,7 +106,7 @@ VIEWS.court = view => {
       h('p', { class: 'season-note', text: L('Real names and rules from that season. Practice scores are made up and labelled. No timer. Start anywhere.',
         'Rigtige navne og regler fra den sæson. Øvetal er opdigtede og mærket som øvetal. Intet tidspres. Begynd, hvor du vil.',
         'Nombres y reglas reales de esa temporada. Los datos de práctica son inventados y están marcados. Sin cronómetro. Empieza por donde quieras.') })),
-    h('div', { class: 'star-strip', role: 'region', tabindex: 0, 'aria-label': L('Meet players from 2024–25', 'Mød spillere fra 2024–25', 'Conoce jugadores de 2024–25') }, ['GSW','DEN','OKC','MIL','BOS','NYK'].map(id => teamLabel(id, true))),
+    playerGallery(m),
     h('div', { class: 'sky-grid' }, courtMap(m),
       h('div', { class: 'things' }, (!m || wantNew) ? explorerCard() : null, list, own)),
     h('section', { class: 'how', 'aria-label': L('How it works', 'Sådan foregår det', 'Cómo funciona') },
@@ -191,6 +191,7 @@ VIEWS.grownups = view => {
     h('p', { text: L('This is a fixed 2024–25 snapshot, including the 2024 NBA Cup and 2025 postseason. It is not a live roster or standings service. Our models and questions are original educational activities; this is not an official NBA resource.',
       'Dette er et fast billede af 2024–25 med NBA Cup 2024 og slutspillet i 2025. Det er ikke en liveoversigt over spillere eller stillinger. Modeller og spørgsmål er vores egne læringsaktiviteter; siden er ikke en officiel NBA-ressource.',
       'Es una imagen fija de 2024–25, con la NBA Cup de 2024 y la postemporada de 2025. No ofrece plantillas ni clasificaciones en directo. Los modelos y preguntas son actividades educativas originales; no es un recurso oficial de la NBA.') }),
+    h('p', { text: L('The four player pictures are original AI-generated illustrations, not photographs of real games. Names and teams follow the 2024–25 snapshot; the artwork is not an NBA or player endorsement.', 'De fire spillerbilleder er originale AI-genererede illustrationer, ikke fotografier fra rigtige kampe. Navne og hold følger 2024–25. Billederne er ikke en anbefaling fra NBA eller spillerne.', 'Las cuatro imágenes son ilustraciones originales generadas con IA, no fotografías de partidos reales. Los nombres y equipos corresponden a 2024–25. Las imágenes no implican respaldo de la NBA ni de los jugadores.') }),
     h('ul', { class: 'plain-list' }, SIMPLE().map(t => h('li', { text: t }))),
     h('h2', { text: L('NBA sources', 'NBA-kilder', 'Fuentes de la NBA') }),
     h('p', { text: L('Official sources checked on 7 December 2026. Links open online; the learning activities work offline.', 'Officielle kilder tjekket den 7. december 2026. Links åbner på nettet; aktiviteterne virker offline.', 'Fuentes oficiales comprobadas el 7 de diciembre de 2026. Los enlaces requieren internet; las actividades funcionan sin conexión.') }),

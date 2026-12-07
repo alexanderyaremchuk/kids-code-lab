@@ -73,7 +73,7 @@ W.pointsLab = (host, api) => {
   const player = (id, name, key, worth, max) => {
     const n = h('output', { for: 'shots-' + key, text: st[key] }), dots = h('div', { class: 'shot-dots', 'aria-hidden': 'true' }); dotRows.push({ dots, key, worth });
     const input = h('input', { id: 'shots-' + key, type: 'range', min: 0, max, step: 1, value: st[key], oninput: e => { st[key] = Number(e.target.value); n.textContent = st[key]; api.save(); update(); } });
-    return h('div', { class: 'player-card' }, teamLabel(id), h('h3', { text: name }), h('label', { for: input.id }, L('Made ', 'Ramte ', 'Tiros anotados de ') + worth + L('-point shots: ', '-pointsskud: ', ' puntos: '), n), input, dots);
+    return h('div', { class: 'player-card' }, playerPortrait(id === 'GSW' ? 'curry' : 'jokic', 'lab-player-picture'), teamLabel(id), h('h3', { text: name }), h('label', { for: input.id }, L('Made ', 'Ramte ', 'Tiros anotados de ') + worth + L('-point shots: ', '-pointsskud: ', ' puntos: '), n), input, dots);
   };
   const update = () => {
     swap(score, h('span', null, h('small', { text: 'Curry' }), h('strong', { text: st.c * 3 })), h('span', { class: 'versus', text: '–' }), h('span', null, h('small', { text: 'Jokić' }), h('strong', { text: st.j * 2 })));

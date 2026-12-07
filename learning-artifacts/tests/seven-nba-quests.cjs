@@ -77,6 +77,23 @@ const WRITING = {
       const range = (selector, value) => $(selector).evaluate((element, value) => { element.value = value; element.dispatchEvent(new Event('input', { bubbles: true })); }, value);
       const labDone = async lab => assert.equal(await $('[data-lab="' + lab + '"] .goal.done').count(), 1, lab + ' is complete');
       const labOpen = async lab => assert.equal(await $('[data-lab="' + lab + '"] .goal.done').count(), 0, lab + ' must not be complete yet');
+      const embeddedPortraits = async (selector, expectedIds) => {
+        const images = await $(selector).evaluateAll(async elements => {
+          await Promise.all(elements.map(image => image.decode()));
+          return elements.map(image => ({
+            id: image.dataset.playerImage,
+            embedded: image.currentSrc.startsWith('data:image/webp;base64,'),
+            size: [image.naturalWidth, image.naturalHeight],
+            visible: image.getBoundingClientRect().width > 0 && image.getBoundingClientRect().height > 0
+          }));
+        });
+        assert.deepEqual(images.map(image => image.id), expectedIds, 'the expected player portraits are present');
+        for (const image of images) {
+          assert(image.embedded, image.id + ' travels inside the standalone file');
+          assert.deepEqual(image.size, [640, 960], image.id + ' decodes at its intended source size');
+          assert(image.visible, image.id + ' has a visible image box');
+        }
+      };
 
       await page.goto(URL);
       await page.evaluate(() => document.fonts.ready);
@@ -89,9 +106,20 @@ const WRITING = {
       assert(fonts.some(face => face[0] === 'Baloo 2' && face[2] === 'loaded'));
       assert(fonts.every(face => face[2] !== 'error'));
       assert.equal(await $('[data-thing]').count(), 8);
+      assert.equal(await $('[data-player-card]').count(), 4, 'four illustrated player cards introduce the NBA quests');
+      assert.deepEqual(await $('[data-player-card] h3').allTextContents(), ['Stephen Curry', 'Nikola Jokić', 'Shai Gilgeous-Alexander', 'Jalen Brunson']);
+      await embeddedPortraits('[data-player-card] [data-player-image]', ['curry', 'jokic', 'shai', 'brunson']);
       await fit('welcome'); await shot('01-welcome');
+      await click('[data-player-card=curry]');
+      assert.equal(await $('#view').getAttribute('data-route'), 'court', 'gallery waits for a player profile');
+      assert.equal(await page.evaluate(() => document.activeElement.id), 'ex-name', 'gallery focuses the name entry before starting');
       await $('#ex-name').fill('Test NBA'); await click('[data-act=begin]');
       const firstId = (await stored()).cur;
+      for (const [player, quest] of [['curry', 'points'], ['jokic', 'cup'], ['shai', 'series'], ['brunson', 'clock']]) {
+        await click('[data-player-card=' + player + ']');
+        await page.waitForSelector('#view[data-route="' + quest + '"]');
+        await open('court');
+      }
 
       for (const [index, q] of QUESTS.entries()) {
         await click('[data-thing="' + q.id + '"]');
@@ -119,6 +147,7 @@ const WRITING = {
           await click('[data-ask=conference] [data-act=nudge]');
           assert.equal(await $('[data-ask=conference] .nudge').count(), 1, 'a useful hint is revealed');
         } else if (q.id === 'points') {
+          await embeddedPortraits('[data-lab=shots] [data-player-image]', ['curry', 'jokic']);
           await range('#shots-c', 4);
           assert.deepEqual(await $('.duel-score strong').allTextContents(), ['12', '12']); await labOpen('shots');
           await range('#shots-c', 5);
@@ -238,7 +267,7 @@ const WRITING = {
       assert.deepEqual(errors, [], 'no browser runtime or console errors');
       assert.deepEqual(external, [], 'the standalone page makes no network requests');
       fs.rmSync(path.join(SHOTS, 'FAIL-' + run.tag + '.png'), { force: true });
-      console.log(run.tag + ': passed seven quests, seven stretches, experiment, persistence, languages, player separation, export/import, layout, fonts and offline checks (' + ((Date.now() - start) / 1000).toFixed(1) + 's)');
+      console.log(run.tag + ': passed seven quests, seven stretches, experiment, persistence, languages, player separation, export/import, layout, fonts, embedded player images and offline checks (' + ((Date.now() - start) / 1000).toFixed(1) + 's)');
       await context.close();
     }
   } catch (error) {
